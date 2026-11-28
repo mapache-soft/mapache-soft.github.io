@@ -9,7 +9,6 @@ export type UiStrings = {
 		apps: string;
 		services: string;
 		about: string;
-		impressum: string;
 	};
 	footer: {
 		rights: string;
@@ -32,9 +31,8 @@ export const ui: Record<Locale, UiStrings> = {
 		nav: {
 			home: 'Home',
 			apps: 'Apps',
-			services: 'Services',
+			services: 'Consulting',
 			about: 'About',
-			impressum: 'Impressum',
 		},
 		footer: {
 			rights: '© 2026 Mapache Softworks. All rights reserved.',
@@ -56,9 +54,8 @@ export const ui: Record<Locale, UiStrings> = {
 		nav: {
 			home: 'Inicio',
 			apps: 'Apps',
-			services: 'Servicios',
+			services: 'Consultoría',
 			about: 'Nosotros',
-			impressum: 'Aviso legal',
 		},
 		footer: {
 			rights: '© 2026 Mapache Softworks. Todos los derechos reservados.',
