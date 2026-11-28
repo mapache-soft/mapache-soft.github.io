@@ -1,27 +1,25 @@
 import type { Locale } from '../config';
 
+export type AppShowcase = {
+	eyebrow: string;
+	title: string;
+	iconAlt: string;
+	body: string;
+	features: string[];
+	tags: string[];
+	screenshotAlt: string;
+	open: string;
+	download: string;
+};
+
 export type AppsContent = {
 	title: string;
 	description: string;
 	eyebrow: string;
 	h1: string;
 	lede: string;
-	renamer: {
-		eyebrow: string;
-		title: string;
-		body: string;
-		tags: string[];
-		open: string;
-		download: string;
-	};
-	archiver: {
-		eyebrow: string;
-		title: string;
-		body: string;
-		tags: string[];
-		open: string;
-		download: string;
-	};
+	renamer: AppShowcase;
+	archiver: AppShowcase;
 };
 
 export const apps: Record<Locale, AppsContent> = {
@@ -34,16 +32,32 @@ export const apps: Record<Locale, AppsContent> = {
 		renamer: {
 			eyebrow: 'Renamer 7',
 			title: 'Batch File Renamer',
+			iconAlt: 'Renamer app icon',
 			body: 'Rename thousands of files at once with reusable workflows, live previews, smart undo, and support for common photo, music, extension, CSV, and regular-expression tasks.',
+			features: [
+				'Reusable workflows for recurring renaming tasks.',
+				'Live previews and smart undo for safe batch changes.',
+				'Local AI Assist when you need a starting point.',
+				'Built-in tasks for photos, music, extensions, CSV, and regular expressions.',
+			],
 			tags: ['macOS 15+', 'Windows 10+', 'Local AI Assist'],
+			screenshotAlt: 'Renamer window showing a renaming workflow with a live preview of new file names',
 			open: 'Open Renamer',
 			download: 'Download for Mac',
 		},
 		archiver: {
 			eyebrow: 'Archiver 5',
 			title: 'Archive Utility for macOS',
+			iconAlt: 'Archiver app icon',
 			body: 'Open RAR, Zip, 7zip, and dozens more formats. Preview archives before extracting, create password-protected archives, split large files, and handle multiple archives in parallel.',
+			features: [
+				'Open RAR, Zip, 7zip, and dozens more archive formats.',
+				'Preview archive contents before extracting.',
+				'Create password-protected, AES-256 encrypted archives.',
+				'Split large archives and process multiple archives in parallel.',
+			],
 			tags: ['macOS 26+', 'Archive preview', 'Encrypted archives'],
+			screenshotAlt: 'Archiver window while opening an archive on macOS',
 			open: 'Open Archiver',
 			download: 'Download',
 		},
@@ -57,16 +71,32 @@ export const apps: Record<Locale, AppsContent> = {
 		renamer: {
 			eyebrow: 'Renamer 7',
 			title: 'Renombrador de archivos por lotes',
+			iconAlt: 'Icono de la app Renamer',
 			body: 'Renombra miles de archivos de una vez con flujos reutilizables, vista previa en vivo, deshacer inteligente y soporte para fotos, música, extensiones, CSV y expresiones regulares.',
+			features: [
+				'Flujos reutilizables para tareas de renombrado recurrentes.',
+				'Vista previa en vivo y deshacer inteligente para cambios por lotes seguros.',
+				'AI Assist local cuando necesitas un punto de partida.',
+				'Tareas integradas para fotos, música, extensiones, CSV y expresiones regulares.',
+			],
 			tags: ['macOS 15+', 'Windows 10+', 'AI Assist local'],
+			screenshotAlt: 'Ventana de Renamer mostrando un flujo de renombrado con vista previa de los nuevos nombres',
 			open: 'Abrir Renamer',
 			download: 'Descargar para Mac',
 		},
 		archiver: {
 			eyebrow: 'Archiver 5',
 			title: 'Utilidad de archivos comprimidos para macOS',
+			iconAlt: 'Icono de la app Archiver',
 			body: 'Abre RAR, Zip, 7zip y docenas de formatos más. Previsualiza antes de extraer, crea archivos con contraseña, divide archivos grandes y procesa varios a la vez.',
+			features: [
+				'Abre RAR, Zip, 7zip y docenas de formatos comprimidos más.',
+				'Previsualiza el contenido de los archivos antes de extraer.',
+				'Crea archivos cifrados con contraseña y AES-256.',
+				'Divide archivos grandes y procesa varios a la vez.',
+			],
 			tags: ['macOS 26+', 'Vista previa', 'Archivos cifrados'],
+			screenshotAlt: 'Ventana de Archiver al abrir un archivo comprimido en macOS',
 			open: 'Abrir Archiver',
 			download: 'Descargar',
 		},

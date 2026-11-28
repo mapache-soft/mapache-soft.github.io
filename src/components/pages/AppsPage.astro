@@ -1,5 +1,11 @@
 ---
+import { Image } from 'astro:assets';
 import Layout from '../../layouts/Layout.astro';
+import archiverIcon from '../../assets/archiver/archiver_icon@2x.webp';
+import archiverOpeningEn from '../../assets/archiver/en/opening@2x.webp';
+import archiverOpeningEs from '../../assets/archiver/es/opening@2x.webp';
+import renamerIcon from '../../assets/renamer/app_icon_header.webp';
+import renamerWorkflow from '../../assets/renamer/workflow@3x.webp';
 import { apps, type Locale } from '../../i18n';
 
 interface Props {
@@ -8,6 +14,25 @@ interface Props {
 
 const { locale } = Astro.props;
 const c = apps[locale];
+
+const archiverScreenshot = locale === 'es' ? archiverOpeningEs : archiverOpeningEn;
+
+const products = [
+	{
+		content: c.renamer,
+		icon: renamerIcon,
+		screenshot: renamerWorkflow,
+		open: 'https://renamer.com/mac',
+		download: 'https://renamer.com/download/mac',
+	},
+	{
+		content: c.archiver,
+		icon: archiverIcon,
+		screenshot: archiverScreenshot,
+		open: 'https://archiverapp.com',
+		download: 'https://incrediblebee.com/download/archiver-5',
+	},
+];
 ---
 
 <Layout title={c.title} description={c.description} locale={locale} pagePath="/apps/">
@@ -19,32 +44,85 @@ const c = apps[locale];
 		</div>
 	</section>
 
-	<section>
-		<div class="container grid two">
-			<article class="card reveal reveal-scale" style="--reveal-delay: 0ms">
-				<p class="eyebrow">{c.renamer.eyebrow}</p>
-				<h2>{c.renamer.title}</h2>
-				<p>{c.renamer.body}</p>
-				<ul class="tag-list">
-					{c.renamer.tags.map((tag) => <li>{tag}</li>)}
-				</ul>
-				<div class="card-actions">
-					<a class="button" href="https://renamer.com/mac">{c.renamer.open}</a>
-					<a class="button-secondary" href="https://renamer.com/download/mac">{c.renamer.download}</a>
+	{products.map((product, i) => (
+		<section>
+			<div class="container split">
+				<div class="reveal reveal-left">
+					<div class="app-heading">
+						<Image
+							class="app-icon"
+							src={product.icon}
+							alt={product.content.iconAlt}
+							width={80}
+							height={80}
+							densities={[1, 2]}
+							format="webp"
+							loading="lazy"
+							decoding="async"
+						/>
+						<div>
+							<p class="eyebrow">{product.content.eyebrow}</p>
+							<h2>{product.content.title}</h2>
+						</div>
+					</div>
+					<Image
+						class="app-screenshot"
+						src={product.screenshot}
+						alt={product.content.screenshotAlt}
+						widths={[480, 960]}
+						sizes="(max-width: 900px) calc(100vw - 32px), 480px"
+						format="webp"
+						quality={80}
+						loading="lazy"
+						decoding="async"
+					/>
 				</div>
-			</article>
-			<article class="card reveal reveal-scale" style="--reveal-delay: 80ms">
-				<p class="eyebrow">{c.archiver.eyebrow}</p>
-				<h2>{c.archiver.title}</h2>
-				<p>{c.archiver.body}</p>
-				<ul class="tag-list">
-					{c.archiver.tags.map((tag) => <li>{tag}</li>)}
-				</ul>
-				<div class="card-actions">
-					<a class="button" href="https://archiverapp.com">{c.archiver.open}</a>
-					<a class="button-secondary" href="https://incrediblebee.com/download/archiver-5">{c.archiver.download}</a>
+				<div class="panel reveal reveal-right" style={`--reveal-delay: ${(i % 2) * 90}ms`}>
+					<p>{product.content.body}</p>
+					<ul class="list">
+						{product.content.features.map((feature) => (
+							<li>{feature}</li>
+						))}
+					</ul>
+					<ul class="tag-list" aria-label={product.content.eyebrow}>
+						{product.content.tags.map((tag) => <li>{tag}</li>)}
+					</ul>
+					<div class="card-actions">
+						<a class="button" href={product.open}>{product.content.open}</a>
+						<a class="button-secondary" href={product.download}>{product.content.download}</a>
+					</div>
 				</div>
-			</article>
-		</div>
-	</section>
+			</div>
+		</section>
+	))}
 </Layout>
+
+<style>
+	.app-heading {
+		display: flex;
+		align-items: center;
+		gap: 24px;
+	}
+
+	.app-icon {
+		display: block;
+		width: 80px;
+		height: 80px;
+		border-radius: 20px;
+		flex-shrink: 0;
+	}
+
+	.app-screenshot {
+		display: block;
+		width: 100%;
+		height: auto;
+		margin-top: 28px;
+		border: 1px solid var(--color-line);
+		border-radius: 20px;
+		box-shadow: var(--shadow-soft);
+	}
+
+	.panel .tag-list {
+		margin-top: 24px;
+	}
+</style>
