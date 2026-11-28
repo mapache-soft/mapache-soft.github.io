@@ -33,6 +33,29 @@ const products = [
 		download: 'https://incrediblebee.com/download/archiver-5',
 	},
 ];
+
+const softwareJsonLd = [
+	{
+		'@context': 'https://schema.org',
+		'@type': 'SoftwareApplication',
+		name: 'Renamer',
+		applicationCategory: 'UtilitiesApplication',
+		operatingSystem: 'macOS 15+, Windows 10+',
+		url: 'https://renamer.com/mac',
+		downloadUrl: 'https://renamer.com/download/mac',
+		author: { '@type': 'Organization', name: 'Mapache Softworks', url: 'https://mapache-soft.com' },
+	},
+	{
+		'@context': 'https://schema.org',
+		'@type': 'SoftwareApplication',
+		name: 'Archiver',
+		applicationCategory: 'UtilitiesApplication',
+		operatingSystem: 'macOS 26+',
+		url: 'https://archiverapp.com',
+		downloadUrl: 'https://incrediblebee.com/download/archiver-5',
+		author: { '@type': 'Organization', name: 'Mapache Softworks', url: 'https://mapache-soft.com' },
+	},
+];
 ---
 
 <Layout title={c.title} description={c.description} locale={locale} pagePath="/apps/">
@@ -95,6 +118,7 @@ const products = [
 			</div>
 		</section>
 	))}
+	<script is:inline type="application/ld+json" set:html={JSON.stringify(softwareJsonLd)} />
 </Layout>
 
 <style>
