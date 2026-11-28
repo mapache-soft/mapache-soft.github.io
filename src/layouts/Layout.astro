@@ -46,6 +46,20 @@ const navItems = [
 
 const currentPath = url(pagePath, locale);
 const otherLocales = locales.filter((item) => item !== locale);
+
+const organizationJsonLd = {
+	'@context': 'https://schema.org',
+	'@type': 'Organization',
+	name: 'Mapache Softworks',
+	url: Astro.site?.href,
+	logo: new URL(url('/favicon.svg'), Astro.site).href,
+	email: 'hola@mapache-soft.com',
+	address: {
+		'@type': 'PostalAddress',
+		addressLocality: 'Vienna',
+		addressCountry: 'AT',
+	},
+};
 ---
 
 <!doctype html>
@@ -86,6 +100,7 @@ const otherLocales = locales.filter((item) => item !== locale);
 		<meta name="twitter:title" content={title} />
 		<meta name="twitter:description" content={resolvedDescription} />
 		<meta name="twitter:image" content={ogImageURL} />
+		<script is:inline type="application/ld+json" set:html={JSON.stringify(organizationJsonLd)} />
 		<title>{title}</title>
 	</head>
 	<body>
