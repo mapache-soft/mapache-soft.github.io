@@ -17,12 +17,14 @@ export type HomeContent = {
 		body: string;
 		tags: string[];
 		visit: string;
+		screenshotAlt: string;
 	};
 	archiver: {
 		title: string;
 		body: string;
 		tags: string[];
 		visit: string;
+		screenshotAlt: string;
 	};
 	consulting: {
 		eyebrow: string;
@@ -53,12 +55,14 @@ export const home: Record<Locale, HomeContent> = {
 			body: 'Batch rename thousands of files with reusable workflows, live previews, smart undo, and local AI Assist when you need a starting point.',
 			tags: ['macOS', 'Windows', 'Batch workflows'],
 			visit: 'Visit Renamer',
+			screenshotAlt: 'Renamer window showing a renaming workflow with a live preview of new file names',
 		},
 		archiver: {
 			title: 'Archiver',
 			body: 'Open RAR, Zip, 7zip, and dozens more archive formats on macOS. Preview without extracting and create encrypted archives when privacy matters.',
 			tags: ['macOS', 'Archive preview', 'AES-256'],
 			visit: 'Visit Archiver',
+			screenshotAlt: 'Archiver window while opening an archive on macOS',
 		},
 		consulting: {
 			eyebrow: 'Engineering and consulting',
@@ -100,12 +104,14 @@ export const home: Record<Locale, HomeContent> = {
 			body: 'Renombra miles de archivos de una vez con flujos reutilizables, vista previa en vivo, deshacer inteligente y AI Assist local cuando necesitas un punto de partida.',
 			tags: ['macOS', 'Windows', 'Flujos reutilizables'],
 			visit: 'Ir a Renamer',
+			screenshotAlt: 'Ventana de Renamer mostrando un flujo de renombrado con vista previa de los nuevos nombres',
 		},
 		archiver: {
 			title: 'Archiver',
 			body: 'Abre RAR, Zip, 7zip y docenas de formatos comprimidos en macOS. Previsualiza sin extraer y crea archivos cifrados cuando la privacidad importa.',
 			tags: ['macOS', 'Vista previa', 'AES-256'],
 			visit: 'Ir a Archiver',
+			screenshotAlt: 'Ventana de Archiver al abrir un archivo comprimido en macOS',
 		},
 		consulting: {
 			eyebrow: 'Ingeniería y consultoría',
