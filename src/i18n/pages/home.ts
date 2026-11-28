@@ -62,7 +62,7 @@ export const home: Record<Locale, HomeContent> = {
 		},
 		consulting: {
 			eyebrow: 'Engineering and consulting',
-			h2: 'Experienced engineering help, without the agency overhead.',
+			h2: 'Experienced engineering, without unnecessary layers.',
 			body: 'From custom software development and architecture consulting to automation and engineering enablement, we help businesses make better technical decisions, reduce unnecessary complexity, and build reliable, maintainable software.',
 			items: [
 				{
@@ -109,7 +109,7 @@ export const home: Record<Locale, HomeContent> = {
 		},
 		consulting: {
 			eyebrow: 'Ingeniería y consultoría',
-			h2: 'Ingeniería con experiencia, sin la maquinaria de una gran agencia.',
+			h2: 'Ingeniería con experiencia, sin capas innecesarias.',
 			body: 'Desde desarrollo de software a medida y consultoría de arquitectura hasta automatización y formación de equipos: ayudamos a empresas a tomar mejores decisiones técnicas, reducir complejidad innecesaria y construir software fiable y mantenible.',
 			items: [
 				{
