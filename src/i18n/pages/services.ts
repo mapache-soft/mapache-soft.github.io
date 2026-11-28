@@ -6,7 +6,24 @@ export type ServicesContent = {
 	eyebrow: string;
 	h1: string;
 	lede: string;
-	cards: { title: string; body: string }[];
+	cta: string;
+	categories: {
+		eyebrow: string;
+		h2: string;
+		items: string[];
+	}[];
+	audiences: {
+		eyebrow: string;
+		h2: string;
+		cards: { title: string; body: string }[];
+	};
+	agency: {
+		eyebrow: string;
+		h2: string;
+		body: string;
+		items: string[];
+		cta: string;
+	};
 	collab: {
 		eyebrow: string;
 		h2: string;
@@ -16,41 +33,78 @@ export type ServicesContent = {
 
 export const services: Record<Locale, ServicesContent> = {
 	en: {
-		title: 'Services — Mapache Softworks',
+		title: 'Engineering and consulting — Mapache Softworks',
 		description:
-			'Consulting, contracting, software development, developer education, and automation strategy from Mapache Softworks.',
-		eyebrow: 'Consulting and contracting',
-		h1: 'Software help for teams that want useful things shipped well.',
-		lede: 'Mapache Softworks can support focused engagements around product engineering, architecture, developer-facing experiences, workshops, and automation decisions.',
-		cards: [
+			'Software engineering, architecture and technical consulting, and automation services from Mapache Softworks, an independent software company in Vienna.',
+		eyebrow: 'Engineering and consulting',
+		h1: 'Experienced engineering, from first sketch to shipped software.',
+		lede: 'We combine architecture, technical judgment, and hands-on implementation to help businesses make better technical decisions, reduce unnecessary complexity, and build reliable, maintainable software.',
+		cta: 'Discuss a project',
+		categories: [
 			{
-				title: 'Software development',
-				body: 'Hands-on implementation for web, mobile, macOS, APIs, integrations, release processes, and maintainable internal tooling.',
+				eyebrow: 'Software engineering',
+				h2: 'Custom software, built to last.',
+				items: [
+					'Custom software development for web, mobile, and desktop.',
+					'Backend systems and APIs.',
+					'System integrations that connect the tools you already use.',
+					'Improvements, maintenance, and modernization of existing software.',
+				],
 			},
 			{
-				title: 'Product and architecture',
-				body: 'Decision support for scope, sequencing, technical direction, automation boundaries, and systems that should remain understandable.',
+				eyebrow: 'Architecture and technical consulting',
+				h2: 'Clear technical direction.',
+				items: [
+					'Software architecture and architecture assessments.',
+					'Technical strategy, technology selection, and technical roadmaps.',
+					'Engineering consulting and technical due diligence.',
+					'Fractional technical leadership during growth or transition.',
+				],
 			},
 			{
-				title: 'Developer education',
-				body: 'Workshops, onboarding material, reference implementations, documentation, and practical learning paths for engineering teams.',
-			},
-			{
-				title: 'Developer relations',
-				body: 'Technical content, product feedback loops, demos, talks, and adoption work for developer-facing products.',
-			},
-			{
-				title: 'Automation strategy',
-				body: 'Clear thinking around what to automate, what not to automate, and how to keep user trust intact when systems become more capable.',
-			},
-			{
-				title: 'Interim technical leadership',
-				body: 'Short-term support for planning, hiring signals, delivery operations, and technical clarity during transitions or growth phases.',
+				eyebrow: 'Automation and enablement',
+				h2: 'Less busywork, stronger teams.',
+				items: [
+					'Business process automation and AI-assisted workflows.',
+					'Internal tools that remove repetitive work.',
+					'Developer workshops and technical training.',
+					'Engineering practices, documentation, and mentoring.',
+				],
 			},
 		],
+		audiences: {
+			eyebrow: 'Who we work with',
+			h2: 'Useful at every stage of technical complexity.',
+			cards: [
+				{
+					title: 'Founders and growing technology businesses',
+					body: 'Experienced engineering expertise without building a large internal team: from first architecture decisions to a shipped, maintainable product.',
+				},
+				{
+					title: 'Small and medium-sized businesses',
+					body: 'Pragmatic help to improve existing systems, automate inefficient processes, and make technology choices that age well.',
+				},
+				{
+					title: 'Established companies',
+					body: 'Support for complex technical systems: architecture assessments, modernization, integrations, and maintainable improvements.',
+				},
+			],
+		},
+		agency: {
+			eyebrow: 'Agency partnerships',
+			h2: 'A reliable technical partner for agencies.',
+			body: 'Digital agencies and consultancies can bring us in as a trusted engineering partner for the technical side of their client work.',
+			items: [
+				'Software implementation and custom application development.',
+				'Architecture, backend, and API development.',
+				'Technical problem-solving for tricky requirements.',
+				'Additional engineering capacity when projects grow.',
+			],
+			cta: 'Explore a partnership',
+		},
 		collab: {
 			eyebrow: 'Collaboration style',
-			h2: 'Best fit for small, thoughtful teams.',
+			h2: 'Direct collaboration, pragmatic decisions.',
 			items: [
 				'Discovery calls that turn vague problems into concrete options.',
 				'Short advisory engagements for strategy, architecture, or product direction.',
@@ -60,41 +114,78 @@ export const services: Record<Locale, ServicesContent> = {
 		},
 	},
 	es: {
-		title: 'Servicios — Mapache Softworks',
+		title: 'Ingeniería y consultoría — Mapache Softworks',
 		description:
-			'Consultoría, desarrollo de software, formación para equipos y estrategia de automatización con Mapache Softworks.',
-		eyebrow: 'Consultoría y proyectos',
-		h1: 'Apoyo de software para equipos que quieren entregar cosas útiles, bien hechas.',
-		lede: 'Mapache Softworks puede acompañarte en ingeniería de producto, arquitectura, experiencias para desarrolladores, talleres y decisiones de automatización.',
-		cards: [
+			'Ingeniería de software, consultoría de arquitectura y automatización con Mapache Softworks, una empresa de software independiente en Viena.',
+		eyebrow: 'Ingeniería y consultoría',
+		h1: 'Ingeniería con experiencia, del primer boceto al software entregado.',
+		lede: 'Combinamos arquitectura, criterio técnico e implementación práctica para ayudar a empresas a tomar mejores decisiones técnicas, reducir complejidad innecesaria y construir software fiable y mantenible.',
+		cta: 'Hablemos de tu proyecto',
+		categories: [
 			{
-				title: 'Desarrollo de software',
-				body: 'Implementación práctica para web, mobile, macOS, APIs, integraciones, procesos de publicación y herramientas internas fáciles de mantener.',
+				eyebrow: 'Ingeniería de software',
+				h2: 'Software a medida, hecho para durar.',
+				items: [
+					'Desarrollo de software a medida para web, móvil y escritorio.',
+					'Sistemas backend y APIs.',
+					'Integraciones que conectan las herramientas que ya usas.',
+					'Mejoras, mantenimiento y modernización de software existente.',
+				],
 			},
 			{
-				title: 'Producto y arquitectura',
-				body: 'Apoyo para definir alcance, orden de trabajo, dirección técnica, límites de automatización y sistemas que sigan siendo comprensibles.',
+				eyebrow: 'Arquitectura y consultoría técnica',
+				h2: 'Dirección técnica con claridad.',
+				items: [
+					'Arquitectura de software y evaluaciones de arquitectura.',
+					'Estrategia técnica, selección de tecnología y hojas de ruta.',
+					'Consultoría de ingeniería y due diligence técnica.',
+					'Liderazgo técnico fraccionado en etapas de crecimiento o transición.',
+				],
 			},
 			{
-				title: 'Formación para equipos',
-				body: 'Talleres, material de onboarding, ejemplos de referencia, documentación y rutas de aprendizaje prácticas para equipos de ingeniería.',
-			},
-			{
-				title: 'Relaciones con desarrolladores',
-				body: 'Contenido técnico, ciclos de feedback de producto, demos, charlas y adopción de productos pensados para desarrolladores.',
-			},
-			{
-				title: 'Estrategia de automatización',
-				body: 'Claridad sobre qué automatizar, qué no, y cómo cuidar la confianza de quien usa el producto cuando los sistemas se vuelven más capaces.',
-			},
-			{
-				title: 'Liderazgo técnico temporal',
-				body: 'Apoyo de corto plazo en planeación, criterios de contratación, operación de entrega y claridad técnica en momentos de cambio o crecimiento.',
+				eyebrow: 'Automatización y capacitación',
+				h2: 'Menos trabajo repetitivo, equipos más fuertes.',
+				items: [
+					'Automatización de procesos de negocio y flujos de trabajo con IA.',
+					'Herramientas internas que eliminan trabajo repetitivo.',
+					'Talleres para desarrolladores y formación técnica.',
+					'Prácticas de ingeniería, documentación y mentoría.',
+				],
 			},
 		],
+		audiences: {
+			eyebrow: 'Con quién trabajamos',
+			h2: 'Útil en cada etapa de complejidad técnica.',
+			cards: [
+				{
+					title: 'Fundadores y empresas tecnológicas en crecimiento',
+					body: 'Experiencia en ingeniería sin montar un gran equipo interno: desde las primeras decisiones de arquitectura hasta un producto entregado y mantenible.',
+				},
+				{
+					title: 'Pequeñas y medianas empresas',
+					body: 'Ayuda pragmática para mejorar sistemas existentes, automatizar procesos ineficientes y tomar decisiones tecnológicas que envejecen bien.',
+				},
+				{
+					title: 'Empresas consolidadas',
+					body: 'Apoyo con sistemas técnicos complejos: evaluaciones de arquitectura, modernización, integraciones y mejoras mantenibles.',
+				},
+			],
+		},
+		agency: {
+			eyebrow: 'Colaboración con agencias',
+			h2: 'Un socio técnico fiable para agencias.',
+			body: 'Agencias digitales y consultoras pueden contar con nosotros como socio de ingeniería de confianza para la parte técnica de sus proyectos.',
+			items: [
+				'Implementación de software y desarrollo de aplicaciones a medida.',
+				'Arquitectura, backend y desarrollo de APIs.',
+				'Resolución de problemas técnicos complejos.',
+				'Capacidad de ingeniería adicional cuando los proyectos crecen.',
+			],
+			cta: 'Hablemos de una colaboración',
+		},
 		collab: {
 			eyebrow: 'Cómo colaboramos',
-			h2: 'Ideal para equipos pequeños que cuidan el detalle.',
+			h2: 'Colaboración directa, decisiones pragmáticas.',
 			items: [
 				'Llamadas de descubrimiento que convierten problemas difusos en opciones concretas.',
 				'Asesorías cortas de estrategia, arquitectura o dirección de producto.',

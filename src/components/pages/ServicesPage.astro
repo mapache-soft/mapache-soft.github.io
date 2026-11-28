@@ -17,19 +17,63 @@ const c = services[locale];
 			<h1>{c.h1}</h1>
 			<p class="lede">{c.lede}</p>
 			<div class="hero-actions">
-				<a class="button" href="mailto:hola@mapache-soft.com">hola@mapache-soft.com</a>
+				<a class="button" href="mailto:hola@mapache-soft.com">{c.cta}</a>
+			</div>
+		</div>
+	</section>
+
+	{c.categories.map((category, i) => (
+		<section>
+			<div class="container split">
+				<div class="reveal reveal-left">
+					<p class="eyebrow">{category.eyebrow}</p>
+					<h2>{category.h2}</h2>
+				</div>
+				<div class="panel reveal reveal-right" style={`--reveal-delay: ${(i % 2) * 90}ms`}>
+					<ul class="list">
+						{category.items.map((item) => (
+							<li>{item}</li>
+						))}
+					</ul>
+				</div>
+			</div>
+		</section>
+	))}
+
+	<section>
+		<div class="container">
+			<div class="reveal reveal-left">
+				<p class="eyebrow">{c.audiences.eyebrow}</p>
+				<h2>{c.audiences.h2}</h2>
+			</div>
+			<div class="grid" style="margin-top: 32px">
+				{c.audiences.cards.map((card, i) => (
+					<article class="card reveal reveal-scale" style={`--reveal-delay: ${(i % 3) * 80}ms`}>
+						<h3>{card.title}</h3>
+						<p>{card.body}</p>
+					</article>
+				))}
 			</div>
 		</div>
 	</section>
 
 	<section>
-		<div class="container grid">
-			{c.cards.map((card, i) => (
-				<article class="card reveal reveal-scale" style={`--reveal-delay: ${(i % 2) * 80}ms`}>
-					<h2>{card.title}</h2>
-					<p>{card.body}</p>
-				</article>
-			))}
+		<div class="container split">
+			<div class="reveal reveal-left">
+				<p class="eyebrow">{c.agency.eyebrow}</p>
+				<h2>{c.agency.h2}</h2>
+			</div>
+			<div class="panel reveal reveal-right" style="--reveal-delay: 90ms">
+				<p>{c.agency.body}</p>
+				<ul class="list">
+					{c.agency.items.map((item) => (
+						<li>{item}</li>
+					))}
+				</ul>
+				<div class="card-actions">
+					<a class="button" href="mailto:hola@mapache-soft.com">{c.agency.cta}</a>
+				</div>
+			</div>
 		</div>
 	</section>
 
