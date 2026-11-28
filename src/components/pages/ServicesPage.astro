@@ -1,6 +1,7 @@
 ---
 import Layout from '../../layouts/Layout.astro';
 import { services, type Locale } from '../../i18n';
+import { url } from '../../lib/url';
 
 interface Props {
 	locale: Locale;
@@ -89,6 +90,21 @@ const c = services[locale];
 						<li>{item}</li>
 					))}
 				</ul>
+			</div>
+		</div>
+	</section>
+
+	<section>
+		<div class="container split">
+			<div class="reveal reveal-left">
+				<p class="eyebrow">{c.work.eyebrow}</p>
+				<h2>{c.work.h2}</h2>
+			</div>
+			<div class="panel reveal reveal-right" style="--reveal-delay: 90ms">
+				<p>{c.work.body}</p>
+				<div class="card-actions">
+					<a class="button" href={url('/case-studies/', locale)}>{c.work.cta}</a>
+				</div>
 			</div>
 		</div>
 	</section>

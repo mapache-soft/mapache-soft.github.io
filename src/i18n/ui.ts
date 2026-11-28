@@ -8,6 +8,7 @@ export type UiStrings = {
 		home: string;
 		apps: string;
 		services: string;
+		caseStudies: string;
 		about: string;
 	};
 	footer: {
@@ -32,6 +33,7 @@ export const ui: Record<Locale, UiStrings> = {
 			home: 'Home',
 			apps: 'Apps',
 			services: 'Consulting',
+			caseStudies: 'Case studies',
 			about: 'About',
 		},
 		footer: {
@@ -55,6 +57,7 @@ export const ui: Record<Locale, UiStrings> = {
 			home: 'Inicio',
 			apps: 'Apps',
 			services: 'Consultoría',
+			caseStudies: 'Casos de estudio',
 			about: 'Nosotros',
 		},
 		footer: {

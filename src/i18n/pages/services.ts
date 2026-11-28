@@ -29,6 +29,12 @@ export type ServicesContent = {
 		h2: string;
 		items: string[];
 	};
+	work: {
+		eyebrow: string;
+		h2: string;
+		body: string;
+		cta: string;
+	};
 };
 
 export const services: Record<Locale, ServicesContent> = {
@@ -113,6 +119,12 @@ export const services: Record<Locale, ServicesContent> = {
 				'Remote-friendly work across Europe and beyond, with Vienna as a home base.',
 			],
 		},
+		work: {
+			eyebrow: 'Selected work',
+			h2: 'See how this looks in practice.',
+			body: 'Our case studies go into depth on real engagements: how we rebuilt CraftStrom’s smart-energy mobile app with React Native and Expo, and how a decade-long partnership with Meet & Eat connects workplace food ordering to terminals, RFID, card payments, and printing.',
+			cta: 'Read the case studies',
+		},
 	},
 	es: {
 		title: 'Ingeniería y consultoría — Mapache Softworks',
@@ -194,6 +206,12 @@ export const services: Record<Locale, ServicesContent> = {
 				'Sprints de implementación con alcance claro y buena documentación de entrega.',
 				'Trabajo remoto en Europa y más allá, con Viena como base.',
 			],
+		},
+		work: {
+			eyebrow: 'Trabajo seleccionado',
+			h2: 'Mira cómo es esto en la práctica.',
+			body: 'Nuestros casos de estudio profundizan en proyectos reales: cómo reconstruimos la app móvil de energía inteligente de CraftStrom con React Native y Expo, y cómo una colaboración de más de una década con Meet & Eat conecta los pedidos de comida en empresas con terminales, RFID, pagos con tarjeta e impresión.',
+			cta: 'Leer los casos de estudio',
 		},
 	},
 };
