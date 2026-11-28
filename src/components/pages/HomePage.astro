@@ -1,5 +1,8 @@
 ---
+import { Image } from 'astro:assets';
 import Layout from '../../layouts/Layout.astro';
+import archiverIcon from '../../assets/archiver/archiver_icon@2x.webp';
+import renamerIcon from '../../assets/renamer/app_icon_header.webp';
 import { home, type Locale } from '../../i18n';
 import { url } from '../../lib/url';
 
@@ -25,10 +28,26 @@ const c = home[locale];
 	</section>
 
 	<section>
-		<div class="container grid two">
+		<div class="container">
+			<p class="eyebrow">{c.products.eyebrow}</p>
+			<h2>{c.products.h2}</h2>
+		</div>
+		<div class="container grid two" style="margin-top: 32px">
 			<article class="card reveal reveal-scale" style="--reveal-delay: 0ms">
-				<p class="eyebrow">{c.renamer.eyebrow}</p>
-				<h2>{c.renamer.title}</h2>
+				<div class="app-heading">
+					<Image
+						class="app-icon"
+						src={renamerIcon}
+						alt=""
+						width={64}
+						height={64}
+						densities={[1, 2]}
+						format="webp"
+						loading="lazy"
+						decoding="async"
+					/>
+					<h2>{c.renamer.title}</h2>
+				</div>
 				<p>{c.renamer.body}</p>
 				<ul class="tag-list" aria-label="Renamer">
 					{c.renamer.tags.map((tag) => <li>{tag}</li>)}
@@ -38,8 +57,20 @@ const c = home[locale];
 				</div>
 			</article>
 			<article class="card reveal reveal-scale" style="--reveal-delay: 80ms">
-				<p class="eyebrow">{c.archiver.eyebrow}</p>
-				<h2>{c.archiver.title}</h2>
+				<div class="app-heading">
+					<Image
+						class="app-icon"
+						src={archiverIcon}
+						alt=""
+						width={64}
+						height={64}
+						densities={[1, 2]}
+						format="webp"
+						loading="lazy"
+						decoding="async"
+					/>
+					<h2>{c.archiver.title}</h2>
+				</div>
 				<p>{c.archiver.body}</p>
 				<ul class="tag-list" aria-label="Archiver">
 					{c.archiver.tags.map((tag) => <li>{tag}</li>)}
@@ -74,3 +105,20 @@ const c = home[locale];
 		</div>
 	</section>
 </Layout>
+
+<style>
+	.app-heading {
+		display: flex;
+		align-items: center;
+		gap: 16px;
+		margin-bottom: 16px;
+	}
+
+	.app-icon {
+		display: block;
+		width: 64px;
+		height: 64px;
+		border-radius: 16px;
+		flex-shrink: 0;
+	}
+</style>

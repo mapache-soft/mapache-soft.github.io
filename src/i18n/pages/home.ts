@@ -8,15 +8,17 @@ export type HomeContent = {
 	lede: string;
 	ctaServices: string;
 	ctaApps: string;
-	renamer: {
+	products: {
 		eyebrow: string;
+		h2: string;
+	};
+	renamer: {
 		title: string;
 		body: string;
 		tags: string[];
 		visit: string;
 	};
 	archiver: {
-		eyebrow: string;
 		title: string;
 		body: string;
 		tags: string[];
@@ -34,44 +36,46 @@ export type HomeContent = {
 
 export const home: Record<Locale, HomeContent> = {
 	en: {
-		title: 'Mapache Softworks — Apps and software consulting',
+		title: 'Mapache Softworks — Independent software. Thoughtful engineering.',
 		description:
-			'Mapache Softworks builds independent apps and offers software engineering, product strategy, automation, and developer education services.',
+			'Mapache Softworks builds useful software products like Renamer and Archiver, and helps businesses solve complex technical challenges through engineering and technology consulting in Vienna.',
 		eyebrow: 'Independent software from Vienna',
-		h1: 'Thoughtful apps and product-minded software work.',
-		lede: 'Mapache Softworks is the company behind focused software products and hands-on consulting for teams who care about building useful, trustworthy technology.',
-		ctaServices: 'Work with us',
+		h1: 'Independent software. Thoughtful engineering.',
+		lede: 'Mapache Softworks builds useful software products and helps businesses navigate technical complexity through thoughtful engineering and pragmatic technology consulting.',
+		ctaServices: 'Discuss a project',
 		ctaApps: 'Explore the apps',
+		products: {
+			eyebrow: 'Software products',
+			h2: 'Apps we build, own, and maintain.',
+		},
 		renamer: {
-			eyebrow: 'App',
 			title: 'Renamer',
 			body: 'Batch rename thousands of files with reusable workflows, live previews, smart undo, and local AI Assist when you need a starting point.',
 			tags: ['macOS', 'Windows', 'Batch workflows'],
 			visit: 'Visit Renamer',
 		},
 		archiver: {
-			eyebrow: 'App',
 			title: 'Archiver',
 			body: 'Open RAR, Zip, 7zip, and dozens more archive formats on macOS. Preview without extracting and create encrypted archives when privacy matters.',
 			tags: ['macOS', 'Archive preview', 'AES-256'],
 			visit: 'Visit Archiver',
 		},
 		consulting: {
-			eyebrow: 'Consulting and contracting',
-			h2: 'Help for teams building developer-facing and user-respecting software.',
-			body: 'I can help with product engineering, architecture decisions, developer education, technical content, automation strategy, and the glue work that turns ideas into shipped, maintainable software.',
+			eyebrow: 'Engineering and consulting',
+			h2: 'Experienced engineering help, without the agency overhead.',
+			body: 'From custom software development and architecture consulting to automation and engineering enablement, we help businesses make better technical decisions, reduce unnecessary complexity, and build reliable, maintainable software.',
 			items: [
 				{
-					label: 'Software development:',
-					text: 'web, mobile, macOS, APIs, release workflows, and pragmatic architecture.',
+					label: 'Software engineering:',
+					text: 'custom web, mobile, and desktop applications, backend systems and APIs, integrations, and modernization of existing software.',
 				},
 				{
-					label: 'Developer enablement:',
-					text: 'documentation, workshops, onboarding paths, demos, and education programs.',
+					label: 'Architecture and technical consulting:',
+					text: 'architecture assessments, technical strategy, technology selection, roadmaps, and fractional technical leadership.',
 				},
 				{
-					label: 'Automation strategy:',
-					text: 'choosing what to automate, what to keep human, and how to preserve trust.',
+					label: 'Automation and enablement:',
+					text: 'business process automation, AI-assisted workflows, internal tools, workshops, and engineering mentoring.',
 				},
 			],
 			ctaMail: 'Start a conversation',
@@ -79,44 +83,46 @@ export const home: Record<Locale, HomeContent> = {
 		},
 	},
 	es: {
-		title: 'Mapache Softworks — Apps y consultoría de software',
+		title: 'Mapache Softworks — Software independiente. Ingeniería bien pensada.',
 		description:
-			'Mapache Softworks crea apps independientes y ofrece ingeniería de software, estrategia de producto, automatización y formación para equipos de desarrollo.',
+			'Mapache Softworks crea productos de software útiles como Renamer y Archiver, y ayuda a empresas a resolver desafíos técnicos complejos con ingeniería y consultoría tecnológica desde Viena.',
 		eyebrow: 'Software independiente desde Viena',
-		h1: 'Apps bien pensadas y software con enfoque de producto.',
-		lede: 'Mapache Softworks está detrás de productos de software enfocados y de consultoría práctica para equipos que quieren construir tecnología útil y confiable.',
-		ctaServices: 'Colaboremos',
+		h1: 'Software independiente. Ingeniería bien pensada.',
+		lede: 'Mapache Softworks crea productos de software útiles y ayuda a empresas a navegar la complejidad técnica con ingeniería bien pensada y consultoría tecnológica pragmática.',
+		ctaServices: 'Hablemos de tu proyecto',
 		ctaApps: 'Ver las apps',
+		products: {
+			eyebrow: 'Productos de software',
+			h2: 'Apps que creamos, mantenemos y seguimos mejorando.',
+		},
 		renamer: {
-			eyebrow: 'App',
 			title: 'Renamer',
 			body: 'Renombra miles de archivos de una vez con flujos reutilizables, vista previa en vivo, deshacer inteligente y AI Assist local cuando necesitas un punto de partida.',
 			tags: ['macOS', 'Windows', 'Flujos reutilizables'],
 			visit: 'Ir a Renamer',
 		},
 		archiver: {
-			eyebrow: 'App',
 			title: 'Archiver',
 			body: 'Abre RAR, Zip, 7zip y docenas de formatos comprimidos en macOS. Previsualiza sin extraer y crea archivos cifrados cuando la privacidad importa.',
 			tags: ['macOS', 'Vista previa', 'AES-256'],
 			visit: 'Ir a Archiver',
 		},
 		consulting: {
-			eyebrow: 'Consultoría y proyectos',
-			h2: 'Apoyo para equipos que construyen software para desarrolladores y para quienes lo usan.',
-			body: 'Puedo ayudar con ingeniería de producto, arquitectura, formación técnica, contenido, estrategia de automatización y todo lo que hace falta para pasar de una idea a software entregado y mantenible.',
+			eyebrow: 'Ingeniería y consultoría',
+			h2: 'Ingeniería con experiencia, sin la maquinaria de una gran agencia.',
+			body: 'Desde desarrollo de software a medida y consultoría de arquitectura hasta automatización y formación de equipos: ayudamos a empresas a tomar mejores decisiones técnicas, reducir complejidad innecesaria y construir software fiable y mantenible.',
 			items: [
 				{
-					label: 'Desarrollo de software:',
-					text: 'web, mobile, macOS, APIs, procesos de publicación y arquitectura práctica.',
+					label: 'Ingeniería de software:',
+					text: 'aplicaciones web, móviles y de escritorio a medida, sistemas backend y APIs, integraciones y modernización de software existente.',
 				},
 				{
-					label: 'Formación para equipos:',
-					text: 'documentación, talleres, onboarding, demos y programas de aprendizaje.',
+					label: 'Arquitectura y consultoría técnica:',
+					text: 'evaluaciones de arquitectura, estrategia técnica, selección de tecnología, hojas de ruta y liderazgo técnico fraccionado.',
 				},
 				{
-					label: 'Estrategia de automatización:',
-					text: 'decidir qué automatizar, qué dejar en manos humanas y cómo cuidar la confianza.',
+					label: 'Automatización y capacitación:',
+					text: 'automatización de procesos, flujos de trabajo con IA, herramientas internas, talleres y mentoría de ingeniería.',
 				},
 			],
 			ctaMail: 'Escríbenos',
