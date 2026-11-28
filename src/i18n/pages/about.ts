@@ -11,15 +11,16 @@ export type AboutContent = {
 		h2: string;
 		items: { label: string; text: string }[];
 	};
-	founder: {
-		eyebrow: string;
-		h2: string;
-		photoAlt: string;
-		p1: string;
-		p2: string;
-		ctaHello: string;
-		ctaServices: string;
-	};
+		founder: {
+			eyebrow: string;
+			h2: string;
+			photoAlt: string;
+			p1: string;
+			p2: string;
+			p3: string;
+			ctaHello: string;
+			ctaServices: string;
+		};
 	cards: {
 		location: { title: string; body: string };
 		company: { title: string; bodyBefore: string; impressum: string; bodyAfter: string };
@@ -63,6 +64,7 @@ export const about: Record<Locale, AboutContent> = {
 			photoAlt: 'Carmen Huidobro',
 			p1: 'Carmen is the founder of Mapache Softworks. She builds independent apps and helps teams create software that is useful, understandable, and respectful of the people who use it.',
 			p2: 'Mapache Softworks is intentionally small, which keeps communication direct and decisions fast. For larger projects we collaborate with a trusted network of designers, engineers, and specialists.',
+			p3: 'The two sides of the company feed each other. Building and maintaining our own products, like Renamer and Archiver, is where our product engineering experience comes from. Consulting is how we apply that experience to the technical challenges of other businesses.',
 			ctaHello: 'Say hello',
 			ctaServices: 'See services',
 		},
@@ -119,6 +121,7 @@ export const about: Record<Locale, AboutContent> = {
 			photoAlt: 'Carmen Huidobro',
 			p1: 'Carmen es la fundadora de Mapache Softworks. Crea apps independientes y ayuda a equipos a construir software útil, claro y respetuoso con quienes lo usan.',
 			p2: 'Mapache Softworks es pequeña a propósito: la comunicación es directa y las decisiones, rápidas. En proyectos más grandes colaboramos con una red de confianza de diseñadores, ingenieros y especialistas.',
+			p3: 'Las dos caras de la empresa se alimentan mutuamente. Crear y mantener nuestros propios productos, como Renamer y Archiver, es el origen de nuestra experiencia en ingeniería de producto. La consultoría es cómo aplicamos esa experiencia a los desafíos técnicos de otras empresas.',
 			ctaHello: 'Escríbenos',
 			ctaServices: 'Ver servicios',
 		},
