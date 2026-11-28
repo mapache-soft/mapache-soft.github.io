@@ -40,7 +40,7 @@ export const ui: Record<Locale, UiStrings> = {
 			privacy: 'Privacy',
 			cookies: 'Cookies',
 			terms: 'Terms',
-			impressum: 'Impressum',
+			impressum: 'Imprint',
 		},
 		language: 'Language',
 		ogImageAlt: 'Mapache Softworks — thoughtful apps and product-minded software work',

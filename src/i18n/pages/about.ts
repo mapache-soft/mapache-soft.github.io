@@ -76,7 +76,7 @@ export const about: Record<Locale, AboutContent> = {
 			company: {
 				title: 'Company',
 				bodyBefore: 'Mapache Softworks is registered in Austria. For legal details, see the ',
-				impressum: 'Impressum',
+				impressum: 'Imprint',
 				bodyAfter: '.',
 			},
 			contact: {

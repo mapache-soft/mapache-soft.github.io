@@ -18,10 +18,10 @@ export type ImpressumContent = {
 
 export const impressum: Record<Locale, ImpressumContent> = {
 	en: {
-		title: 'Impressum — Mapache Softworks GmbH',
+		title: 'Imprint — Mapache Softworks GmbH',
 		description: 'Legal notice for Mapache Softworks GmbH.',
 		eyebrow: 'Legal notice',
-		h1: 'Impressum',
+		h1: 'Imprint',
 		legalHeading: 'Angaben gemäß § 5 ECG und § 14 UGB',
 		fields: [
 			{ dt: 'Company', dd: 'Mapache Softworks GmbH' },
