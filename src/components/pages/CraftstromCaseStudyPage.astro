@@ -1,11 +1,13 @@
 ---
 import { Image } from 'astro:assets';
 import Layout from '../../layouts/Layout.astro';
+import CaseStudyBreadcrumb from '../CaseStudyBreadcrumb.astro';
 import craftstromLogo from '../../assets/case-studies/craftstrom/logo-white.webp';
 import screenshotDashboard from '../../assets/case-studies/craftstrom/screenshot-dashboard.webp';
 import screenshotUsage from '../../assets/case-studies/craftstrom/screenshot-2.webp';
 import screenshotProduction from '../../assets/case-studies/craftstrom/screenshot-3.webp';
-import { caseStudyCraftstrom, type Locale } from '../../i18n';
+import { caseStudyCraftstrom, t, type Locale } from '../../i18n';
+import { url } from '../../lib/url';
 
 interface Props {
 	locale: Locale;
@@ -13,6 +15,7 @@ interface Props {
 
 const { locale } = Astro.props;
 const c = caseStudyCraftstrom[locale];
+const strings = t(locale);
 
 const screenshots = [screenshotDashboard, screenshotUsage, screenshotProduction];
 
@@ -29,6 +32,7 @@ const proseSections = [
 <Layout title={c.title} description={c.description} locale={locale} pagePath="/case-studies/craftstrom/">
 	<section class="hero">
 		<div class="container">
+			<CaseStudyBreadcrumb locale={locale} pagePath="/case-studies/craftstrom/" title="CraftStrom" />
 			<p class="eyebrow">{c.eyebrow}</p>
 			<h1>{c.h1}</h1>
 			<p class="lede">{c.lede}</p>
@@ -79,7 +83,7 @@ const proseSections = [
 						src={screenshot}
 						alt={c.media.screenshots[i]}
 						widths={[300, 600]}
-						sizes="(min-width: 900px) 33vw, 100vw"
+						sizes="(min-width: 1152px) 361px, (min-width: 821px) calc((100vw - 68px) / 3), 100vw"
 						format="webp"
 						loading="lazy"
 						decoding="async"
@@ -186,6 +190,7 @@ const proseSections = [
 				<p>{c.closing.paragraph}</p>
 				<div class="card-actions">
 					<a class="button" href="mailto:hola@mapache-soft.com">{c.closing.cta}</a>
+					<a class="button-secondary" href={url('/services/', locale)}>{strings.caseStudiesServicesCta}</a>
 				</div>
 			</div>
 		</div>

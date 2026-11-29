@@ -28,7 +28,7 @@ export const caseStudies: Record<Locale, CaseStudiesContent> = {
 				client: 'CraftStrom',
 				title: 'Rebuilding a smart-energy app for the long run',
 				summary:
-					"CraftStrom's smart-energy hardware needed an app customers could rely on. We created the original mobile app in 2018, then led its complete redesign and rebuild with React Native and Expo, from product planning and architecture to release management and years of technical guidance.",
+					"CraftStrom's smart-energy hardware needed an app customers could rely on. We created the original mobile app in 2018, then led the rebuild and technical architecture of its redesigned app with React Native and Expo, from product planning to release management and years of technical guidance.",
 				cta: 'Read the case study',
 				href: '/case-studies/craftstrom/',
 			},
@@ -70,7 +70,7 @@ export const caseStudies: Record<Locale, CaseStudiesContent> = {
 				client: 'CraftStrom',
 				title: 'Reconstruir una app de energía inteligente para el largo plazo',
 				summary:
-					'El hardware de energía inteligente de CraftStrom necesitaba una app fiable. Creamos la aplicación móvil original en 2018 y luego dirigimos su rediseño y reconstrucción completos con React Native y Expo: desde la planificación del producto y la arquitectura hasta las releases y años de orientación técnica.',
+					'El hardware de energía inteligente de CraftStrom necesitaba una app fiable. Creamos la aplicación móvil original en 2018 y luego dirigimos la reconstrucción y la arquitectura técnica de la app rediseñada con React Native y Expo: desde la planificación del producto hasta las releases y años de orientación técnica.',
 				cta: 'Leer el caso de estudio',
 				href: '/case-studies/craftstrom/',
 			},

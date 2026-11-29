@@ -1,0 +1,34 @@
+---
+import { t, type Locale } from '../i18n';
+import { absoluteUrl } from '../lib/url';
+
+interface Props {
+	locale: Locale;
+	pagePath: string;
+	title: string;
+}
+
+const { locale, pagePath, title } = Astro.props;
+const strings = t(locale);
+
+const breadcrumbJsonLd = {
+	'@context': 'https://schema.org',
+	'@type': 'BreadcrumbList',
+	itemListElement: [
+		{
+			'@type': 'ListItem',
+			position: 1,
+			name: strings.nav.caseStudies,
+			item: absoluteUrl('/case-studies/', locale, Astro.site),
+		},
+		{
+			'@type': 'ListItem',
+			position: 2,
+			name: title,
+			item: absoluteUrl(pagePath, locale, Astro.site),
+		},
+	],
+};
+---
+
+<script is:inline type="application/ld+json" set:html={JSON.stringify(breadcrumbJsonLd)} />

@@ -69,7 +69,7 @@ export const caseStudyBloom: Record<Locale, CaseStudyBloomContent> = {
 			eyebrow: 'Medical context',
 			h2: 'Health data is not ordinary app data.',
 			paragraphs: [
-				'The Bloom System encrypts user data so that only the user can decrypt it, and every flow in the app sits inside the correctness bar of a medical product: a wrong instruction or a misleading result is not a cosmetic bug. Working in that environment means treating UX copy, edge cases, and data handling with a discipline that consumer software rarely requires.',
+				'Every flow in the app sits inside the correctness bar of a medical product: a wrong instruction or a misleading result is not a cosmetic bug. Working in that environment means treating UX copy, edge cases, and data handling with a discipline that consumer software rarely requires.',
 			],
 		},
 		role: {
@@ -104,7 +104,6 @@ export const caseStudyBloom: Record<Locale, CaseStudyBloomContent> = {
 				'Bluetooth Low Energy',
 				'NFC',
 				'Medical device integration',
-				'Encrypted health data',
 			],
 		},
 		closing: {
@@ -164,7 +163,7 @@ export const caseStudyBloom: Record<Locale, CaseStudyBloomContent> = {
 			eyebrow: 'Contexto médico',
 			h2: 'Los datos de salud no son datos cualquiera.',
 			paragraphs: [
-				'El Bloom System cifra los datos de la persona usuaria de modo que solo ella pueda descifrarlos, y cada flujo de la app se somete al listón de corrección de un producto médico: una instrucción errónea o un resultado engañoso no es un fallo cosmético. Trabajar en ese entorno significa tratar los textos de la interfaz, los casos límite y el manejo de datos con una disciplina que el software de consumo rara vez exige.',
+				'Cada flujo de la app se somete al listón de corrección de un producto médico: una instrucción errónea o un resultado engañoso no es un fallo cosmético. Trabajar en ese entorno significa tratar los textos de la interfaz, los casos límite y el manejo de datos con una disciplina que el software de consumo rara vez exige.',
 			],
 		},
 		role: {
@@ -199,7 +198,6 @@ export const caseStudyBloom: Record<Locale, CaseStudyBloomContent> = {
 				'Bluetooth Low Energy',
 				'NFC',
 				'Integración con dispositivos médicos',
-				'Datos de salud cifrados',
 			],
 		},
 		closing: {

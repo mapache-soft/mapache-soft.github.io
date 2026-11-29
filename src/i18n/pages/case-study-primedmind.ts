@@ -9,11 +9,11 @@ export type CaseStudyPrimedmindContent = {
 	meta: { label: string; value: string; href?: string }[];
 	logoAlt: string;
 	media: { eyebrow: string; h2: string; screenshots: string[] };
-	overview: { eyebrow: string; h2: string; paragraphs: string[] };
-	challenge: { eyebrow: string; h2: string; paragraphs: string[] };
-	revitalisation: { eyebrow: string; h2: string; paragraphs: string[] };
-	product: { eyebrow: string; h2: string; paragraphs: string[] };
-	handoff: { eyebrow: string; h2: string; paragraphs: string[] };
+	overview: { eyebrow: string; h2: string; paragraphs: string[]; source: { label: string; href: string } };
+	challenge: { eyebrow: string; h2: string; paragraphs: string[]; source?: { label: string; href: string } };
+	revitalisation: { eyebrow: string; h2: string; paragraphs: string[]; source?: { label: string; href: string } };
+	product: { eyebrow: string; h2: string; paragraphs: string[]; source?: { label: string; href: string } };
+	handoff: { eyebrow: string; h2: string; paragraphs: string[]; source?: { label: string; href: string } };
 	role: { eyebrow: string; h2: string; intro: string; items: { label: string; text: string }[]; outro: string };
 	results: { eyebrow: string; h2: string; items: string[] };
 	technologies: { eyebrow: string; h2: string; items: string[] };
@@ -51,6 +51,10 @@ export const caseStudyPrimedmind: Record<Locale, CaseStudyPrimedmindContent> = {
 				'Primed Mind is a mindset and hypnosis app: guided audio sessions and courses that help users stress less, focus, and sleep better, with a subscription tier unlocking the full catalogue. It serves a large user base on both iOS and Android, and its maker, Primed Group, cites a quarter of a million users and a 4.9 out of 5 App Store rating.',
 				'By early 2020 the app had been built by a succession of contributors since 2017, and development had slowed to a near stop. Mapache Softworks took over the mobile codebase in March 2020 and remained its steward until October 2022, when we handed the project over to a new development agency.',
 			],
+			source: {
+				label: 'User and rating figures as cited by Primed Group on primedmind.com.',
+				href: 'https://primedmind.com',
+			},
 		},
 		challenge: {
 			eyebrow: 'The challenge',
@@ -163,6 +167,10 @@ export const caseStudyPrimedmind: Record<Locale, CaseStudyPrimedmindContent> = {
 				'Primed Mind es una app de mentalidad e hipnosis: sesiones de audio guiadas y cursos que ayudan a los usuarios a estresarse menos, concentrarse y dormir mejor, con una suscripción que desbloquea el catálogo completo. Da servicio a una gran base de usuarios en iOS y Android, y su creador, Primed Group, cita un cuarto de millón de usuarios y una valoración de 4,9 sobre 5 en la App Store.',
 				'A principios de 2020, la app había sido construida por una sucesión de colaboradores desde 2017 y el desarrollo estaba prácticamente parado. Mapache Softworks tomó el control del código móvil en marzo de 2020 y siguió siendo su custodio hasta octubre de 2022, cuando traspasamos el proyecto a una nueva agencia de desarrollo.',
 			],
+			source: {
+				label: 'Cifras de usuarios y valoración según las cita Primed Group en primedmind.com.',
+				href: 'https://primedmind.com',
+			},
 		},
 		challenge: {
 			eyebrow: 'El desafío',

@@ -22,6 +22,7 @@ export type UiStrings = {
 	language: string;
 	ogImageAlt: string;
 	defaultDescription: string;
+	caseStudiesServicesCta: string;
 };
 
 export const ui: Record<Locale, UiStrings> = {
@@ -48,6 +49,7 @@ export const ui: Record<Locale, UiStrings> = {
 		ogImageAlt: 'Mapache Softworks — thoughtful apps and product-minded software work',
 		defaultDescription:
 			'Independent software company for thoughtful Mac apps and product-minded engineering consulting.',
+		caseStudiesServicesCta: 'Explore our consulting services',
 	},
 	es: {
 		skipToContent: 'Saltar al contenido',
@@ -72,6 +74,7 @@ export const ui: Record<Locale, UiStrings> = {
 		ogImageAlt: 'Mapache Softworks — apps bien pensadas y software con enfoque de producto',
 		defaultDescription:
 			'Empresa de software independiente: apps de Mac bien pensadas y consultoría de ingeniería con enfoque de producto.',
+		caseStudiesServicesCta: 'Descubre nuestros servicios de consultoría',
 	},
 };
 

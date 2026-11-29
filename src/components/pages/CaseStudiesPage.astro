@@ -1,5 +1,9 @@
 ---
 import Layout from '../../layouts/Layout.astro';
+import craftstromLogo from '../../assets/case-studies/craftstrom/logo-white.webp';
+import mylunchLogo from '../../assets/case-studies/mylunch/logo.png';
+import bloomLogo from '../../assets/case-studies/bloom/logo.svg';
+import primedmindLogo from '../../assets/case-studies/primedmind/logo-dark.svg';
 import { caseStudies, type Locale } from '../../i18n';
 import { url } from '../../lib/url';
 
@@ -9,6 +13,13 @@ interface Props {
 
 const { locale } = Astro.props;
 const c = caseStudies[locale];
+
+const studyLogos: Record<string, { src: string; dark?: boolean }> = {
+	'/case-studies/craftstrom/': { src: craftstromLogo.src, dark: true },
+	'/case-studies/mylunch/': { src: mylunchLogo.src },
+	'/case-studies/bloom/': { src: bloomLogo.src },
+	'/case-studies/primedmind/': { src: primedmindLogo.src },
+};
 ---
 
 <Layout title={c.title} description={c.description} locale={locale} pagePath="/case-studies/">
@@ -24,6 +35,11 @@ const c = caseStudies[locale];
 		<div class="container grid two" style="margin-top: 32px">
 			{c.studies.map((study, i) => (
 				<article class="card reveal reveal-scale" style={`--reveal-delay: ${(i % 2) * 80}ms`}>
+					{studyLogos[study.href] && (
+						<div class:list={["study-logo", { dark: studyLogos[study.href].dark }]}>
+							<img src={studyLogos[study.href].src} alt="" loading="lazy" decoding="async" />
+						</div>
+					)}
 					<p class="eyebrow">{study.client}</p>
 					<h2>{study.title}</h2>
 					<p>{study.summary}</p>
@@ -40,5 +56,30 @@ const c = caseStudies[locale];
 	.card .card-actions {
 		margin: auto 0 0;
 		padding-top: 32px;
+	}
+
+	.study-logo {
+		display: inline-flex;
+		align-items: center;
+		align-self: flex-start;
+		height: 64px;
+		margin-bottom: 20px;
+		padding: 10px 16px;
+		border: 1px solid var(--color-line);
+		border-radius: 14px;
+		background: #ffffff;
+	}
+
+	.study-logo.dark {
+		border-color: transparent;
+		background: #00001d;
+	}
+
+	.study-logo img {
+		display: block;
+		max-width: 160px;
+		max-height: 40px;
+		width: auto;
+		height: auto;
 	}
 </style>

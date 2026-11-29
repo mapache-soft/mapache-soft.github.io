@@ -26,7 +26,7 @@ export const caseStudyCraftstrom: Record<Locale, CaseStudyCraftstromContent> = {
 	en: {
 		title: 'CraftStrom case study: rebuilding a smart-energy app | Mapache Softworks',
 		description:
-			"How Mapache Softworks built CraftStrom's smart-energy mobile app in 2018 and later led its full redesign and rebuild with React Native and Expo. Read the case study.",
+			"How Mapache Softworks built CraftStrom's smart-energy mobile app in 2018 and later led the rebuild and technical architecture of its redesigned app with React Native and Expo. Read the case study.",
 		eyebrow: 'Case study',
 		h1: 'CraftStrom: Rebuilding a smart-energy app for the long run',
 		lede: 'How we helped CraftStrom turn an unmaintained mobile app into a modern, maintainable product, from product planning through release and beyond.',
@@ -72,7 +72,7 @@ export const caseStudyCraftstrom: Record<Locale, CaseStudyCraftstromContent> = {
 			h2: 'A guided migration.',
 			paragraphs: [
 				'By 2023, the honest assessment was that the app needed replacing, not repairing. After a short technical spike, we began the rebuild in August 2023.',
-				'Rather than starting blind, we ran a guided migration: a fresh Expo application into which we deliberately carried over the parts of the old app worth keeping (the design language and the API layer) while rethinking structure, navigation, and release engineering from the ground up. The first new version was built and released to users, and development continued on the new foundation.',
+				'Rather than starting blind, we ran a guided migration: a fresh Expo application written in TypeScript, into which we deliberately carried over the parts of the old app worth keeping (the design language and the API layer) while rethinking structure, navigation, and release engineering from the ground up. The first new version was built and released to users, and development continued on the new foundation.',
 			],
 		},
 		role: {
@@ -132,6 +132,7 @@ export const caseStudyCraftstrom: Record<Locale, CaseStudyCraftstromContent> = {
 			h2: 'The stack behind the work.',
 			items: [
 				'React Native',
+				'TypeScript',
 				'Expo',
 				'Expo Router',
 				'EAS Build & Submit',
@@ -156,7 +157,7 @@ export const caseStudyCraftstrom: Record<Locale, CaseStudyCraftstromContent> = {
 	es: {
 		title: 'Caso de estudio CraftStrom: reconstrucción de una app de energía inteligente | Mapache Softworks',
 		description:
-			'Cómo Mapache Softworks creó la app de energía inteligente de CraftStrom en 2018 y dirigió después su rediseño y reconstrucción completos con React Native y Expo.',
+			'Cómo Mapache Softworks creó la app de energía inteligente de CraftStrom en 2018 y dirigió después la reconstrucción y la arquitectura técnica de la app rediseñada con React Native y Expo.',
 		eyebrow: 'Caso de estudio',
 		h1: 'CraftStrom: reconstruir una app de energía inteligente para el largo plazo',
 		lede: 'Cómo ayudamos a CraftStrom a convertir una app móvil sin mantenimiento en un producto moderno y mantenible: desde la planificación del producto hasta la release y más allá.',
@@ -194,7 +195,7 @@ export const caseStudyCraftstrom: Record<Locale, CaseStudyCraftstromContent> = {
 			eyebrow: 'La aplicación original',
 			h2: 'Construida desde el primer commit.',
 			paragraphs: [
-				'Creamos la primera app de CraftStrom desde cero en 2018: una aplicación de React Native que se emparejaba directamente con el hardware WiFi de CraftStrom desde el teléfono del cliente, guiaba a los usuarios en la configuración de dispositivos y visualizaba sus datos de energía. La construimos y publicamos hasta la versión 1.4, trabajando junto a otros desarrolladores y el ingeniero de backend, y nos ocupamos de las tareas esenciales y poco glamurosas de ser dueños de una app móvil: envíos a las tiendas, builds rotos, actualizaciones de SDK y los casos límite de comunicación con dispositivos que solo aparecen en los hogares de los clientes.',
+				'Creamos la primera app de CraftStrom desde cero en 2018: una aplicación «bare» de React Native que se emparejaba directamente con el hardware WiFi de CraftStrom desde el teléfono del cliente, guiaba a los usuarios en la configuración de dispositivos y visualizaba sus datos de energía. La construimos y publicamos hasta la versión 1.4, trabajando junto a otros desarrolladores y el ingeniero de backend, y nos ocupamos de las tareas esenciales y poco glamurosas de ser dueños de una app móvil: envíos a las tiendas, builds rotos, actualizaciones de SDK y los casos límite de comunicación con dispositivos que solo aparecen en los hogares de los clientes.',
 			],
 		},
 		rewrite: {
@@ -202,7 +203,7 @@ export const caseStudyCraftstrom: Record<Locale, CaseStudyCraftstromContent> = {
 			h2: 'Una migración guiada, no un comienzo a ciegas.',
 			paragraphs: [
 				'En 2023, la evaluación honesta era que la app necesitaba ser reemplazada, no reparada. Tras un breve spike técnico, comenzamos la reconstrucción en agosto de 2023.',
-				'En lugar de empezar a ciegas, hicimos una migración guiada: una aplicación Expo nueva a la que trasladamos deliberadamente las partes de la app antigua que merecía la pena conservar (el lenguaje de diseño y la capa de API) mientras repensábamos la estructura, la navegación y la ingeniería de releases desde cero. La primera nueva versión se construyó y se publicó para los usuarios, y el desarrollo continuó sobre la nueva base.',
+				'En lugar de empezar a ciegas, hicimos una migración guiada: una aplicación nueva de Expo escrita en TypeScript, a la que trasladamos deliberadamente las partes de la app antigua que merecía la pena conservar (el lenguaje de diseño y la capa de API) mientras repensábamos la estructura, la navegación y la ingeniería de releases desde cero. La primera nueva versión se construyó y se publicó para los usuarios, y el desarrollo continuó sobre la nueva base.',
 			],
 		},
 		role: {
@@ -262,6 +263,7 @@ export const caseStudyCraftstrom: Record<Locale, CaseStudyCraftstromContent> = {
 			h2: 'El stack detrás del trabajo.',
 			items: [
 				'React Native',
+				'TypeScript',
 				'Expo',
 				'Expo Router',
 				'EAS Build & Submit',
