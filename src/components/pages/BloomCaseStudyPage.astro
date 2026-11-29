@@ -1,0 +1,193 @@
+---
+import { Image } from 'astro:assets';
+import Layout from '../../layouts/Layout.astro';
+import bloomLogo from '../../assets/case-studies/bloom/logo.svg';
+import screenshotSystem from '../../assets/case-studies/bloom/screenshot-1.png';
+import screenshotInstructions from '../../assets/case-studies/bloom/screenshot-3.png';
+import screenshotReport from '../../assets/case-studies/bloom/screenshot-5.png';
+import { caseStudyBloom, type Locale } from '../../i18n';
+
+interface Props {
+	locale: Locale;
+}
+
+const { locale } = Astro.props;
+const c = caseStudyBloom[locale];
+
+const screenshots = [screenshotSystem, screenshotInstructions, screenshotReport];
+
+const proseSections = [c.overview, c.challenge, c.system, c.medical];
+
+---
+
+<Layout title={c.title} description={c.description} locale={locale} pagePath="/case-studies/bloom/">
+	<section class="hero">
+		<div class="container">
+			<p class="eyebrow">{c.eyebrow}</p>
+			<h1>{c.h1}</h1>
+			<p class="lede">{c.lede}</p>
+		</div>
+	</section>
+
+	<section>
+		<div class="container">
+			<div class="panel reveal reveal-scale">
+				<div class="client-logo">
+					<img
+						src={bloomLogo.src}
+						alt={c.logoAlt}
+						width="72"
+						height="72"
+						loading="lazy"
+						decoding="async"
+					/>
+				</div>
+				<ul class="list">
+					{c.meta.map((item) => (
+						<li>
+							<strong>{item.label}:</strong>{' '}
+							{item.href ? (
+								<a href={item.href} rel="noopener noreferrer" target="_blank">{item.value}</a>
+							) : (
+								item.value
+							)}
+						</li>
+					))}
+				</ul>
+			</div>
+		</div>
+	</section>
+
+	<section>
+		<div class="container">
+			<div class="reveal reveal-left">
+				<p class="eyebrow">{c.media.eyebrow}</p>
+				<h2>{c.media.h2}</h2>
+			</div>
+			<div class="grid" style="margin-top: 32px">
+				{screenshots.map((screenshot, i) => (
+					<Image
+						class="app-screenshot reveal reveal-scale"
+						style={`--reveal-delay: ${(i % 3) * 80}ms`}
+						src={screenshot}
+						alt={c.media.screenshots[i]}
+						widths={[300, 600]}
+						sizes="(min-width: 900px) 33vw, 100vw"
+						format="webp"
+						loading="lazy"
+						decoding="async"
+					/>
+				))}
+			</div>
+		</div>
+	</section>
+
+	{proseSections.map((section) => (
+		<section>
+			<div class="container split">
+				<div class="reveal reveal-left">
+					<p class="eyebrow">{section.eyebrow}</p>
+					<h2>{section.h2}</h2>
+				</div>
+				<div class="panel reveal reveal-right" style="--reveal-delay: 90ms">
+					{section.paragraphs.map((paragraph) => (
+						<p>{paragraph}</p>
+					))}
+				</div>
+			</div>
+		</section>
+	))}
+
+	<section>
+		<div class="container split">
+			<div class="reveal reveal-left">
+				<p class="eyebrow">{c.role.eyebrow}</p>
+				<h2>{c.role.h2}</h2>
+			</div>
+			<div class="panel reveal reveal-right" style="--reveal-delay: 90ms">
+				<p>{c.role.intro}</p>
+				<ul class="list">
+					{c.role.items.map((item) => (
+						<li>
+							<strong>{item.label}</strong> {item.text}
+						</li>
+					))}
+				</ul>
+				<p>{c.role.outro}</p>
+			</div>
+		</div>
+	</section>
+
+	<section>
+		<div class="container split">
+			<div class="reveal reveal-left">
+				<p class="eyebrow">{c.results.eyebrow}</p>
+				<h2>{c.results.h2}</h2>
+			</div>
+			<div class="panel reveal reveal-right" style="--reveal-delay: 90ms">
+				<ul class="list">
+					{c.results.items.map((item) => (
+						<li>{item}</li>
+					))}
+				</ul>
+			</div>
+		</div>
+	</section>
+
+	<section>
+		<div class="container split">
+			<div class="reveal reveal-left">
+				<p class="eyebrow">{c.technologies.eyebrow}</p>
+				<h2>{c.technologies.h2}</h2>
+			</div>
+			<div class="panel reveal reveal-right" style="--reveal-delay: 90ms">
+				<ul class="list">
+					{c.technologies.items.map((item) => (
+						<li>{item}</li>
+					))}
+				</ul>
+			</div>
+		</div>
+	</section>
+
+	<section>
+		<div class="container split">
+			<div class="reveal reveal-left">
+				<p class="eyebrow">{c.closing.eyebrow}</p>
+				<h2>{c.closing.h2}</h2>
+			</div>
+			<div class="panel reveal reveal-right" style="--reveal-delay: 90ms">
+				<p>{c.closing.paragraph}</p>
+				<div class="card-actions">
+					<a class="button" href="mailto:hola@mapache-soft.com">{c.closing.cta}</a>
+				</div>
+			</div>
+		</div>
+	</section>
+</Layout>
+
+<style>
+	.client-logo {
+		display: inline-block;
+		background: #ffffff;
+		padding: 16px 24px;
+		border: 1px solid var(--color-line);
+		border-radius: 16px;
+		margin-bottom: 24px;
+	}
+
+	.client-logo img {
+		display: block;
+		width: 72px;
+		height: auto;
+	}
+
+	.app-screenshot {
+		display: block;
+		width: 100%;
+		height: auto;
+		border: 1px solid var(--color-line);
+		border-radius: 16px;
+	}
+
+</style>
