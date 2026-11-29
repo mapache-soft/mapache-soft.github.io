@@ -122,7 +122,7 @@ export const services: Record<Locale, ServicesContent> = {
 		work: {
 			eyebrow: 'Selected work',
 			h2: 'See how this looks in practice.',
-			body: 'Our case studies go into depth on real engagements: how we rebuilt CraftStrom’s smart-energy mobile app with React Native and Expo, how a decade-long partnership with Meet & Eat connects workplace food ordering to terminals, RFID, card payments, and printing, and how native Swift work for Bloom Diagnostics brought a medical self-testing system to the iPhone.',
+			body: 'Our case studies go into depth on real engagements: how we rebuilt CraftStrom’s smart-energy mobile app with React Native and Expo, how a decade-long partnership with Meet & Eat connects workplace food ordering to terminals, RFID, card payments, and printing, how native Swift work for Bloom Diagnostics brought a medical self-testing system to the iPhone, and how we revitalised the Primed Mind mindset app on iOS and Android before handing it over to a new agency.',
 			cta: 'Read the case studies',
 		},
 	},
@@ -210,7 +210,7 @@ export const services: Record<Locale, ServicesContent> = {
 		work: {
 			eyebrow: 'Trabajo seleccionado',
 			h2: 'Mira cómo es esto en la práctica.',
-			body: 'Nuestros casos de estudio profundizan en proyectos reales: cómo reconstruimos la app móvil de energía inteligente de CraftStrom con React Native y Expo, cómo una colaboración de más de una década con Meet & Eat conecta los pedidos de comida en empresas con terminales, RFID, pagos con tarjeta e impresión, y cómo el desarrollo nativo en Swift para Bloom Diagnostics llevó un sistema de autodiagnóstico médico al iPhone.',
+			body: 'Nuestros casos de estudio profundizan en proyectos reales: cómo reconstruimos la app móvil de energía inteligente de CraftStrom con React Native y Expo, cómo una colaboración de más de una década con Meet & Eat conecta los pedidos de comida en empresas con terminales, RFID, pagos con tarjeta e impresión, cómo el desarrollo nativo en Swift para Bloom Diagnostics llevó un sistema de autodiagnóstico médico al iPhone, y cómo revitalizamos la app de bienestar mental Primed Mind en iOS y Android antes de traspasarla a una nueva agencia.',
 			cta: 'Leer los casos de estudio',
 		},
 	},

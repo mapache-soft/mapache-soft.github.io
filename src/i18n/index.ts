@@ -18,6 +18,7 @@ export { caseStudies } from './pages/case-studies';
 export { caseStudyCraftstrom } from './pages/case-study-craftstrom';
 export { caseStudyMylunch } from './pages/case-study-mylunch';
 export { caseStudyBloom } from './pages/case-study-bloom';
+export { caseStudyPrimedmind } from './pages/case-study-primedmind';
 export { about } from './pages/about';
 export { notFound } from './pages/not-found';
 export { impressum } from './pages/impressum';

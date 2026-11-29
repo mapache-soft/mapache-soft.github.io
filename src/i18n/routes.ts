@@ -10,6 +10,7 @@ export const pageRoutes = [
 	{ id: 'case-study-craftstrom', segments: ['case-studies', 'craftstrom'] },
 	{ id: 'case-study-mylunch', segments: ['case-studies', 'mylunch'] },
 	{ id: 'case-study-bloom', segments: ['case-studies', 'bloom'] },
+	{ id: 'case-study-primedmind', segments: ['case-studies', 'primedmind'] },
 	{ id: 'about', segments: ['about'] },
 	{ id: 'impressum', segments: ['impressum'] },
 	{ id: 'privacy', segments: ['privacy'] },

@@ -48,6 +48,14 @@ export const caseStudies: Record<Locale, CaseStudiesContent> = {
 				cta: 'Read the case study',
 				href: '/case-studies/bloom/',
 			},
+			{
+				client: 'Primed Mind',
+				title: 'Revitalising a stagnant mobile app, and handing it over well',
+				summary:
+					"Primed Mind's mindset and hypnosis app had gone quiet on an ageing React Native codebase. From 2020 to 2022 we made it buildable and modern again, shipped Sign in with Apple and subscription features, kept releases flowing on iOS and Android, and handed the project over to a new development agency.",
+				cta: 'Read the case study',
+				href: '/case-studies/primedmind/',
+			},
 		],
 	},
 	es: {
@@ -81,6 +89,14 @@ export const caseStudies: Record<Locale, CaseStudiesContent> = {
 					'Bloom Diagnostics se propuso llevar los análisis de sangre de nivel de laboratorio al hogar. En 2019 trabajamos directamente con su equipo en la app iOS en Swift: arquitectura de la app, comunicación con el dispositivo Bloom Lab, el flujo guiado del test y el Bloom Report personalizado, dentro de las exigencias de un producto médico.',
 				cta: 'Leer el caso de estudio',
 				href: '/case-studies/bloom/',
+			},
+			{
+				client: 'Primed Mind',
+				title: 'Revitalizar una app móvil estancada y traspasarla bien',
+				summary:
+					'La app de mentalidad e hipnosis de Primed Mind se había quedado quieta sobre un codebase React Native envejecido. De 2020 a 2022 la hicimos compilable y moderna de nuevo, lanzamos Sign in with Apple y funciones de suscripción, mantuvimos el ritmo de releases en iOS y Android, y traspasamos el proyecto a una nueva agencia de desarrollo.',
+				cta: 'Leer el caso de estudio',
+				href: '/case-studies/primedmind/',
 			},
 		],
 	},
