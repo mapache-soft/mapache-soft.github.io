@@ -634,8 +634,20 @@ const organizationJsonLd = {
 	}
 
 	.list li {
-		border-left: 3px solid var(--color-accent);
-		padding-left: 16px;
+		padding-left: 1.2em;
+		position: relative;
+	}
+
+	.list li::before {
+		content: "";
+		position: absolute;
+		left: 0;
+		top: 0.8em;
+		transform: translateY(-50%);
+		width: 6px;
+		height: 6px;
+		border-radius: 50%;
+		background: var(--color-accent);
 	}
 
 	.site-footer {
