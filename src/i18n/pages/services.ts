@@ -24,6 +24,19 @@ export type ServicesContent = {
 		items: string[];
 		cta: string;
 	};
+	education: {
+		eyebrow: string;
+		h2: string;
+		body: string;
+		topicsLabel: string;
+		topics: string[];
+		teaching: {
+			h3: string;
+			items: { before: string; linkText?: string; after?: string }[];
+		};
+		tailored: string;
+		cta: string;
+	};
 	collab: {
 		eyebrow: string;
 		h2: string;
@@ -54,6 +67,7 @@ export const services: Record<Locale, ServicesContent> = {
 					'Custom software development for web, mobile, and desktop.',
 					'Backend systems and APIs.',
 					'System integrations that connect the tools you already use.',
+					'Quality engineering: Playwright end-to-end testing, API and integration testing, regression testing, and release validation.',
 					'Improvements, maintenance, and modernization of existing software.',
 				],
 			},
@@ -109,6 +123,33 @@ export const services: Record<Locale, ServicesContent> = {
 			],
 			cta: 'Explore a partnership',
 		},
+		education: {
+			eyebrow: 'Developer education',
+			h2: 'Help your developers learn by building real things.',
+			body: 'Practical workshops, technical mentoring, and learning materials that help engineering teams build confidence and improve their day-to-day work.',
+			topicsLabel: 'Potential topics',
+			topics: [
+				'JavaScript and TypeScript.',
+				'HTML, CSS, and modern frontend development.',
+				'API development and integrations.',
+				'Automated testing with Playwright.',
+				'Developer tooling and engineering workflows.',
+			],
+			teaching: {
+				h3: 'Teaching experience',
+				items: [
+					{ before: 'Teaching CSS at UpLeveled every semester for several years.' },
+					{ before: 'Delivered a full-day TypeScript workshop for kununu.' },
+					{
+						before: 'Run an annual free HTML and JavaScript bootcamp through ',
+						linkText: 'Bad Website Club',
+						after: ', a community education project.',
+					},
+				],
+			},
+			tailored: 'Every workshop is tailored to your team’s experience, technology stack, and practical goals.',
+			cta: 'Discuss a workshop',
+		},
 		collab: {
 			eyebrow: 'Collaboration style',
 			h2: 'Direct collaboration, pragmatic decisions.',
@@ -142,6 +183,7 @@ export const services: Record<Locale, ServicesContent> = {
 					'Desarrollo de software a medida para web, móvil y escritorio.',
 					'Sistemas backend y APIs.',
 					'Integraciones que conectan las herramientas que ya usas.',
+					'Ingeniería de calidad: tests end-to-end con Playwright, tests de API e integración, pruebas de regresión y validación de releases.',
 					'Mejoras, mantenimiento y modernización de software existente.',
 				],
 			},
@@ -197,6 +239,33 @@ export const services: Record<Locale, ServicesContent> = {
 			],
 			cta: 'Hablemos de una colaboración',
 		},
+		education: {
+			eyebrow: 'Formación para desarrolladores',
+			h2: 'Ayuda a tu equipo a aprender construyendo cosas reales.',
+			body: 'Talleres prácticos, mentoría técnica y materiales de aprendizaje que ayudan a equipos de ingeniería a ganar confianza y mejorar su trabajo día a día.',
+			topicsLabel: 'Temas posibles',
+			topics: [
+				'JavaScript y TypeScript.',
+				'HTML, CSS y desarrollo frontend moderno.',
+				'Desarrollo de APIs e integraciones.',
+				'Testing automatizado con Playwright.',
+				'Herramientas de desarrollo y flujos de trabajo de ingeniería.',
+			],
+			teaching: {
+				h3: 'Experiencia docente',
+				items: [
+					{ before: 'Enseñamos CSS en UpLeveled cada semestre desde hace varios años.' },
+					{ before: 'Impartimos un taller de TypeScript de día completo para kununu.' },
+					{
+						before: 'Organizamos un bootcamp anual y gratuito de HTML y JavaScript a través de ',
+						linkText: 'Bad Website Club',
+						after: ', un proyecto de educación comunitaria.',
+					},
+				],
+			},
+			tailored: 'Cada taller se adapta a la experiencia, el stack tecnológico y los objetivos prácticos de tu equipo.',
+			cta: 'Hablemos de un taller',
+		},
 		collab: {
 			eyebrow: 'Cómo colaboramos',
 			h2: 'Colaboración directa, decisiones pragmáticas.',
@@ -230,6 +299,7 @@ export const services: Record<Locale, ServicesContent> = {
 					'Individuelle Softwareentwicklung für Web, Mobile und Desktop.',
 					'Backend-Systeme und APIs.',
 					'Integrationen, die deine bestehenden Tools miteinander verbinden.',
+					'Quality Engineering: End-to-End-Tests mit Playwright, API- und Integrationstests, Regressionstests und Release-Validierung.',
 					'Verbesserung, Wartung und Modernisierung bestehender Software.',
 				],
 			},
@@ -284,6 +354,33 @@ export const services: Record<Locale, ServicesContent> = {
 				'Zusätzliche Entwicklungskapazität, wenn Projekte wachsen.',
 			],
 			cta: 'Partnerschaft erkunden',
+		},
+		education: {
+			eyebrow: 'Entwickler-Schulungen',
+			h2: 'Dein Team lernt am besten, indem es echte Dinge baut.',
+			body: 'Praktische Workshops, technisches Mentoring und Lernmaterialien, die Entwicklungsteams Sicherheit geben und ihre tägliche Arbeit verbessern.',
+			topicsLabel: 'Mögliche Themen',
+			topics: [
+				'JavaScript und TypeScript.',
+				'HTML, CSS und moderne Frontend-Entwicklung.',
+				'API-Entwicklung und Integrationen.',
+				'Automatisiertes Testen mit Playwright.',
+				'Entwickler-Tools und Engineering-Workflows.',
+			],
+			teaching: {
+				h3: 'Lehrerfahrung',
+				items: [
+					{ before: 'Wir unterrichten seit mehreren Jahren jedes Semester CSS bei UpLeveled.' },
+					{ before: 'Wir haben einen ganztägigen TypeScript-Workshop für kununu gehalten.' },
+					{
+						before: 'Wir veranstalten jährlich ein kostenloses HTML- und JavaScript-Bootcamp über ',
+						linkText: 'Bad Website Club',
+						after: ', ein Community-Bildungsprojekt.',
+					},
+				],
+			},
+			tailored: 'Jeder Workshop wird auf die Erfahrung, den Technologie-Stack und die praktischen Ziele deines Teams zugeschnitten.',
+			cta: 'Workshop besprechen',
 		},
 		collab: {
 			eyebrow: 'Wie wir zusammenarbeiten',

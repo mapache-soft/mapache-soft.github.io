@@ -81,6 +81,38 @@ const c = services[locale];
 	<section>
 		<div class="container split">
 			<div class="reveal reveal-left">
+				<p class="eyebrow">{c.education.eyebrow}</p>
+				<h2>{c.education.h2}</h2>
+			</div>
+			<div class="panel reveal reveal-right" style="--reveal-delay: 90ms">
+				<p>{c.education.body}</p>
+				<h3>{c.education.topicsLabel}</h3>
+				<ul class="list">
+					{c.education.topics.map((topic) => (
+						<li>{topic}</li>
+					))}
+				</ul>
+				<h3>{c.education.teaching.h3}</h3>
+				<ul class="list">
+					{c.education.teaching.items.map((item) => (
+						<li>
+							{item.before}
+							{item.linkText && <a href="https://badwebsite.club">{item.linkText}</a>}
+							{item.after}
+						</li>
+					))}
+				</ul>
+				<p>{c.education.tailored}</p>
+				<div class="card-actions">
+					<a class="button" href="mailto:hola@mapache-soft.com">{c.education.cta}</a>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<section>
+		<div class="container split">
+			<div class="reveal reveal-left">
 				<p class="eyebrow">{c.collab.eyebrow}</p>
 				<h2>{c.collab.h2}</h2>
 			</div>
@@ -109,3 +141,13 @@ const c = services[locale];
 		</div>
 	</section>
 </Layout>
+
+<style>
+	.panel h3 {
+		margin-top: 28px;
+	}
+
+	.panel h3 + .list {
+		margin-top: 14px;
+	}
+</style>

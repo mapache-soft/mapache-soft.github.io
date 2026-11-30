@@ -21,7 +21,15 @@ export type AboutContent = {
 			ctaHello: string;
 			ctaServices: string;
 		};
-	cards: {
+		teaching: {
+			eyebrow: string;
+			h2: string;
+			p1Before: string;
+			p1Link: string;
+			p1After: string;
+			p2: string;
+		};
+		cards: {
 		location: { title: string; body: string };
 		company: { title: string; bodyBefore: string; impressum: string; bodyAfter: string };
 		contact: { title: string; bodyBefore: string; bodyAfter: string };
@@ -67,6 +75,15 @@ export const about: Record<Locale, AboutContent> = {
 			p3: 'The two sides of the company feed each other. Building and maintaining our own products, like Renamer and Archiver, is where our product engineering experience comes from. Consulting is how we apply that experience to the technical challenges of other businesses.',
 			ctaHello: 'Say hello',
 			ctaServices: 'See services',
+		},
+		teaching: {
+			eyebrow: 'Teaching',
+			h2: 'Engineering through teaching.',
+			p1Before:
+				'Carmen enjoys helping developers become more confident and independent. Alongside building software, she teaches CSS at UpLeveled, has delivered corporate TypeScript training for kununu, and runs an annual free HTML and JavaScript bootcamp through ',
+			p1Link: 'Bad Website Club',
+			p1After: '.',
+			p2: 'For Mapache, that experience translates into practical developer workshops, mentoring, and technical enablement for teams.',
 		},
 		cards: {
 			location: {
@@ -125,6 +142,15 @@ export const about: Record<Locale, AboutContent> = {
 			ctaHello: 'Escríbenos',
 			ctaServices: 'Ver servicios',
 		},
+		teaching: {
+			eyebrow: 'Docencia',
+			h2: 'Ingeniería a través de la enseñanza.',
+			p1Before:
+				'A Carmen le encanta ayudar a otras personas desarrolladoras a ganar confianza e independencia. Además de construir software, enseña CSS en UpLeveled, ha impartido formación corporativa de TypeScript para kununu y organiza un bootcamp anual y gratuito de HTML y JavaScript a través de ',
+			p1Link: 'Bad Website Club',
+			p1After: '.',
+			p2: 'Para Mapache, esa experiencia se traduce en talleres prácticos para desarrolladores, mentoría y habilitación técnica para equipos.',
+		},
 		cards: {
 			location: {
 				title: 'Ubicación',
@@ -181,6 +207,15 @@ export const about: Record<Locale, AboutContent> = {
 			p3: 'Die beiden Bereiche des Unternehmens ergänzen sich gegenseitig. Wir entwickeln und pflegen unsere eigenen Produkte wie Renamer und Archiver – daraus schöpfen wir unsere Erfahrung in der Produktentwicklung. In der Beratung bringen wir diese Erfahrung in die technischen Herausforderungen anderer Unternehmen ein.',
 			ctaHello: 'Sag Hallo',
 			ctaServices: 'Leistungen ansehen',
+		},
+		teaching: {
+			eyebrow: 'Lehre',
+			h2: 'Entwicklung durch Lehre.',
+			p1Before:
+				'Carmen hilft Entwicklerinnen und Entwicklern gerne dabei, sicherer und unabhängiger zu werden. Neben der Softwareentwicklung unterrichtet sie CSS bei UpLeveled, hat eine firmeninterne TypeScript-Schulung für kununu gehalten und veranstaltet jährlich ein kostenloses HTML- und JavaScript-Bootcamp über ',
+			p1Link: 'Bad Website Club',
+			p1After: '.',
+			p2: 'Für Mapache bedeutet diese Erfahrung praktische Entwickler-Workshops, Mentoring und technische Befähigung für Teams.',
 		},
 		cards: {
 			location: {

@@ -34,6 +34,12 @@ export type HomeContent = {
 		ctaMail: string;
 		ctaServices: string;
 	};
+	workshop: {
+		eyebrow: string;
+		h2: string;
+		body: string;
+		cta: string;
+	};
 };
 
 export const home: Record<Locale, HomeContent> = {
@@ -85,6 +91,12 @@ export const home: Record<Locale, HomeContent> = {
 			ctaMail: 'Start a conversation',
 			ctaServices: 'Services structure',
 		},
+		workshop: {
+			eyebrow: 'Developer workshops',
+			h2: 'Need to level up your engineering team?',
+			body: 'Practical JavaScript, TypeScript, frontend, and testing workshops for engineering teams. Tailored to your stack and delivered by someone who builds software as well as teaches it.',
+			cta: 'Discuss a workshop',
+		},
 	},
 	es: {
 		title: 'Mapache Softworks — Software independiente. Ingeniería bien pensada.',
@@ -134,6 +146,12 @@ export const home: Record<Locale, HomeContent> = {
 			ctaMail: 'Escríbenos',
 			ctaServices: 'Ver servicios',
 		},
+		workshop: {
+			eyebrow: 'Talleres para desarrolladores',
+			h2: '¿Quieres que tu equipo de ingeniería suba de nivel?',
+			body: 'Talleres prácticos de JavaScript, TypeScript, frontend y testing para equipos de ingeniería. Adaptados a tu stack e impartidos por alguien que construye software y también lo enseña.',
+			cta: 'Hablemos de un taller',
+		},
 	},
 	de: {
 		title: 'Mapache Softworks — Unabhängige Software. Durchdachte Entwicklung.',
@@ -182,6 +200,12 @@ export const home: Record<Locale, HomeContent> = {
 			],
 			ctaMail: 'Kontakt aufnehmen',
 			ctaServices: 'Leistungen im Überblick',
+		},
+		workshop: {
+			eyebrow: 'Workshops für Entwickler',
+			h2: 'Möchtest du dein Entwicklungsteam weiterbringen?',
+			body: 'Praktische Workshops zu JavaScript, TypeScript, Frontend und Testing für Entwicklungsteams. Zugeschnitten auf deinen Stack und gehalten von jemandem, der Software entwickelt und unterrichtet.',
+			cta: 'Workshop besprechen',
 		},
 	},
 };

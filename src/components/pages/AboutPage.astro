@@ -72,6 +72,23 @@ const c = about[locale];
 	</section>
 
 	<section>
+		<div class="container split">
+			<div class="reveal reveal-left">
+				<p class="eyebrow">{c.teaching.eyebrow}</p>
+				<h2>{c.teaching.h2}</h2>
+			</div>
+			<div class="panel reveal reveal-right" style="--reveal-delay: 90ms">
+				<p>
+					{c.teaching.p1Before}
+					<a href="https://badwebsite.club">{c.teaching.p1Link}</a>
+					{c.teaching.p1After}
+				</p>
+				<p>{c.teaching.p2}</p>
+			</div>
+		</div>
+	</section>
+
+	<section>
 		<div class="container grid">
 			<article class="card reveal reveal-scale" style="--reveal-delay: 0ms">
 				<h3>{c.cards.location.title}</h3>
