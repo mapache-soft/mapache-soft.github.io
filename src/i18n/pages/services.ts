@@ -131,7 +131,7 @@ export const services: Record<Locale, ServicesContent> = {
 		description:
 			'Ingeniería de software, consultoría de arquitectura y automatización con Mapache Softworks, una empresa de software independiente en Viena.',
 		eyebrow: 'Ingeniería y consultoría',
-		h1: 'Ingeniería con experiencia, del primer boceto al software entregado.',
+		h1: 'Ingeniería experta, del primer boceto al software entregado.',
 		lede: 'Combinamos arquitectura, criterio técnico e implementación práctica para ayudar a empresas a tomar mejores decisiones técnicas, reducir complejidad innecesaria y construir software fiable y mantenible.',
 		cta: 'Hablemos de tu proyecto',
 		categories: [
@@ -152,24 +152,24 @@ export const services: Record<Locale, ServicesContent> = {
 					'Arquitectura de software y evaluaciones de arquitectura.',
 					'Estrategia técnica, selección de tecnología y hojas de ruta.',
 					'Consultoría de ingeniería y due diligence técnica.',
-					'Liderazgo técnico fraccionado en etapas de crecimiento o transición.',
+					'Dirección técnica externa a tiempo parcial en etapas de crecimiento o transición.',
 				],
 			},
 			{
-				eyebrow: 'Automatización y capacitación',
+				eyebrow: 'Automatización y formación',
 				h2: 'Menos trabajo repetitivo, equipos más fuertes.',
 				items: [
 					'Automatización de procesos de negocio y flujos de trabajo con IA.',
 					'Herramientas internas que eliminan trabajo repetitivo.',
 					'Talleres para desarrolladores y formación técnica.',
-					'Relaciones con desarrolladores: contenido técnico, demos, charlas y adopción de productos pensados para desarrolladores.',
+					'Relaciones con la comunidad de desarrolladores: contenido técnico, demos, charlas y adopción de productos para desarrolladores.',
 					'Prácticas de ingeniería, documentación y mentoría.',
 				],
 			},
 		],
 		audiences: {
 			eyebrow: 'Con quién trabajamos',
-			h2: 'Útil en cada etapa de complejidad técnica.',
+			h2: 'Útiles en cualquier nivel de complejidad técnica.',
 			cards: [
 				{
 					title: 'Fundadores y empresas tecnológicas en crecimiento',
@@ -201,7 +201,7 @@ export const services: Record<Locale, ServicesContent> = {
 			eyebrow: 'Cómo colaboramos',
 			h2: 'Colaboración directa, decisiones pragmáticas.',
 			items: [
-				'Llamadas de descubrimiento que convierten problemas difusos en opciones concretas.',
+				'Llamadas iniciales que convierten problemas difusos en opciones concretas.',
 				'Asesorías cortas de estrategia, arquitectura o dirección de producto.',
 				'Sprints de implementación con alcance claro y buena documentación de entrega.',
 				'Trabajo remoto en Europa y más allá, con Viena como base.',

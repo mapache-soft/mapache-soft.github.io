@@ -84,7 +84,7 @@ export const privacy: Record<Locale, PrivacyContent> = {
 			},
 			{
 				label: 'Uso de las apps:',
-				text: 'Nuestras apps procesan archivos en tu dispositivo por defecto y no envían contenidos ni nombres de archivo a nuestros servidores, salvo que una función lo pida de forma explícita.',
+				text: 'Nuestras apps procesan archivos en tu dispositivo por defecto y no envían contenidos ni nombres de archivo a nuestros servidores, salvo que una función lo requiera explícitamente.',
 			},
 		],
 		basisHeading: 'Base legal',
@@ -95,7 +95,7 @@ export const privacy: Record<Locale, PrivacyContent> = {
 			'Conservamos datos personales solo el tiempo necesario para el fin con el que se recopilaron, o el que exija la ley.',
 		rightsHeading: 'Tus derechos',
 		rightsBody:
-			'Según el RGPD, tienes derecho de acceso, rectificación, eliminación, limitación del tratamiento, oposición y portabilidad. Puedes escribirnos en cualquier momento para ejercerlos.',
+			'Según el RGPD, tienes derecho de acceso, rectificación, supresión, limitación del tratamiento, oposición y portabilidad de tus datos. Puedes escribirnos en cualquier momento para ejercerlos.',
 		thirdHeading: 'Servicios de terceros',
 		thirdBody:
 			'Podemos enlazar a sitios externos o usar proveedores de hosting y comunicación. Esos proveedores tratan datos según sus propias políticas de privacidad.',

@@ -64,13 +64,13 @@ export const caseStudies: Record<Locale, CaseStudiesContent> = {
 			'Proyectos de ingeniería reales de Mapache Softworks: desarrollo de producto a largo plazo, arquitectura y modernización para clientes.',
 		eyebrow: 'Casos de estudio',
 		h1: 'Trabajo seleccionado, a fondo.',
-		lede: 'Una mirada a cómo trabajamos con nuestros clientes a largo plazo: visión de producto, ingeniería práctica y responsabilidad técnica que va más allá de cualquier release.',
+		lede: 'Una mirada a cómo trabajamos con nuestros clientes a largo plazo: visión de producto, ingeniería práctica y responsabilidad técnica que va más allá de cualquier lanzamiento.',
 		studies: [
 			{
 				client: 'CraftStrom',
 				title: 'Reconstruir una app de energía inteligente para el largo plazo',
 				summary:
-					'El hardware de energía inteligente de CraftStrom necesitaba una app fiable. Creamos la aplicación móvil original en 2018 y luego dirigimos la reconstrucción y la arquitectura técnica de la app rediseñada con React Native y Expo: desde la planificación del producto hasta las releases y años de orientación técnica.',
+					'El hardware de energía inteligente de CraftStrom necesitaba una app fiable. Creamos la aplicación móvil original en 2018 y luego dirigimos la reconstrucción y la arquitectura técnica de la app rediseñada con React Native y Expo: desde la planificación del producto hasta la gestión de lanzamientos y años de acompañamiento técnico.',
 				cta: 'Leer el caso de estudio',
 				href: '/case-studies/craftstrom/',
 			},
@@ -78,7 +78,7 @@ export const caseStudies: Record<Locale, CaseStudiesContent> = {
 				client: 'Meet & Eat',
 				title: 'Ingeniería de un ecosistema completo de pedidos de comida, del software al hardware',
 				summary:
-					'El almuerzo en el trabajo es fácil de pedir y difícil de entregar. Desde 2014 somos el socio externo de ingeniería de Meet & Eat en myLunch.app: pedidos en kioscos, identificación RFID, bases del TPV y pagos con tarjeta, conectando el pedido del empleado con cocinas, terminales e impresoras. La colaboración continúa hoy.',
+					'Desde 2014 somos el socio externo de ingeniería de Meet & Eat en myLunch.app: pedidos en kioscos, identificación RFID, bases del TPV y pagos con tarjeta, conectando el pedido del empleado con cocinas, terminales e impresoras. La colaboración continúa hoy.',
 				cta: 'Leer el caso de estudio',
 				href: '/case-studies/mylunch/',
 			},
@@ -86,7 +86,7 @@ export const caseStudies: Record<Locale, CaseStudiesContent> = {
 				client: 'Bloom Diagnostics',
 				title: 'Ingeniería iOS para un sistema de autodiagnóstico médico',
 				summary:
-					'Bloom Diagnostics se propuso llevar los análisis de sangre de nivel de laboratorio al hogar. En 2019 trabajamos directamente con su equipo en la app iOS en Swift: arquitectura de la app, comunicación con el dispositivo Bloom Lab, el flujo guiado del test y el Bloom Report personalizado, dentro de las exigencias de un producto médico.',
+					'Bloom Diagnostics se propuso llevar los análisis de sangre con precisión de laboratorio al hogar. En 2019 trabajamos directamente con su equipo en la app iOS en Swift: arquitectura de la app, comunicación con el dispositivo Bloom Lab, el flujo guiado del test y el Bloom Report personalizado, dentro de las exigencias de un producto médico.',
 				cta: 'Leer el caso de estudio',
 				href: '/case-studies/bloom/',
 			},
@@ -94,7 +94,7 @@ export const caseStudies: Record<Locale, CaseStudiesContent> = {
 				client: 'Primed Mind',
 				title: 'Revitalizar una app móvil estancada y traspasarla bien',
 				summary:
-					'La app de mentalidad e hipnosis de Primed Mind se había quedado quieta sobre un codebase React Native envejecido. De 2020 a 2022 la hicimos compilable y moderna de nuevo, lanzamos Sign in with Apple y funciones de suscripción, mantuvimos el ritmo de releases en iOS y Android, y traspasamos el proyecto a una nueva agencia de desarrollo.',
+					'La app de bienestar mental e hipnosis de Primed Mind se había quedado quieta sobre una base de código React Native obsoleta. De 2020 a 2022 la hicimos compilable y moderna de nuevo, lanzamos Sign in with Apple y funciones de suscripción, mantuvimos el ritmo de lanzamientos en iOS y Android, y traspasamos el proyecto a una nueva agencia de desarrollo.',
 				cta: 'Leer el caso de estudio',
 				href: '/case-studies/primedmind/',
 			},

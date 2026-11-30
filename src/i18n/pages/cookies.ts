@@ -94,10 +94,10 @@ export const cookies: Record<Locale, CookiesContent> = {
 		whatP1:
 			'Las cookies son pequeños fragmentos de texto que un sitio envía a tu navegador. Se guardan ahí y permiten que el sitio o un tercero te reconozca, facilite la próxima visita y mejore la experiencia.',
 		whatP2:
-			'Pueden ser "persistentes" o de "sesión". Las persistentes se quedan en tu computadora o celular cuando te desconectas; las de sesión se borran al cerrar el navegador.',
+			'Pueden ser "persistentes" o de "sesión". Las persistentes permanecen en tu dispositivo cuando te desconectas; las de sesión se borran al cerrar el navegador.',
 		howHeading: 'Cómo Mapache Softworks GmbH usa las cookies',
 		howIntro:
-			'Al usar nuestros sitios y apps, podemos colocar cookies estrictamente esenciales en tu navegador. Las usamos para:',
+			'Al usar nuestros sitios y apps, podemos colocar cookies estrictamente necesarias en tu navegador. Las usamos para:',
 		howItems: [
 			'Mantener la seguridad y disponibilidad de nuestros sitios y apps',
 			'Habilitar funciones necesarias para que los servicios funcionen',
@@ -106,7 +106,7 @@ export const cookies: Record<Locale, CookiesContent> = {
 			'Estas cookies son necesarias para el funcionamiento y no se pueden desactivar. No guardan información de identificación personal.',
 		choicesHeading: 'Qué opciones tienes con las cookies',
 		choicesP1:
-			'Como solo usamos cookies estrictamente esenciales, no puedes rechazarlas si quieres usar nuestros sitios y apps. Sí puedes gestionarlas en la configuración de tu navegador: la mayoría permite borrar cookies existentes y bloquear nuevas. Revisa la ayuda de tu navegador para los pasos exactos.',
+			'Como solo usamos cookies estrictamente necesarias, no puedes rechazarlas si quieres usar nuestros sitios y apps. Sí puedes gestionarlas en la configuración de tu navegador: la mayoría permite borrar cookies existentes y bloquear nuevas. Revisa la ayuda de tu navegador para los pasos exactos.',
 		choicesP2: 'También hay información general sobre cookies en sitios como:',
 		choicesLinks: [
 			{ href: 'http://www.allaboutcookies.org/', label: 'AllAboutCookies' },

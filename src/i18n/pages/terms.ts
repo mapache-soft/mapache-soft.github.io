@@ -120,7 +120,7 @@ export const terms: Record<Locale, TermsContent> = {
 			{
 				heading: 'Disponibilidad, errores e inexactitudes',
 				paragraphs: [
-					'Actualizamos de forma continua la oferta de productos y servicios en el Servicio. Los productos o servicios pueden estar mal cotizados, descritos de forma inexacta o no disponibles, y puede haber demoras al actualizar la información en el Servicio y en publicidad en otros sitios. No garantizamos la exactitud ni la integridad de ninguna información, incluidos precios, imágenes, especificaciones, disponibilidad y servicios. Nos reservamos el derecho de cambiar o actualizar información y de corregir errores, inexactitudes u omisiones en cualquier momento sin aviso previo.',
+					'Actualizamos de forma continua la oferta de productos y servicios en el Servicio. Los productos o servicios pueden tener precios incorrectos, descripciones inexactas o no estar disponibles, y puede haber demoras al actualizar la información en el Servicio y en publicidad en otros sitios. No garantizamos la exactitud ni la integridad de ninguna información, incluidos precios, imágenes, especificaciones, disponibilidad y servicios. Nos reservamos el derecho de cambiar o actualizar información y de corregir errores, inexactitudes u omisiones en cualquier momento sin aviso previo.',
 				],
 			},
 			{
@@ -151,20 +151,20 @@ export const terms: Record<Locale, TermsContent> = {
 			{
 				heading: 'Limitación de responsabilidad',
 				paragraphs: [
-					'En ningún caso Mapache Softworks GmbH, ni sus directores, empleados, socios, agentes, proveedores o afiliados, serán responsables de daños indirectos, incidentales, especiales, consecuentes o punitivos, incluidos, entre otros, pérdida de ganancias, datos, uso, reputación comercial u otras pérdidas intangibles, resultantes de (i) tu acceso o uso o la imposibilidad de acceder o usar el Servicio; (ii) cualquier conducta o contenido de terceros en el Servicio; (iii) cualquier contenido obtenido del Servicio; y (iv) acceso, uso o alteración no autorizados de tus transmisiones o contenido, ya sea por garantía, contrato, responsabilidad extracontractual (incluida la negligencia) u otra teoría legal, hayamos sido o no informados de la posibilidad de tal daño, e incluso si un remedio previsto aquí falla en su propósito esencial.',
+					'En ningún caso Mapache Softworks GmbH, ni sus directores, empleados, socios, agentes, proveedores o afiliados, serán responsables de daños indirectos, incidentales, especiales, consecuenciales o punitivos, incluidos, entre otros, pérdida de ganancias, datos, uso, reputación comercial u otras pérdidas intangibles, resultantes de (i) tu acceso o uso o la imposibilidad de acceder o usar el Servicio; (ii) cualquier conducta o contenido de terceros en el Servicio; (iii) cualquier contenido obtenido del Servicio; y (iv) acceso, uso o alteración no autorizados de tus transmisiones o contenido, ya sea por garantía, contrato, responsabilidad extracontractual (incluida la negligencia) u otra teoría legal, hayamos sido o no informados de la posibilidad de tal daño, e incluso si un recurso previsto en estos Términos no cumple su propósito esencial.',
 				],
 			},
 			{
 				heading: 'Descargo de responsabilidad',
 				paragraphs: [
-					'Tu uso del Servicio es bajo tu exclusivo riesgo. El Servicio se ofrece "TAL CUAL" y "SEGÚN DISPONIBILIDAD", sin garantías de ningún tipo, expresas o implícitas, incluidas, entre otras, las de comerciabilidad, idoneidad para un fin particular, no infracción o curso de ejecución.',
+					'Tu uso del Servicio es bajo tu exclusivo riesgo. El Servicio se ofrece "TAL CUAL" y "SEGÚN DISPONIBILIDAD", sin garantías de ningún tipo, expresas o implícitas, incluidas, entre otras, las de comerciabilidad, idoneidad para un fin determinado y no infracción.',
 					'Mapache Softworks GmbH, sus subsidiarias, afiliados y licenciantes no garantizan que a) el Servicio funcione de forma ininterrumpida, segura o disponible en un momento o lugar particular; b) se corrijan errores o defectos; c) el Servicio esté libre de virus u otros componentes dañinos; o d) los resultados de usar el Servicio cumplan tus requisitos.',
 				],
 			},
 			{
 				heading: 'Ley aplicable',
 				paragraphs: [
-					'Estos Términos se rigen e interpretan de acuerdo con las leyes de Austria, sin tener en cuenta sus disposiciones sobre conflicto de leyes. Nuestra falta de hacer valer cualquier derecho o disposición no se considerará una renuncia a esos derechos. Si alguna disposición se declara inválida o inaplicable por un tribunal, las demás seguirán en vigor. Estos Términos constituyen el acuerdo completo entre nosotros respecto al Servicio y sustituyen cualquier acuerdo previo al respecto.',
+					'Estos Términos se rigen e interpretan de acuerdo con las leyes de Austria, sin tener en cuenta sus disposiciones sobre conflicto de leyes. Si no hacemos valer algún derecho o disposición de estos Términos, ello no se considerará una renuncia a esos derechos. Si alguna disposición se declara inválida o inaplicable por un tribunal, las demás seguirán en vigor. Estos Términos constituyen el acuerdo completo entre nosotros respecto al Servicio y sustituyen cualquier acuerdo previo al respecto.',
 				],
 			},
 			{

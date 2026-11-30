@@ -120,7 +120,7 @@ export const caseStudyBloom: Record<Locale, CaseStudyBloomContent> = {
 			'Cómo Mapache Softworks desarrolló la app iOS de Bloom Diagnostics en Swift en 2019: arquitectura, comunicación con el dispositivo Bloom Lab, flujo guiado de pruebas y el Bloom Report.',
 		eyebrow: 'Caso de estudio',
 		h1: 'Bloom Diagnostics: ingeniería iOS para un sistema de autodiagnóstico médico',
-		lede: 'Cómo el desarrollo nativo en Swift llevó una experiencia de análisis de sangre de nivel de laboratorio al iPhone, dentro de las exigencias de un producto médico.',
+		lede: 'Cómo el desarrollo nativo en Swift llevó una experiencia de análisis de sangre con precisión de laboratorio al iPhone, dentro de las exigencias de un producto médico.',
 		meta: [
 			{ label: 'Cliente', value: 'Bloom Diagnostics (autodiagnóstico médico)', href: 'https://bloomdiagnostics.com' },
 			{ label: 'Producto', value: 'Bloom App (iOS)' },
@@ -141,41 +141,41 @@ export const caseStudyBloom: Record<Locale, CaseStudyBloomContent> = {
 			eyebrow: 'Resumen',
 			h2: 'Análisis de sangre, sin ir al laboratorio.',
 			paragraphs: [
-				'Bloom Diagnostics se propuso llevar los análisis de sangre de nivel de laboratorio fuera del laboratorio. Su Bloom System combina tres componentes: los Bloom Tests, tiras que capturan biomarcadores específicos a partir de unas gotas de sangre; el Bloom Lab, un dispositivo que analiza la tira en minutos; y la Bloom App, que guía a la persona usuaria por todo el proceso y le entrega un Bloom Report personalizado con sus resultados.',
-				'En 2019, mientras el producto aún estaba en desarrollo, Mapache Softworks trabajó directamente con Bloom Diagnostics en la app iOS: ingeniería nativa en Swift por toda la aplicación, desde sus cimientos de arquitectura hasta las pantallas que ve quien se hace un análisis de sangre en casa.',
+				'Bloom Diagnostics se propuso llevar los análisis de sangre con precisión de laboratorio fuera del laboratorio. Su Bloom System combina tres componentes: los Bloom Tests, tiras reactivas que detectan biomarcadores específicos a partir de unas gotas de sangre; el Bloom Lab, un dispositivo que analiza la tira en minutos; y la Bloom App, que guía a la persona usuaria por todo el proceso y le entrega un Bloom Report personalizado con sus resultados.',
+				'En 2019, mientras el producto aún estaba en desarrollo, Mapache Softworks trabajó directamente con Bloom Diagnostics en la app iOS: ingeniería nativa en Swift en toda la aplicación, desde sus fundamentos arquitectónicos hasta las pantallas que ve quien se hace un análisis de sangre en casa.',
 			],
 		},
 		challenge: {
 			eyebrow: 'El desafío',
 			h2: 'Una prueba médica sobre la mesa de la cocina.',
 			paragraphs: [
-				'Un autotest médico lo realiza alguien que no es profesional sanitario, a menudo en la mesa de su propia cocina. La app tiene que guiar correctamente a esa persona por la toma de la muestra, comunicarse con el hardware del Bloom Lab de forma fiable y presentar resultados con sentido médico y a la vez comprensibles: todo ello tratando datos de salud sensibles con la seriedad que exige un producto médico regulado.',
+				'Un autotest médico lo realiza alguien que no es profesional sanitario, a menudo en la mesa de su propia cocina. La app tiene que guiar correctamente a esa persona por la toma de la muestra, comunicarse con el hardware del Bloom Lab de forma fiable y presentar resultados con rigor médico y, a la vez, comprensibles: todo ello tratando datos de salud sensibles con la seriedad que exige un producto médico regulado.',
 			],
 		},
 		system: {
 			eyebrow: 'El Bloom System',
 			h2: 'Hardware y software como una sola experiencia.',
 			paragraphs: [
-				'La experiencia de uso abarca hardware y software a la vez. El test se registra acercando el teléfono al embalaje del test por NFC; la app guía después a la persona usuaria por cada paso del procedimiento con indicaciones visuales; el Bloom Lab analiza la tira; y la app convierte la medición en un informe personalizado con información accionable en lenguaje claro.',
+				'La experiencia de uso abarca hardware y software a la vez. El test se registra acercando el teléfono al embalaje del test por NFC; la app guía después a la persona usuaria por cada paso del procedimiento con indicaciones visuales; el Bloom Lab analiza la tira; y la app convierte la medición en un informe personalizado con información práctica en lenguaje claro.',
 			],
 		},
 		medical: {
 			eyebrow: 'Contexto médico',
 			h2: 'Los datos de salud no son datos cualquiera.',
 			paragraphs: [
-				'Cada flujo de la app se somete al listón de corrección de un producto médico: una instrucción errónea o un resultado engañoso no es un fallo cosmético. Trabajar en ese entorno significa tratar los textos de la interfaz, los casos límite y el manejo de datos con una disciplina que el software de consumo rara vez exige.',
+				'Cada flujo de la app debe cumplir el nivel de exactitud que exige un producto médico: una instrucción errónea o un resultado engañoso no es un fallo cosmético. Trabajar en ese entorno significa tratar los textos de la interfaz, los casos límite y el manejo de datos con una disciplina que el software de consumo rara vez exige.',
 			],
 		},
 		role: {
 			eyebrow: 'El papel de Mapache',
-			h2: 'Ingeniería Swift por toda la app.',
-			intro: 'Trabajando por contrato directo con Bloom Diagnostics durante la fase de desarrollo de la app, nuestro trabajo en Swift abarcó toda la aplicación iOS:',
+			h2: 'Ingeniería Swift en toda la app.',
+			intro: 'Durante la fase de desarrollo de la app trabajamos por contrato directo con Bloom Diagnostics: nuestro trabajo en Swift abarcó toda la aplicación iOS:',
 			items: [
-				{ label: 'Cimientos de la app:', text: 'trabajo de arquitectura en Swift, mientras el producto aún tomaba forma.' },
+				{ label: 'Fundamentos de la app:', text: 'trabajo de arquitectura en Swift, mientras el producto aún tomaba forma.' },
 				{ label: 'Comunicación con el dispositivo:', text: 'conectar la app con el hardware del Bloom Lab, para que las mediciones fluyeran del dispositivo al teléfono.' },
 				{ label: 'Flujo guiado del test:', text: 'la experiencia paso a paso que acompaña a la persona usuaria durante el procedimiento.' },
 				{ label: 'Bloom Report:', text: 'las pantallas de resultados que presentan las mediciones y el análisis personalizado.' },
-				{ label: 'Por toda la app:', text: 'desarrollo general de funcionalidades iOS junto al equipo de Bloom.' },
+				{ label: 'En toda la app:', text: 'desarrollo general de funcionalidades iOS junto al equipo de Bloom.' },
 			],
 			outro: 'Formamos parte de un esfuerzo mayor, y este caso de estudio no pretende afirmar lo contrario: los propios ingenieros y colaboradores de Bloom construyeron el producto antes, durante y después de nuestra colaboración, y la app ha seguido evolucionando desde entonces. Llegó a su lanzamiento público en la App Store en 2021, y el Bloom System ganó el Red Dot Design Award ese mismo año. Nuestro capítulo es el trabajo de desarrollo de 2019 descrito arriba.',
 		},
@@ -184,7 +184,7 @@ export const caseStudyBloom: Record<Locale, CaseStudyBloomContent> = {
 			h2: 'Lo que aportó la colaboración.',
 			items: [
 				'Ingeniería iOS nativa para un producto de autodiagnóstico médico, entregada por contrato directo durante su fase de desarrollo.',
-				'Contribuciones por toda la app: arquitectura, comunicación con el hardware, el flujo guiado del test y la experiencia del informe.',
+				'Contribuciones en toda la app: arquitectura, comunicación con el hardware, el flujo guiado del test y la experiencia del informe.',
 				'Trabajo que se integró en una línea de producto que llegó a la App Store y siguió ampliando su catálogo de tests por Europa.',
 				'Un tercer sector en el portafolio: diagnóstico médico junto a energía inteligente y servicio de comidas.',
 			],

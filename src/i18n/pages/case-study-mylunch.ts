@@ -163,7 +163,7 @@ export const caseStudyMylunch: Record<Locale, CaseStudyMylunchContent> = {
 			eyebrow: 'Resumen',
 			h2: 'Pedir la comida es la parte fácil.',
 			paragraphs: [
-				'myLunch.app permite a los empleados pedir el almuerzo en su lugar de trabajo: desde un teléfono, una tablet o un PC, sin instalar ninguna app. Detrás de esa experiencia sencilla está la maquinaria de un negocio de comidas: planificar la producción, preparar y porcionar, empaquetar y etiquetar, la logística de entrega, la facturación y entregar la comida correcta a la persona correcta.',
+				'myLunch.app permite a los empleados pedir el almuerzo en su lugar de trabajo: desde un teléfono, una tablet o un PC, sin instalar ninguna app. Detrás de esa experiencia sencilla está toda la operativa de una empresa de restauración: planificar la producción, preparar y porcionar, empaquetar y etiquetar, la logística de entrega, la facturación y entregar la comida correcta a la persona correcta.',
 				'Mapache Softworks es el socio externo de ingeniería de Meet & Eat desde 2014, trabajando en ambas caras de ese sistema: el software que tocan empleados y administradores, y la infraestructura física (terminales, lectores de tarjetas, impresoras) que lo conecta con el local. La colaboración continúa hoy.',
 			],
 		},
@@ -178,7 +178,7 @@ export const caseStudyMylunch: Record<Locale, CaseStudyMylunchContent> = {
 			eyebrow: 'El ecosistema',
 			h2: 'Una plataforma, del menú a la factura mensual.',
 			paragraphs: [
-				'La plataforma funciona como una aplicación central de Ruby on Rails que ha crecido con el negocio durante más de una década. Los empleados piden en una aplicación web adaptable; el mismo sistema impulsa la operación detrás de su pedido: planificación de producción, instrucciones de cocina, etiquetas de empaquetado, registro de viajes de entrega y facturación mensual consolidada para las empresas clientes.',
+				'La plataforma funciona como una aplicación central de Ruby on Rails que ha crecido con el negocio durante más de una década. Los empleados piden en una aplicación web adaptable; el mismo sistema impulsa la operación detrás de su pedido: planificación de producción, instrucciones de cocina, etiquetas de empaquetado, registro de rutas de reparto y facturación mensual consolidada para las empresas clientes.',
 				'En los puntos de venta de comida, la plataforma se encuentra con el mundo físico a través de terminales Android: terminales TPV todo en uno que gestionan ventas, pedidos, recogida, pago con tarjeta y pantalla de cliente, y terminales de autoservicio de función única para pedir, recoger o activar el chip.',
 			],
 		},
@@ -193,7 +193,7 @@ export const caseStudyMylunch: Record<Locale, CaseStudyMylunchContent> = {
 			eyebrow: 'Plataforma operativa',
 			h2: 'La trastienda detrás del almuerzo.',
 			paragraphs: [
-				'Para el negocio, la misma plataforma es la oficina de atrás: empresas y empleados, menús y alérgenos en varios idiomas, subsidios por cliente, instrucciones de producción y porcionado, etiquetas de empaquetado impresas, registros de viajes de entrega, facturación con domiciliación bancaria, exportaciones a Excel para informes y un registro de auditoría completo. La administración ocurre en el navegador, junto a los flujos de trabajo que gestiona.',
+				'Para el negocio, la misma plataforma es el sistema de gestión interno: empresas y empleados, menús y alérgenos en varios idiomas, subsidios por cliente, instrucciones de producción y porcionado, etiquetas de empaquetado impresas, registros de rutas de reparto, facturación con domiciliación bancaria, exportaciones a Excel para informes y un registro de auditoría completo. La administración se hace en el navegador, junto a los flujos de trabajo que gestiona.',
 			],
 		},
 		hardware: {
@@ -210,25 +210,25 @@ export const caseStudyMylunch: Record<Locale, CaseStudyMylunchContent> = {
 			items: [
 				{ label: 'Pedidos en kiosco:', text: 'introdujimos el primer flujo de pedidos en kiosco de la plataforma, llevando los pedidos a los terminales de autoservicio.' },
 				{ label: 'Identificación RFID:', text: 'construimos las primeras bases de tarjetas chip de la aplicación, para que los empleados pudieran identificarse en los terminales con sus tarjetas de personal.' },
-				{ label: 'Punto de venta:', text: 'redactamos las bases del TPV y después contribuimos al trabajo de pagos con tarjeta, incluida la configuración de Stripe, en estrecha colaboración con otro desarrollador en la integración.' },
+				{ label: 'Punto de venta:', text: 'diseñamos las bases del TPV y después contribuimos al trabajo de pagos con tarjeta, incluida la configuración de Stripe, en estrecha colaboración con otro desarrollador en la integración.' },
 				{ label: 'Hardware sobre el terreno:', text: 'configuración de lectores de tarjetas para ubicaciones de clientes, además de montaje, redes, instalación y resolución de problemas in situ.' },
-				{ label: 'Plataforma web y sitio web:', text: 'años de trabajo de funciones y mantenimiento en la aplicación web adaptable y sus interfaces de administración, y la creación del sitio web original de marketing.' },
-				{ label: 'Desarrollo continuo:', text: 'el trabajo práctico reciente incluye consolidar las áreas de pedidos y ventas, exportar ventas filtradas a Excel, reforzar la autorización de pedidos, registrar qué terminal gestionó cada recogida y endurecer sistemáticamente la suite de tests.' },
+				{ label: 'Plataforma web y sitio web:', text: 'años de trabajo en funcionalidades y mantenimiento en la aplicación web adaptable y sus interfaces de administración, y la creación del sitio web original de marketing.' },
+				{ label: 'Desarrollo continuo:', text: 'el trabajo práctico reciente incluye consolidar las áreas de pedidos y ventas, exportar ventas filtradas a Excel, reforzar la autorización de pedidos, registrar qué terminal gestionó cada recogida y reforzar sistemáticamente la suite de tests.' },
 			],
-			outro: 'No construimos esta plataforma solos, y el caso de estudio sería más débil si fingiéramos lo contrario: el desarrollador principal de Meet & Eat ha escrito la mayor parte de la aplicación, y otros desarrolladores han hecho contribuciones sustanciales, incluidas las bases de la integración de pagos y los componentes de impresión. Nuestro rol es la colaboración de ingeniería a largo plazo alrededor y dentro de ese trabajo.',
+			outro: 'No construimos esta plataforma solos, y el caso de estudio sería más débil si fingiéramos lo contrario: el desarrollador principal de Meet & Eat ha escrito la mayor parte de la aplicación, y otros desarrolladores han hecho contribuciones sustanciales, incluidas las bases de la integración de pagos y los componentes de impresión. Nuestro rol es la colaboración de ingeniería a largo plazo, tanto alrededor como dentro de ese trabajo.',
 		},
 		partnership: {
 			eyebrow: 'Colaboración técnica',
 			h2: 'Más que implementación práctica.',
 			paragraphs: [
-				'La colaboración nunca ha sido solo implementación práctica. Las revisiones de código, la mentoría de desarrolladores junior y la orientación técnica han sido hilos constantes de la colaboración, incluido un periodo entre 2022 y 2026 en el que nuestras contribuciones directas de código se ralentizaron mientras continuaban las revisiones, la mentoría y el soporte. En junio de 2026 el trabajo volvió a ampliarse a un desarrollo práctico sustancial, que continúa hoy. La naturaleza de la contribución cambió con el tiempo; la colaboración, no.',
+				'La colaboración nunca se ha limitado a la implementación práctica. Las revisiones de código, la mentoría de desarrolladores junior y el acompañamiento técnico han sido hilos constantes de la colaboración, incluido un periodo entre 2022 y 2026 en el que nuestras contribuciones directas de código se ralentizaron mientras continuaban las revisiones, la mentoría y el soporte. En junio de 2026 el trabajo volvió a ampliarse a un desarrollo práctico sustancial, que continúa hoy. La naturaleza de la contribución cambió con el tiempo; la colaboración, no.',
 			],
 		},
 		evolution: {
 			eyebrow: 'Evolución',
 			h2: 'Mantenida, no reescrita.',
 			paragraphs: [
-				'Una plataforma tan longeva sobrevive gracias al mantenimiento, no a las reescrituras. La aplicación ha avanzado con constancia por las generaciones de Rails, de Rails 5 a Rails 8.1 hoy y de versiones antiguas de Ruby a Ruby 4, con un historial de releases disciplinado, integración continua y tests automatizados. Nuestro trabajo reciente está exactamente ahí: mantener un sistema crítico para el negocio moderno, seguro de cambiar y bien probado mientras se siguen lanzando funciones nuevas.',
+				'Una plataforma tan longeva sobrevive gracias al mantenimiento, no a las reescrituras. La aplicación ha avanzado con constancia por las generaciones de Rails, de Rails 5 a Rails 8.1 hoy y de versiones antiguas de Ruby a Ruby 4, con un historial de lanzamientos disciplinado, integración continua y tests automatizados. Nuestro trabajo reciente está exactamente ahí: mantener un sistema crítico para el negocio moderno, seguro de cambiar y bien probado mientras se siguen lanzando funciones nuevas.',
 			],
 		},
 		results: {
@@ -239,7 +239,7 @@ export const caseStudyMylunch: Record<Locale, CaseStudyMylunchContent> = {
 				'Procesos antes manuales, automatizados: del pedido a la impresión de etiquetas y la facturación mensual.',
 				'Ubicaciones físicas de servicio de comidas conectadas a un sistema central: terminales, lectores de chips, pagos con tarjeta e impresoras funcionando desde la misma plataforma.',
 				'Capacidades de pedido y pago introducidas y ampliadas, apoyando al negocio a medida que crecía a más ubicaciones y clientes.',
-				'Una colaboración que se ha adaptado a lo que el negocio necesitaba en cada etapa: implementación, revisiones, mentoría y orientación.',
+				'Una colaboración que se ha adaptado a lo que el negocio necesitaba en cada etapa: implementación, revisiones, mentoría y acompañamiento.',
 			],
 		},
 		technologies: {

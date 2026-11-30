@@ -140,15 +140,15 @@ export const caseStudyPrimedmind: Record<Locale, CaseStudyPrimedmindContent> = {
 	es: {
 		title: 'Caso de estudio Primed Mind: revitalizar una app React Native | Mapache Softworks',
 		description:
-			'Cómo Mapache Softworks devolvió la vida a la app de Primed Mind para iOS y Android: modernización de un codebase React Native estancado, Sign in with Apple, funciones de suscripción y un traspaso limpio a una nueva agencia.',
+			'Cómo Mapache Softworks devolvió la vida a la app de Primed Mind para iOS y Android: modernización de una base de código React Native estancada, Sign in with Apple, funciones de suscripción y un traspaso limpio a una nueva agencia.',
 		eyebrow: 'Caso de estudio',
 		h1: 'Primed Mind: revitalizar una app móvil estancada y traspasarla bien',
 		lede: 'Cómo una app de bienestar mental con una gran base de usuarios recuperó su ritmo de ingeniería: builds modernos, cumplimiento de plataforma, nuevas funciones y un traspaso limpio.',
 		meta: [
-			{ label: 'Cliente', value: 'Primed Group (app de mentalidad e hipnosis)', href: 'https://primedmind.com' },
+			{ label: 'Cliente', value: 'Primed Group (app de bienestar mental e hipnosis)', href: 'https://primedmind.com' },
 			{ label: 'Producto', value: 'Primed Mind para iOS y Android' },
 			{ label: 'Mercado', value: 'Global' },
-			{ label: 'Colaboración', value: 'Ingeniería móvil y custodia del código, 2020–2022' },
+			{ label: 'Colaboración', value: 'Ingeniería móvil y mantenimiento de la base de código, 2020–2022' },
 		],
 		logoAlt: 'Logotipo de Primed Mind',
 		media: {
@@ -162,10 +162,10 @@ export const caseStudyPrimedmind: Record<Locale, CaseStudyPrimedmindContent> = {
 		},
 		overview: {
 			eyebrow: 'Resumen',
-			h2: 'Una app con éxito sobre cimientos envejecidos.',
+			h2: 'Una app con éxito sobre una base tecnológica obsoleta.',
 			paragraphs: [
-				'Primed Mind es una app de mentalidad e hipnosis: sesiones de audio guiadas y cursos que ayudan a los usuarios a estresarse menos, concentrarse y dormir mejor, con una suscripción que desbloquea el catálogo completo. Da servicio a una gran base de usuarios en iOS y Android, y su creador, Primed Group, cita un cuarto de millón de usuarios y una valoración de 4,9 sobre 5 en la App Store.',
-				'A principios de 2020, la app había sido construida por una sucesión de colaboradores desde 2017 y el desarrollo estaba prácticamente parado. Mapache Softworks tomó el control del código móvil en marzo de 2020 y siguió siendo su custodio hasta octubre de 2022, cuando traspasamos el proyecto a una nueva agencia de desarrollo.',
+				'Primed Mind es una app de bienestar mental e hipnosis: sesiones de audio guiadas y cursos que ayudan a los usuarios a estresarse menos, concentrarse y dormir mejor, con una suscripción que desbloquea el catálogo completo. Da servicio a una gran base de usuarios en iOS y Android, y su creador, Primed Group, cita un cuarto de millón de usuarios y una valoración de 4,9 sobre 5 en la App Store.',
+				'A principios de 2020, la app había sido construida por una sucesión de colaboradores desde 2017 y el desarrollo estaba prácticamente parado. Mapache Softworks se hizo cargo de la base de código móvil en marzo de 2020 y permaneció a su cargo hasta octubre de 2022, cuando traspasamos el proyecto a una nueva agencia de desarrollo.',
 			],
 			source: {
 				label: 'Cifras de usuarios y valoración según las cita Primed Group en primedmind.com.',
@@ -176,52 +176,52 @@ export const caseStudyPrimedmind: Record<Locale, CaseStudyPrimedmindContent> = {
 			eyebrow: 'El desafío',
 			h2: 'Cuando las plataformas avanzan y la app se queda quieta.',
 			paragraphs: [
-				'Las apps móviles se deterioran de fuera hacia dentro. Las tiendas y las herramientas avanzan aunque nadie toque el código: las nuevas versiones de Xcode rompen los builds de iOS, Google Play eleva los requisitos de target SDK y Apple empezó a exigir Sign in with Apple en cualquier app con login de terceros. El codebase React Native de Primed Mind, varias versiones mayores por detrás, ya no podía compilarse ni publicarse con fiabilidad.',
+				'Las apps móviles se deterioran de fuera hacia dentro. Las tiendas y las herramientas avanzan aunque nadie toque el código: las nuevas versiones de Xcode rompen los builds de iOS, Google Play eleva los requisitos de target SDK y Apple empezó a exigir Sign in with Apple en cualquier app con login de terceros. La base de código React Native de Primed Mind, varias versiones mayores por detrás, ya no podía compilarse ni publicarse con fiabilidad.',
 				'El negocio necesitaba modernizar su app y mantenerla publicable, sin apostar el producto a una reescritura completa.',
 			],
 		},
 		revitalisation: {
 			eyebrow: 'Revitalización',
-			h2: 'Primero compilable, después moderno.',
+			h2: 'Primero, recuperar la compilación; después, modernizar.',
 			paragraphs: [
-				'El primer trabajo fue hacer que la app volviera a compilar y ejecutarse: reparar el build de iOS (autolinking de CocoaPods y, más tarde, compatibilidad con Xcode 13) y el de Android (actualizaciones de Gradle, soporte de 64 bits, target SDK más alto, app bundles con ProGuard), y después actualizar React Native de 0.59 a 0.62 y migrar la pila de navegación. Se sustituyeron dependencias abandonadas, incluidos el SDK de Sentry y el SDK de Facebook a través de su fork comunitario, y se introdujo patch-package para las correcciones que nunca llegaron al código original.',
-				'La disciplina de releases vino con ello: releases de iOS con fastlane, subidas a Play Store automatizadas y releases versionadas de la 2.5.1 a la 2.5.12 a lo largo de la colaboración.',
+				'El primer trabajo fue hacer que la app volviera a compilar y ejecutarse: reparar el build de iOS (autolinking de CocoaPods y, más tarde, compatibilidad con Xcode 13) y el de Android (actualizaciones de Gradle, soporte de 64 bits, target SDK más alto, app bundles con ProGuard), y después actualizar React Native de 0.59 a 0.62 y migrar el stack de navegación. Se sustituyeron dependencias abandonadas, incluidos el SDK de Sentry y el SDK de Facebook a través de su fork comunitario, y se introdujo patch-package para las correcciones que nunca llegaron al código original.',
+				'La disciplina de lanzamientos vino con ello: lanzamientos para iOS con fastlane, subidas a Play Store automatizadas y versiones numeradas de la 2.5.1 a la 2.5.12 a lo largo de la colaboración.',
 			],
 		},
 		product: {
 			eyebrow: 'Trabajo de producto',
 			h2: 'La revitalización también incluyó lanzar funciones.',
 			paragraphs: [
-				'Mantener las luces encendidas era solo la mitad del trabajo. Durante el mismo periodo lanzamos Sign in with Apple de principio a fin, consentimiento de marketing adaptado a la UE conforme al RGPD, puntos de entrada a la suscripción Primed Mind Plus en las pantallas de perfil, exploración y canales, un centro de notificaciones, reparaciones de deep links y una larga lista de correcciones de crashes. La modernización y el trabajo de producto avanzaron juntos, release tras release.',
+				'Mantener la aplicación operativa era solo la mitad del trabajo. Durante el mismo periodo lanzamos Sign in with Apple de principio a fin, consentimiento de marketing adaptado a la UE conforme al RGPD, puntos de entrada a la suscripción Primed Mind Plus en las pantallas de perfil, exploración y canales, un centro de notificaciones, reparaciones de deep links y una larga lista de correcciones de errores que provocaban cierres inesperados. La modernización y el trabajo de producto avanzaron juntos, lanzamiento tras lanzamiento.',
 			],
 		},
 		handoff: {
 			eyebrow: 'Traspaso',
 			h2: 'Dejar el proyecto en buenas manos.',
 			paragraphs: [
-				'En 2022, Primed Group decidió trasladar el desarrollo a una nueva agencia. Nuestra última responsabilidad fue el traspaso: mantener la app compilando contra las versiones actuales de iOS y Android, actualizar dependencias y localizaciones, y dejar un codebase, un proceso de releases y una documentación que un equipo nuevo pudiera retomar sin arqueología. La app sigue disponible en ambas tiendas hoy.',
+				'En 2022, Primed Group decidió trasladar el desarrollo a una nueva agencia. Nuestra última responsabilidad fue el traspaso: mantener la app compilando contra las versiones actuales de iOS y Android, actualizar dependencias y localizaciones, y dejar una base de código, un proceso de lanzamiento y una documentación que un equipo nuevo pudiera retomar sin necesidad de reconstruir el contexto. La app sigue disponible en ambas tiendas hoy.',
 			],
 		},
 		role: {
 			eyebrow: 'El papel de Mapache',
-			h2: 'Custodios del codebase.',
+			h2: 'Responsables de la base de código.',
 			intro: 'Como ingenieros móviles dedicados de la app de 2020 a 2022, nuestro trabajo cubrió todo el ciclo de vida del producto:',
 			items: [
 				{ label: 'Modernización de builds:', text: 'restauramos los builds rotos de iOS y Android y después actualizamos React Native de 0.59 a 0.62 y react-navigation a 4.' },
 				{ label: 'Cumplimiento de plataforma:', text: 'Sign in with Apple, aumentos de target SDK en Android y consentimiento de marketing para la UE mantuvieron la app apta para ambas tiendas.' },
-				{ label: 'Funciones de producto:', text: 'puntos de entrada a la suscripción Primed Mind Plus, un centro de notificaciones, correcciones de deep links y de crashes.' },
-				{ label: 'Custodia de dependencias:', text: 'sustituimos librerías abandonadas, migramos el reporte de crashes al SDK moderno de Sentry y gestionamos las dependencias nativas en CocoaPods y Gradle.' },
-				{ label: 'Gestión de releases:', text: 'releases de iOS con fastlane, subidas a Play Store automatizadas y doce releases versionadas durante la colaboración.' },
+				{ label: 'Funciones de producto:', text: 'puntos de entrada a la suscripción Primed Mind Plus, un centro de notificaciones, correcciones de deep links y de cierres inesperados.' },
+				{ label: 'Gestión de dependencias:', text: 'sustituimos librerías abandonadas, migramos el informe de errores al SDK moderno de Sentry y gestionamos las dependencias nativas en CocoaPods y Gradle.' },
+				{ label: 'Gestión de lanzamientos:', text: 'lanzamientos para iOS con fastlane, subidas a Play Store automatizadas y doce versiones numeradas durante la colaboración.' },
 				{ label: 'Traspaso:', text: 'preparamos y acompañamos la transición del proyecto a una nueva agencia de desarrollo.' },
 			],
-			outro: 'No construimos Primed Mind desde cero, y el caso de estudio sería más débil si fingiéramos lo contrario: la app original fue construida entre 2017 y 2019 por una talentosa sucesión de colaboradores. Nuestro papel fue el segundo acto: la revitalización, los años de custodia y el traspaso.',
+			outro: 'No construimos Primed Mind desde cero, y el caso de estudio sería más débil si fingiéramos lo contrario: la app original fue construida entre 2017 y 2019 por una talentosa sucesión de colaboradores. Nuestro papel fue el segundo acto: la revitalización, los años de mantenimiento y el traspaso.',
 		},
 		results: {
 			eyebrow: 'Resultados',
 			h2: 'Lo que entregó la colaboración.',
 			items: [
-				'Un codebase que casi se había detenido volvió a ser compilable, testeable y publicable en cuestión de semanas, sin reescritura.',
-				'Releases regulares durante dos años y medio, a través de grandes cambios de plataforma en iOS y Android.',
+				'Una base de código que casi se había detenido volvió a ser compilable, testeable y publicable en cuestión de semanas, sin reescritura.',
+				'Lanzamientos regulares durante dos años y medio, a través de grandes cambios de plataforma en iOS y Android.',
 				'Cumplimiento de las tiendas mantenido: Sign in with Apple, requisitos de target SDK de Android y consentimiento conforme al RGPD.',
 				'Trabajo de producto relevante para los ingresos entregado junto al mantenimiento, incluidos los puntos de entrada a la suscripción Primed Mind Plus.',
 				'Un traspaso limpio a una nueva agencia de desarrollo, con la app todavía disponible en ambas tiendas hoy.',
@@ -229,7 +229,7 @@ export const caseStudyPrimedmind: Record<Locale, CaseStudyPrimedmindContent> = {
 		},
 		technologies: {
 			eyebrow: 'Tecnologías',
-			h2: 'La pila detrás del trabajo.',
+			h2: 'El stack detrás del trabajo.',
 			items: [
 				'React Native',
 				'TypeScript',

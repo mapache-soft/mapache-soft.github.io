@@ -103,7 +103,7 @@ export const about: Record<Locale, AboutContent> = {
 				},
 				{
 					label: 'Respetar a quien usa el producto:',
-					text: 'Importan la privacidad por defecto, el procesamiento local y las opciones claras.',
+					text: 'Nos importan la privacidad por defecto, el procesamiento local y las opciones claras.',
 				},
 				{
 					label: 'Mantenerlo comprensible:',
@@ -111,7 +111,7 @@ export const about: Record<Locale, AboutContent> = {
 				},
 				{
 					label: 'Entregar con constancia:',
-					text: 'Mejoras pequeñas y frecuentes ganan a planes enormes que nunca salen.',
+					text: 'Mejoras pequeñas y frecuentes superan a planes enormes que nunca salen.',
 				},
 			],
 		},
@@ -121,14 +121,14 @@ export const about: Record<Locale, AboutContent> = {
 			photoAlt: 'Carmen Huidobro',
 			p1: 'Carmen es la fundadora de Mapache Softworks. Crea apps independientes y ayuda a equipos a construir software útil, claro y respetuoso con quienes lo usan.',
 			p2: 'Mapache Softworks es pequeña a propósito: la comunicación es directa y las decisiones, rápidas. En proyectos más grandes colaboramos con una red de confianza de diseñadores, ingenieros y especialistas.',
-			p3: 'Las dos caras de la empresa se alimentan mutuamente. Crear y mantener nuestros propios productos, como Renamer y Archiver, es el origen de nuestra experiencia en ingeniería de producto. La consultoría es cómo aplicamos esa experiencia a los desafíos técnicos de otras empresas.',
+			p3: 'Las dos caras de la empresa se alimentan mutuamente. Crear y mantener nuestros propios productos, como Renamer y Archiver, es el origen de nuestra experiencia en ingeniería de producto. A través de la consultoría aplicamos esa experiencia a los desafíos técnicos de otras empresas.',
 			ctaHello: 'Escríbenos',
 			ctaServices: 'Ver servicios',
 		},
 		cards: {
 			location: {
 				title: 'Ubicación',
-				body: 'Con base en Viena, Austria. Trabajamos en remoto y con equipos en Europa y más allá.',
+				body: 'Con sede en Viena, Austria. Trabajamos en remoto y con equipos en Europa y más allá.',
 			},
 			company: {
 				title: 'Empresa',

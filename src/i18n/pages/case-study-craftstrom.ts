@@ -157,14 +157,14 @@ export const caseStudyCraftstrom: Record<Locale, CaseStudyCraftstromContent> = {
 	es: {
 		title: 'Caso de estudio CraftStrom: reconstrucción de una app de energía inteligente | Mapache Softworks',
 		description:
-			'Cómo Mapache Softworks creó la app de energía inteligente de CraftStrom en 2018 y dirigió después la reconstrucción y la arquitectura técnica de la app rediseñada con React Native y Expo.',
+			'Cómo Mapache Softworks creó la app de energía inteligente de CraftStrom en 2018 y dirigió después la reconstrucción y la arquitectura técnica de la app rediseñada con React Native y Expo. Lee el caso de estudio.',
 		eyebrow: 'Caso de estudio',
 		h1: 'CraftStrom: reconstruir una app de energía inteligente para el largo plazo',
-		lede: 'Cómo ayudamos a CraftStrom a convertir una app móvil sin mantenimiento en un producto moderno y mantenible: desde la planificación del producto hasta la release y más allá.',
+		lede: 'Cómo ayudamos a CraftStrom a convertir una app móvil sin mantenimiento en un producto moderno y mantenible: desde la planificación del producto hasta el lanzamiento y más allá.',
 		meta: [
 			{ label: 'Cliente', value: 'CraftStrom (hardware y software de energía inteligente)', href: 'https://craftstrom.com' },
 			{ label: 'Proyecto', value: 'Desarrollo de producto móvil, desde 2018' },
-			{ label: 'Alcance', value: 'Planificación de producto, colaboración en diseño UX/UI, arquitectura, implementación, gestión de releases, orientación técnica' },
+			{ label: 'Alcance', value: 'Planificación de producto, colaboración en diseño UX/UI, arquitectura, implementación, gestión de lanzamientos, asesoramiento técnico' },
 		],
 		logoAlt: 'Logotipo de CraftStrom',
 		media: {
@@ -181,29 +181,29 @@ export const caseStudyCraftstrom: Record<Locale, CaseStudyCraftstromContent> = {
 			h2: 'La app es donde los clientes conocen el producto.',
 			paragraphs: [
 				'CraftStrom construye hardware conectado que permite a los hogares monitorizar su producción de energía solar y sus baterías. El hardware mide; la app móvil es donde los clientes viven realmente el producto: emparejando dispositivos, siguiendo sus datos de energía y manteniendo el control.',
-				'Formamos parte de esa app desde su primer commit en 2018. Cuando la aplicación se volvió difícil de mantener, colaboramos con CraftStrom en un rediseño completo y la reconstruimos con React Native y Expo. Nuestra implicación continuó varios años después de la reescritura: releases, mantenimiento y la mentoría del equipo que hoy lleva el producto.',
+				'Formamos parte de esa app desde su primer commit en 2018. Cuando la aplicación se volvió difícil de mantener, colaboramos con CraftStrom en un rediseño completo y la reconstruimos con React Native y Expo. Nuestra implicación continuó varios años después de la reescritura: lanzamientos, mantenimiento y la mentoría del equipo que hoy mantiene el producto.',
 			],
 		},
 		challenge: {
 			eyebrow: 'El desafío',
 			h2: 'Un rediseño, no un parche.',
 			paragraphs: [
-				'La aplicación original había funcionado bien, pero con el tiempo el mantenimiento se ralentizó y el código envejeció: un stack de React Native de primera generación, procesos de release manuales y bases de UI que hacían cada cambio más difícil de lo necesario. CraftStrom no quería un parche: quería un rediseño completo de la experiencia de producto, sobre una base técnica en la que un equipo pudiera construir durante años.',
+				'La aplicación original había funcionado bien, pero con el tiempo el mantenimiento se ralentizó y el código envejeció: un stack de React Native de primera generación, procesos de lanzamiento manuales y unos componentes fundamentales de la interfaz que hacían cada cambio más difícil de lo necesario. CraftStrom no quería un parche: quería un rediseño completo de la experiencia de producto, sobre una base técnica en la que un equipo pudiera construir durante años.',
 			],
 		},
 		original: {
 			eyebrow: 'La aplicación original',
 			h2: 'Construida desde el primer commit.',
 			paragraphs: [
-				'Creamos la primera app de CraftStrom desde cero en 2018: una aplicación «bare» de React Native que se emparejaba directamente con el hardware WiFi de CraftStrom desde el teléfono del cliente, guiaba a los usuarios en la configuración de dispositivos y visualizaba sus datos de energía. La construimos y publicamos hasta la versión 1.4, trabajando junto a otros desarrolladores y el ingeniero de backend, y nos ocupamos de las tareas esenciales y poco glamurosas de ser dueños de una app móvil: envíos a las tiendas, builds rotos, actualizaciones de SDK y los casos límite de comunicación con dispositivos que solo aparecen en los hogares de los clientes.',
+				'Creamos la primera app de CraftStrom desde cero en 2018: una aplicación «bare» de React Native que se emparejaba directamente con el hardware WiFi de CraftStrom desde el teléfono del cliente, guiaba a los usuarios en la configuración de dispositivos y visualizaba sus datos de energía. La construimos y publicamos hasta la versión 1.4, trabajando junto a otros desarrolladores y el ingeniero de backend, y nos ocupamos de las tareas esenciales y poco glamurosas de mantener una app móvil: envíos a las tiendas, builds fallidos, actualizaciones de SDK y los casos límite de comunicación con dispositivos que solo aparecen en los hogares de los clientes.',
 			],
 		},
 		rewrite: {
 			eyebrow: 'La reescritura',
 			h2: 'Una migración guiada, no un comienzo a ciegas.',
 			paragraphs: [
-				'En 2023, la evaluación honesta era que la app necesitaba ser reemplazada, no reparada. Tras un breve spike técnico, comenzamos la reconstrucción en agosto de 2023.',
-				'En lugar de empezar a ciegas, hicimos una migración guiada: una aplicación nueva de Expo escrita en TypeScript, a la que trasladamos deliberadamente las partes de la app antigua que merecía la pena conservar (el lenguaje de diseño y la capa de API) mientras repensábamos la estructura, la navegación y la ingeniería de releases desde cero. La primera nueva versión se construyó y se publicó para los usuarios, y el desarrollo continuó sobre la nueva base.',
+				'En 2023, la evaluación honesta era que la app necesitaba ser reemplazada, no reparada. Tras una breve prueba de viabilidad técnica, comenzamos la reconstrucción en agosto de 2023.',
+				'En lugar de empezar a ciegas, hicimos una migración guiada: una aplicación nueva de Expo escrita en TypeScript, a la que trasladamos deliberadamente las partes de la app antigua que merecía la pena conservar (el lenguaje de diseño y la capa de API) mientras repensábamos la estructura, la navegación y la ingeniería de lanzamientos desde cero. La primera nueva versión se construyó y se publicó para los usuarios, y el desarrollo continuó sobre la nueva base.',
 			],
 		},
 		role: {
@@ -215,8 +215,8 @@ export const caseStudyCraftstrom: Record<Locale, CaseStudyCraftstromContent> = {
 				{ label: 'Colaboración en diseño:', text: 'decisiones de UX/UI y el rediseño de la experiencia de la aplicación.' },
 				{ label: 'Arquitectura y selección de tecnología:', text: 'elegir y justificar el stack para ambas generaciones.' },
 				{ label: 'Implementación:', text: 'la mayor parte del código de la aplicación, tanto en la app original como en la reescritura.' },
-				{ label: 'Gestión de releases:', text: 'pipelines de build y envío, firma, documentación de releases y procesos de las tiendas.' },
-				{ label: 'Orientación técnica:', text: 'revisiones de código, dirección y comunicación con stakeholders, incluidas conversaciones técnicas con posibles inversores.' },
+				{ label: 'Gestión de lanzamientos:', text: 'pipelines de build y envío, firma, documentación de lanzamientos y procesos de las tiendas.' },
+				{ label: 'Asesoramiento técnico:', text: 'revisiones de código, dirección y comunicación con las partes interesadas, incluidas conversaciones técnicas con posibles inversores.' },
 			],
 		},
 		technical: {
@@ -225,7 +225,7 @@ export const caseStudyCraftstrom: Record<Locale, CaseStudyCraftstromContent> = {
 			intro: 'La reconstrucción llevó el producto de una base de React Native sin gestionar a un flujo de trabajo gestionado con Expo, una decisión tomada por razones prácticas:',
 			items: [
 				{ label: 'Enrutado basado en archivos', text: '(Expo Router) dio a la app una estructura de navegación que sigue siendo comprensible a medida que se multiplican las pantallas, reemplazando una configuración manual de una generación anterior de librerías de React Native.' },
-				{ label: 'Un pipeline de build gestionado', text: '(EAS Build y EAS Submit) convirtió las releases de un ritual en una máquina local en un proceso documentado y repetible, incluidos los envíos a TestFlight y Google Play, que documentamos para el equipo.' },
+				{ label: 'Un pipeline de build gestionado', text: '(EAS Build y EAS Submit) convirtió los lanzamientos de un ritual en una máquina local en un proceso documentado y repetible, incluidos los envíos a TestFlight y Google Play, que documentamos para el equipo.' },
 				{ label: 'Formularios validados', text: '(Formik y Yup) hicieron que los flujos de emparejamiento de dispositivos y de cuenta fueran más seguros de modificar, porque los estados inválidos se detectan antes de llegar al hardware.' },
 				{ label: 'Gráficos nativos', text: '(Victory Native) renderizan los paneles de energía que los clientes consultan a diario.' },
 				{ label: 'Monitorización de errores', text: '(Sentry) dio al equipo visibilidad sobre los fallos en dispositivos reales sobre el terreno.' },
@@ -237,15 +237,15 @@ export const caseStudyCraftstrom: Record<Locale, CaseStudyCraftstromContent> = {
 			eyebrow: 'Colaboración y proceso',
 			h2: 'Un socio, no un contratista aislado.',
 			paragraphs: [
-				'Trabajamos como socio de ingeniería de producto de CraftStrom, no como un contratista aislado. Eso significó colaboración diaria con el desarrollador de backend sobre la API que consume la app, colaboración en diseño con el cliente y participación en conversaciones con stakeholders donde se necesitaba criterio técnico.',
-				'Otros desarrolladores contribuyeron a ambas generaciones de la app. Cuando llegó el momento de la entrega, no nos limitamos a apartarnos: hicimos el offboarding y la mentoría del equipo de ingeniería entrante, guiándoles por la arquitectura y las trampas del emparejamiento de dispositivos, compartiendo las guías de release que habíamos escrito, revisando código y permaneciendo disponibles para la dirección técnica mientras se asentaban. Ese equipo ha continuado desde entonces el desarrollo sobre la base que construimos, lanzando nuevas funciones de monitorización de baterías y más mejoras de plataforma. Creemos que ese es el resultado correcto para un cliente: una base de código, un proceso de release y un equipo que sobreviven a cualquier contribuidor individual, incluidos nosotros.',
+				'Trabajamos como socio de ingeniería de producto de CraftStrom, no como un contratista aislado. Eso significó colaboración diaria con el desarrollador de backend sobre la API que consume la app, colaboración en diseño con el cliente y participación en conversaciones con las partes interesadas en las que se necesitaba criterio técnico.',
+				'Otros desarrolladores contribuyeron a ambas generaciones de la app. Cuando llegó el momento del traspaso, no nos limitamos a apartarnos: hicimos el traspaso y la mentoría del equipo de ingeniería entrante, guiándolos por la arquitectura y las trampas del emparejamiento de dispositivos, compartiendo las guías de lanzamiento que habíamos escrito, revisando código y permaneciendo disponibles para la dirección técnica mientras se asentaban. Ese equipo ha continuado desde entonces el desarrollo sobre la base que construimos, lanzando nuevas funciones de monitorización de baterías y más mejoras de plataforma. Creemos que ese es el resultado correcto para un cliente: una base de código, un proceso de lanzamiento y un equipo que sobreviven a cualquier contribuidor individual, incluidos nosotros.',
 			],
 		},
 		maintenance: {
-			eyebrow: 'Release y mantenimiento',
+			eyebrow: 'Lanzamiento y mantenimiento',
 			h2: 'Un hito, no una meta.',
 			paragraphs: [
-				'Lanzar la reescritura fue un hito, no una meta. Seguimos implicados durante varios años después: primero con releases y mantenimiento, y después con el offboarding y la mentoría del equipo que tomó el relevo: dirección técnica, revisiones de código y apoyo más allá de la implementación diaria. La app está en producción y en desarrollo activo hoy.',
+				'Lanzar la reescritura fue un hito, no una meta. Seguimos implicados durante varios años después: primero con lanzamientos y mantenimiento, y después con el traspaso y la mentoría del equipo que tomó el relevo: dirección técnica, revisiones de código y apoyo más allá de la implementación diaria. La app está en producción y en desarrollo activo hoy.',
 			],
 		},
 		results: {
@@ -253,8 +253,8 @@ export const caseStudyCraftstrom: Record<Locale, CaseStudyCraftstromContent> = {
 			h2: 'Lo que entregó el proyecto.',
 			items: [
 				'Una aplicación sin mantenimiento reemplazada por una app moderna que los clientes usan de verdad: publicada y en desarrollo continuo desde entonces.',
-				'Un proceso de release que cualquier miembro del equipo puede ejecutar: documentado, repetible y ya no atado a la máquina de una sola persona.',
-				'Una entrega bien hecha: un equipo nuevo incorporado, con mentoría y lanzando sobre la base que construimos; la prueba de que la reescritura logró lo que una reescritura debe lograr.',
+				'Un proceso de lanzamiento que cualquier miembro del equipo puede ejecutar: documentado, repetible y ya no atado a la máquina de una sola persona.',
+				'Un traspaso bien hecho: un equipo nuevo incorporado, con mentoría y lanzando sobre la base que construimos; la prueba de que la reescritura logró lo que una reescritura debe lograr.',
 				'Una colaboración de producto de varios años que abarca dos generaciones completas de la app.',
 			],
 		},

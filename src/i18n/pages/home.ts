@@ -92,30 +92,30 @@ export const home: Record<Locale, HomeContent> = {
 			'Mapache Softworks crea productos de software útiles como Renamer y Archiver, y ayuda a empresas a resolver desafíos técnicos complejos con ingeniería y consultoría tecnológica desde Viena.',
 		eyebrow: 'Software independiente desde Viena',
 		h1: 'Software independiente. Ingeniería bien pensada.',
-		lede: 'Mapache Softworks crea productos de software útiles y ayuda a empresas a navegar la complejidad técnica con ingeniería bien pensada y consultoría tecnológica pragmática.',
+		lede: 'Mapache Softworks crea productos de software útiles y ayuda a empresas a dominar la complejidad técnica con ingeniería bien pensada y consultoría tecnológica pragmática.',
 		ctaServices: 'Hablemos de tu proyecto',
 		ctaApps: 'Ver las apps',
 		products: {
 			eyebrow: 'Productos de software',
-			h2: 'Apps que creamos, mantenemos y seguimos mejorando.',
+			h2: 'Apps que desarrollamos, publicamos y mantenemos.',
 		},
 		renamer: {
 			title: 'Renamer',
-			body: 'Renombra miles de archivos de una vez con flujos reutilizables, vista previa en vivo, deshacer inteligente y AI Assist local cuando necesitas un punto de partida.',
+			body: 'Renombra miles de archivos de una vez con flujos reutilizables, vista previa en tiempo real, deshacer inteligente y AI Assist local cuando necesitas un punto de partida.',
 			tags: ['macOS', 'Windows', 'Flujos reutilizables'],
 			visit: 'Ir a Renamer',
 			screenshotAlt: 'Ventana de Renamer mostrando un flujo de renombrado con vista previa de los nuevos nombres',
 		},
 		archiver: {
 			title: 'Archiver',
-			body: 'Abre RAR, Zip, 7zip y docenas de formatos comprimidos en macOS. Previsualiza sin extraer y crea archivos cifrados cuando la privacidad importa.',
+			body: 'Abre RAR, Zip, 7zip y docenas de formatos comprimidos en macOS. Previsualiza sin extraer y crea archivos comprimidos cifrados cuando la privacidad importa.',
 			tags: ['macOS', 'Vista previa', 'AES-256'],
 			visit: 'Ir a Archiver',
 			screenshotAlt: 'Ventana de Archiver al abrir un archivo comprimido en macOS',
 		},
 		consulting: {
 			eyebrow: 'Ingeniería y consultoría',
-			h2: 'Ingeniería con experiencia, sin capas innecesarias.',
+			h2: 'Ingeniería experta, sin intermediarios.',
 			body: 'Desde desarrollo de software a medida y consultoría de arquitectura hasta automatización y formación de equipos: ayudamos a empresas a tomar mejores decisiones técnicas, reducir complejidad innecesaria y construir software fiable y mantenible.',
 			items: [
 				{
@@ -124,10 +124,10 @@ export const home: Record<Locale, HomeContent> = {
 				},
 				{
 					label: 'Arquitectura y consultoría técnica:',
-					text: 'evaluaciones de arquitectura, estrategia técnica, selección de tecnología, hojas de ruta y liderazgo técnico fraccionado.',
+					text: 'evaluaciones de arquitectura, estrategia técnica, selección de tecnología, hojas de ruta y dirección técnica externa a tiempo parcial.',
 				},
 				{
-					label: 'Automatización y capacitación:',
+					label: 'Automatización y formación:',
 					text: 'automatización de procesos, flujos de trabajo con IA, herramientas internas, talleres y mentoría de ingeniería.',
 				},
 			],
