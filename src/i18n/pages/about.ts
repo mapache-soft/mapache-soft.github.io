@@ -143,4 +143,61 @@ export const about: Record<Locale, AboutContent> = {
 			},
 		},
 	},
+	de: {
+		title: 'Über uns — Mapache Softworks',
+		description:
+			'Lerne Mapache Softworks kennen: die Gründerin, die Arbeitsprinzipien und wie wir unabhängige Apps und Beratungsleistungen entwickeln.',
+		eyebrow: 'Über das Unternehmen',
+		h1: 'Kleines Studio, Software mit Sorgfalt.',
+		lede: 'Mapache Softworks ist ein unabhängiges Softwareunternehmen mit Sitz in Wien. Wir veröffentlichen unsere eigenen Apps und helfen Teams, Software zu entwickeln, die nützlich, verständlich und respektvoll gegenüber ihren Nutzenden ist.',
+		principles: {
+			eyebrow: 'Prinzipien',
+			h2: 'Wie wir arbeiten.',
+			items: [
+				{
+					label: 'Verantwortung fürs Produkt:',
+					text: 'Wir entwickeln Dinge, die wir über Jahre gerne pflegen und unterstützen.',
+				},
+				{
+					label: 'Respekt für die Nutzenden:',
+					text: 'Datenschutz ab Werk, lokale Verarbeitung und klare Optionen sind für uns selbstverständlich.',
+				},
+				{
+					label: 'Verständlich bleiben:',
+					text: 'Einfache Systeme und klarer Code altern besser als clevere.',
+				},
+				{
+					label: 'Konstant liefern:',
+					text: 'Kleine, häufige Releases schlagen große Pläne, die nie fertig werden.',
+				},
+			],
+		},
+		founder: {
+			eyebrow: 'Gründerin',
+			h2: 'Carmen Huidobro',
+			photoAlt: 'Carmen Huidobro',
+			p1: 'Carmen ist die Gründerin von Mapache Softworks. Sie entwickelt unabhängige Apps und hilft Teams, Software zu schaffen, die nützlich, verständlich und respektvoll gegenüber ihren Nutzenden ist.',
+			p2: 'Mapache Softworks ist bewusst klein – das hält die Kommunikation direkt und Entscheidungen schnell. Bei größeren Projekten arbeiten wir mit einem vertrauenswürdigen Netzwerk aus Designern, Entwicklern und Spezialisten.',
+			p3: 'Die beiden Bereiche des Unternehmens ergänzen sich gegenseitig. Wir entwickeln und pflegen unsere eigenen Produkte wie Renamer und Archiver – daraus schöpfen wir unsere Erfahrung in der Produktentwicklung. In der Beratung bringen wir diese Erfahrung in die technischen Herausforderungen anderer Unternehmen ein.',
+			ctaHello: 'Sag Hallo',
+			ctaServices: 'Leistungen ansehen',
+		},
+		cards: {
+			location: {
+				title: 'Standort',
+				body: 'Ansässig in Wien, Österreich. Wir arbeiten remote mit Teams in ganz Europa und darüber hinaus.',
+			},
+			company: {
+				title: 'Unternehmen',
+				bodyBefore: 'Mapache Softworks ist in Österreich registriert. Rechtliche Details findest du im ',
+				impressum: 'Impressum',
+				bodyAfter: '.',
+			},
+			contact: {
+				title: 'Kontakt',
+				bodyBefore: 'Bei Fragen, Projektideen oder Support-Anfragen schreib an ',
+				bodyAfter: '.',
+			},
+		},
+	},
 };

@@ -208,4 +208,98 @@ export const caseStudyBloom: Record<Locale, CaseStudyBloomContent> = {
 			cta: 'Hablemos de tu proyecto',
 		},
 	},
+	de: {
+		title: 'Fallstudie Bloom Diagnostics: iOS-Entwicklung für medizinische Selbsttests | Mapache Softworks',
+		description:
+			'Wie Mapache Softworks 2019 die iOS-App von Bloom Diagnostics in Swift entwickelte: App-Architektur, Kommunikation mit dem Bloom-Lab-Gerät, geführter Testablauf und der Bloom Report. Fallstudie lesen.',
+		eyebrow: 'Fallstudie',
+		h1: 'Bloom Diagnostics: iOS-Entwicklung für ein medizinisches Selbsttest-System',
+		lede: 'Wie native Swift-Entwicklung Bluttests in Laborqualität aufs iPhone brachte – im Rahmen der Anforderungen eines Medizinprodukts.',
+		meta: [
+			{ label: 'Kunde', value: 'Bloom Diagnostics (medizinische Selbsttests)', href: 'https://bloomdiagnostics.com' },
+			{ label: 'Produkt', value: 'Bloom App (iOS)' },
+			{ label: 'Markt', value: 'Europa' },
+			{ label: 'Zusammenarbeit', value: 'Direktvertrag, iOS-Entwicklung, 2019 (etwa sechs Monate)' },
+		],
+		logoAlt: 'Logo von Bloom Diagnostics',
+		media: {
+			eyebrow: 'Screenshots',
+			h2: 'Die App, vom Teststreifen bis zum Befund.',
+			screenshots: [
+				'Vorschau der Bloom App: das Bloom-System mit dem Bloom-Lab-Gerät, einem Bloom-Testpaket und der App mit einem Testergebnis.',
+				'Anleitung zur Blutentnahme in der Bloom App, die Nutzer Schritt für Schritt durch die Probenentnahme führt.',
+				'Ferritin-Bericht in der Bloom App mit dem Messwert, einer Normalbereichs-Anzeige und personalisierten Empfehlungen.',
+			],
+		},
+		overview: {
+			eyebrow: 'Überblick',
+			h2: 'Bluttests, ganz ohne Laborbesuch.',
+			paragraphs: [
+				'Bloom Diagnostics hat sich zum Ziel gesetzt, Bluttests in Laborqualität aus dem Labor herauszuholen. Das Bloom-System kombiniert drei Komponenten: Bloom Tests, Teststreifen, die spezifische Biomarker aus wenigen Tropfen Blut nachweisen; das Bloom Lab, ein Gerät, das einen Teststreifen innerhalb von Minuten analysiert; und die Bloom App, die Nutzer durch den gesamten Prozess führt und einen personalisierten Bloom Report mit den Ergebnissen liefert.',
+				'2019, als das Produkt noch in der Entwicklung war, arbeitete Mapache Softworks direkt mit Bloom Diagnostics an der iOS-App: native Swift-Entwicklung in der gesamten Anwendung, von den architektonischen Grundlagen bis zu den Bildschirmen, die Nutzer sehen, wenn sie zu Hause einen Bluttest durchführen.',
+			],
+		},
+		challenge: {
+			eyebrow: 'Die Herausforderung',
+			h2: 'Ein medizinischer Test auf dem Küchentisch.',
+			paragraphs: [
+				'Ein medizinischer Selbsttest wird von jemandem durchgeführt, der kein medizinisches Fachpersonal ist – oft am eigenen Küchentisch. Die App muss diese Person korrekt durch die Probenentnahme führen, zuverlässig mit der Bloom-Lab-Hardware kommunizieren und Ergebnisse präsentieren, die medizinisch aussagekräftig und zugleich verständlich sind. Gleichzeitig verlangen sensible Gesundheitsdaten die Sorgfalt eines regulierten Medizinprodukts.',
+			],
+		},
+		system: {
+			eyebrow: 'Das Bloom-System',
+			h2: 'Hardware und Software als ein Erlebnis.',
+			paragraphs: [
+				'Die Nutzererfahrung umfasst Hardware und Software gleichermaßen. Ein Test wird registriert, indem das Telefon per NFC an die Testverpackung gehalten wird; die App führt den Nutzer dann mit visuellen Anleitungen durch jeden Schritt des Testverfahrens; das Bloom Lab analysiert den Streifen; und die App verwandelt die Messung in einen personalisierten Bericht mit umsetzbaren Informationen in klarer Sprache.',
+			],
+		},
+		medical: {
+			eyebrow: 'Medizinischer Kontext',
+			h2: 'Gesundheitsdaten sind keine gewöhnlichen App-Daten.',
+			paragraphs: [
+				'Jeder Ablauf in der App muss den Genauigkeitsansprüchen eines Medizinprodukts genügen: Eine falsche Anweisung oder ein irreführendes Ergebnis ist kein kosmetischer Fehler. Wer in diesem Umfeld arbeitet, behandelt UX-Texte, Grenzfälle und den Umgang mit Daten mit einer Sorgfalt, die herkömmliche Software selten verlangt.',
+			],
+		},
+		role: {
+			eyebrow: 'Mapaches Rolle',
+			h2: 'Swift-Entwicklung in der gesamten App.',
+			intro: 'Während der Entwicklungsphase arbeiteten wir im Direktvertrag mit Bloom Diagnostics – unsere Swift-Arbeit umfasste die gesamte iOS-App:',
+			items: [
+				{ label: 'App-Grundlagen:', text: 'architektonische Grundlagenarbeit in Swift, während das Produkt noch Gestalt annahm.' },
+				{ label: 'Gerätekommunikation:', text: 'die Verbindung der App mit der Bloom-Lab-Hardware, damit Messwerte vom Gerät aufs Telefon gelangen.' },
+				{ label: 'Schritt-für-Schritt-Anleitung:', text: 'das Schritt-für-Schritt-Testverfahren, das Nutzer durch den Prozess begleitet.' },
+				{ label: 'Bloom Report:', text: 'die Ergebnisbildschirme, die Messwerte und personalisierte Analysen präsentieren.' },
+				{ label: 'In der gesamten App:', text: 'allgemeine Entwicklung von iOS-Funktionen an der Seite des Bloom-Teams.' },
+			],
+			outro: 'Wir waren Teil einer größeren Anstrengung, und diese Fallstudie will nichts anderes behaupten: Blooms eigene Ingenieure und Mitwirkende haben das Produkt vor, während und nach unserer Zusammenarbeit aufgebaut, und die App hat sich seitdem weiterentwickelt. 2021 kam sie offiziell in den App Store, und das Bloom-System gewann im selben Jahr den Red Dot Design Award. Unser Kapitel ist die oben beschriebene Entwicklungsarbeit aus dem Jahr 2019.',
+		},
+		results: {
+			eyebrow: 'Ergebnisse',
+			h2: 'Was die Zusammenarbeit brachte.',
+			items: [
+				'Native iOS-Entwicklung für ein medizinisches Selbsttest-Produkt, geliefert im Direktvertrag während seiner Entwicklungsphase.',
+				'Beiträge in der gesamten App: Architektur, Hardware-Kommunikation, die Schritt-für-Schritt-Anleitung und die Darstellung der Testergebnisse.',
+				'Arbeit, die in eine Produktlinie einfloss, die den App Store erreichte und ihr Testportfolio in Europa weiter ausbaute.',
+				'Ein drittes Branchenfeld im Portfolio: medizinische Diagnostik neben Smart Energy und Verpflegung am Arbeitsplatz.',
+			],
+		},
+		technologies: {
+			eyebrow: 'Technologien',
+			h2: 'Der Stack hinter der Arbeit.',
+			items: [
+				'Swift',
+				'iOS',
+				'Bluetooth Low Energy',
+				'NFC',
+				'Integration medizinischer Geräte',
+			],
+		},
+		closing: {
+			eyebrow: 'Fazit',
+			h2: 'Software für anspruchsvolle Anwendungsbereiche.',
+			paragraph:
+				'Verschiedene Branchen stellen unterschiedliche Anforderungen an Software, aber die Aufgabe ist immer dieselbe: die Branche verstehen, ihre Anforderungen respektieren und den Teil, den Menschen berühren, mit Sorgfalt bauen. Unsere Arbeit mit Bloom Diagnostics hat genau dieses Handwerk in ein Produkt übertragen, bei dem es um die Gesundheit von Menschen geht. Wenn dein Produkt in einem anspruchsvollen Bereich angesiedelt ist, würden wir gern davon hören.',
+			cta: 'Projekt besprechen',
+		},
+	},
 };

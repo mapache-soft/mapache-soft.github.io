@@ -253,4 +253,120 @@ export const caseStudyPrimedmind: Record<Locale, CaseStudyPrimedmindContent> = {
 			cta: 'Hablemos de tu proyecto',
 		},
 	},
+	de: {
+		title: 'Fallstudie Primed Mind: Eine React-Native-App revitalisiert | Mapache Softworks',
+		description:
+			'Wie Mapache Softworks die Primed-Mind-App für iOS und Android wiederbelebte: eine stagnierende React-Native-Codebasis modernisiert, Sign in with Apple und Abo-Funktionen veröffentlicht und das Projekt sauber an eine neue Agentur übergeben.',
+		eyebrow: 'Fallstudie',
+		h1: 'Primed Mind: Eine stagnierende App wiederbeleben und sauber übergeben',
+		lede: 'Wie eine App für mentales Wohlbefinden mit großer Nutzerbasis die Entwicklung wieder in Gang brachte: moderne Build-Prozesse, Plattformkonformität, veröffentlichte Funktionen und eine saubere Übergabe.',
+		meta: [
+			{ label: 'Kunde', value: 'Primed Group (App für mentales Wohlbefinden und Hypnose)', href: 'https://primedmind.com' },
+			{ label: 'Produkt', value: 'Primed Mind für iOS und Android' },
+			{ label: 'Markt', value: 'Global' },
+			{ label: 'Zusammenarbeit', value: 'Mobile Entwicklung und Betreuung, 2020–2022' },
+		],
+		logoAlt: 'Logo von Primed Mind',
+		media: {
+			eyebrow: 'Screenshots',
+			h2: 'Die App, vom Startbildschirm bis zur Wiedergabeansicht.',
+			screenshots: [
+				'Primed-Mind-Startbildschirm: ein Streak-Tracker mit dem aktuellen Level und den verbleibenden Minuten bis zum nächsten, mit empfohlenen Primern darunter.',
+				'Primed-Mind-Schlafkanal: der Kurs Better Sleep und kurze Power-Primer wie Sleep Now und Day Recap, jeweils mit ihrer Dauer.',
+				'Primed-Mind-Wiedergabeansicht: die Session Find Your Focus von Elliot Roe hinter einer leuchtenden Visualisierung, mit Bedienelementen zum Teilen, Herunterladen und Abspielen.',
+			],
+		},
+		overview: {
+			eyebrow: 'Überblick',
+			h2: 'Eine erfolgreiche App auf veralteten Fundamenten.',
+			paragraphs: [
+				'Primed Mind ist eine App für mentales Wohlbefinden und Hypnose: geführte Audio-Sessions und Kurse, die Nutzern helfen, weniger gestresst zu sein, sich zu konzentrieren und besser zu schlafen – mit einem Abo, das den vollständigen Katalog freischaltet. Sie bedient eine große Nutzerbasis auf iOS und Android, und ihr Entwickler Primed Group nennt eine Viertelmillion Nutzer und eine App-Store-Bewertung von 4,9 von 5.',
+				'Anfang 2020 war die App seit 2017 von einer Reihe von Mitwirkenden gebaut worden, und die Entwicklung war nahezu zum Stillstand gekommen. Mapache Softworks übernahm die mobile Codebasis im März 2020 und betreute sie bis Oktober 2022; dann übergaben wir das Projekt an eine neue Entwicklungsagentur.',
+			],
+			source: {
+				label: 'Nutzer- und Bewertungszahlen wie von Primed Group auf primedmind.com angegeben.',
+				href: 'https://primedmind.com',
+			},
+		},
+		challenge: {
+			eyebrow: 'Die Herausforderung',
+			h2: 'Wenn die Plattformen sich weiterbewegen und die App stillsteht.',
+			paragraphs: [
+				'Mobile Apps verfallen von außen nach innen. Die Stores und Toolchains bewegen sich weiter, auch wenn niemand den Code anfasst: Neue Xcode-Releases brechen iOS-Builds, Google Play erhöht die Target-SDK-Anforderungen, und Apple begann, Sign in with Apple für jede App mit Drittanbieter-Login zu verlangen. Die React-Native-Codebasis von Primed Mind, mehrere Hauptversionen veraltet, ließ sich nicht mehr zuverlässig kompilieren oder veröffentlichen.',
+				'Das Unternehmen musste seine App modernisieren und veröffentlichbar halten, ohne das Produkt auf ein vollständiges Rewrite zu verwetten.',
+			],
+		},
+		revitalisation: {
+			eyebrow: 'Revitalisierung',
+			h2: 'Erst wieder kompilierbar, dann modern.',
+			paragraphs: [
+				'Die erste Aufgabe war, die App wieder zum Kompilieren und Laufen zu bringen: den iOS-Build reparieren (CocoaPods-Autolinking, später Xcode-13-Kompatibilität) und den Android-Build (Gradle-Updates, 64-Bit-Unterstützung, höheres Target SDK, App Bundles mit ProGuard), dann React Native von 0.59 auf 0.62 aktualisieren und den Navigations-Stack migrieren. Verwaiste Abhängigkeiten wurden ersetzt, darunter das Sentry SDK und das Facebook SDK über dessen Community-Fork, und patch-package wurde für die Fixes eingeführt, die upstream nie ankamen.',
+				'Damit einher ging die Release-Disziplin: fastlane-basierte iOS-Releases, skriptgesteuerte Play-Store-Uploads und versionierte Releases von 2.5.1 bis 2.5.12 im Verlauf der Zusammenarbeit.',
+			],
+		},
+		product: {
+			eyebrow: 'Produktarbeit',
+			h2: 'Revitalisierung hieß auch veröffentlichen.',
+			paragraphs: [
+				'Den Betrieb aufrechtzuerhalten war nur die halbe Arbeit. Im selben Zeitraum veröffentlichten wir Sign in with Apple von Anfang bis Ende, EU-konforme Marketing-Einwilligung nach DSGVO, Einstiegspunkte für das Primed-Mind-Plus-Abo auf den Profil-, Explore- und Kanal-Bildschirmen, eine Benachrichtigungszentrale, Deep-Link-Reparaturen und eine lange Reihe von Fehlerbehebungen bei App-Abstürzen. Modernisierung und Produktarbeit gingen Hand in Hand, Release für Release.',
+			],
+		},
+		handoff: {
+			eyebrow: 'Übergabe',
+			h2: 'Das Projekt in gute Hände legen.',
+			paragraphs: [
+				'2022 entschied Primed Group, die Entwicklung an eine neue Agentur zu verlagern. Unsere letzte Verantwortung war die Übergabe: die App gegen aktuelle iOS- und Android-Versionen kompilierbar halten, Abhängigkeiten und Lokalisierungen aktualisieren und eine Codebasis, einen Release-Prozess und eine Dokumentation hinterlassen, die ein neues Team ohne langwierige Einarbeitung übernehmen kann. Die App ist bis heute in beiden Stores verfügbar.',
+			],
+		},
+		role: {
+			eyebrow: 'Mapaches Rolle',
+			h2: 'Verantwortlich für die Codebasis.',
+			intro: 'Als dedizierte Mobile-Entwickler der App von 2020 bis 2022 deckte unsere Arbeit den gesamten Lebenszyklus des Produkts ab:',
+			items: [
+				{ label: 'Build-Modernisierung:', text: 'kaputte iOS- und Android-Builds wiederhergestellt, dann React Native von 0.59 auf 0.62 und react-navigation auf 4 aktualisiert.' },
+				{ label: 'Einhaltung der Plattformanforderungen:', text: 'Sign in with Apple, Android-Target-SDK-Anhebungen und EU-Marketing-Einwilligung hielten die App für beide Stores zulassungsfähig.' },
+				{ label: 'Produktfunktionen:', text: 'Einstiegspunkte für das Primed-Mind-Plus-Abo, eine Benachrichtigungszentrale, Deep-Link-Fixes und Fehlerbehebungen bei App-Abstürzen.' },
+				{ label: 'Pflege der Abhängigkeiten:', text: 'verwaiste Bibliotheken ersetzt, das Crash-Reporting auf das moderne Sentry SDK migriert und native Abhängigkeiten über CocoaPods und Gradle verwaltet.' },
+				{ label: 'Release-Management:', text: 'fastlane-gesteuerte iOS-Releases, skriptgesteuerte Play-Store-Uploads und zwölf versionierte Releases im Verlauf der Zusammenarbeit.' },
+				{ label: 'Übergabe:', text: 'die Übergabe des Projekts an eine neue Entwicklungsagentur vorbereitet und begleitet.' },
+			],
+			outro: 'Wir haben Primed Mind nicht von Grund auf gebaut, und wir wollen nicht so tun, als wäre es anders: Die ursprüngliche App wurde zwischen 2017 und 2019 von einer Reihe talentierter Mitwirkender entwickelt. Unsere Rolle war der zweite Akt: die Revitalisierung, die Jahre der Betreuung und die Übergabe.',
+		},
+		results: {
+			eyebrow: 'Ergebnisse',
+			h2: 'Was die Zusammenarbeit brachte.',
+			items: [
+				'Eine Codebasis, die sich fast nicht mehr bewegte, wurde innerhalb von Wochen wieder kompilierbar, testbar und veröffentlichbar – ohne Rewrite.',
+				'Zweieinhalb Jahre lang regelmäßig veröffentlichte Releases, durch große iOS- und Android-Plattformwechsel hindurch.',
+				'Store-Konformität gewahrt: Sign in with Apple, Android-Target-SDK-Anforderungen und DSGVO-konforme Einwilligung.',
+				'Umsatzrelevante Produktarbeit parallel zur Wartung geliefert, einschließlich der Einstiegspunkte für das Primed-Mind-Plus-Abo.',
+				'Eine saubere Übergabe an eine neue Entwicklungsagentur – die App ist bis heute in beiden Stores verfügbar.',
+			],
+		},
+		technologies: {
+			eyebrow: 'Technologien',
+			h2: 'Der Stack hinter der Arbeit.',
+			items: [
+				'React Native',
+				'TypeScript',
+				'Redux',
+				'iOS (CocoaPods, Xcode, fastlane)',
+				'Android (Gradle, Play Console)',
+				'Sign in with Apple',
+				'Google- und Facebook-Login',
+				'In-App-Käufe und Abos',
+				'Sentry',
+				'Branch-Deep-Links',
+				'Push-Benachrichtigungen',
+				'Mixpanel',
+			],
+		},
+		closing: {
+			eyebrow: 'Fazit',
+			h2: 'Manchmal ist Wartung die wertvolle Entwicklungsarbeit.',
+			paragraph:
+				'Nicht jedes Projekt beginnt mit einem leeren Repository. Bei Primed Mind ging es darum, das Bestehende zu respektieren, es wieder gesund zu machen und in besserem Zustand weiterzugeben, als wir es vorgefunden hatten. Wenn deine App verstummt ist, während die Stores sich weiterbewegen, würden wir gern davon hören.',
+			cta: 'Projekt besprechen',
+		},
+	},
 };

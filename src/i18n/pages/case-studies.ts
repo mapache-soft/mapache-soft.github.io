@@ -100,4 +100,46 @@ export const caseStudies: Record<Locale, CaseStudiesContent> = {
 			},
 		],
 	},
+	de: {
+		title: 'Fallstudien | Mapache Softworks',
+		description:
+			'Echte Entwicklungsprojekte von Mapache Softworks: langfristige Produktentwicklung, Architektur und Modernisierung für Kunden.',
+		eyebrow: 'Fallstudien',
+		h1: 'Ausgewählte Projekte, im Detail.',
+		lede: 'Ein Blick darauf, wie wir langfristig mit Kunden arbeiten: Produktdenken, praktische Entwicklungsarbeit und technische Verantwortung, die über jede einzelne Release hinausgeht.',
+		studies: [
+			{
+				client: 'CraftStrom',
+				title: 'Eine Smart-Energy-App für die Langstrecke neu gebaut',
+				summary:
+					'Die Smart-Energy-Hardware von CraftStrom brauchte eine App, auf die sich Kunden verlassen können. Wir haben die erste Version der mobilen App 2018 entwickelt und danach den Neuaufbau und die technische Architektur der neu gestalteten App mit React Native und Expo geleitet – von der Produktplanung über das Release-Management bis zu jahrelanger technischer Begleitung.',
+				cta: 'Fallstudie lesen',
+				href: '/case-studies/craftstrom/',
+			},
+			{
+				client: 'Meet & Eat',
+				title: 'Ein komplettes Ökosystem für Essensbestellungen entwickelt – von Software bis Hardware',
+				summary:
+					'Seit 2014 sind wir der externe Entwicklungspartner von Meet & Eat für myLunch.app: Kiosk-Bestellungen, RFID-Identifikation, Kassensysteme und Kartenzahlungen – verbunden zu einer Plattform, die Mitarbeiterbestellungen mit Küchen, Terminals und Druckern verknüpft. Die Zusammenarbeit läuft bis heute.',
+				cta: 'Fallstudie lesen',
+				href: '/case-studies/mylunch/',
+			},
+			{
+				client: 'Bloom Diagnostics',
+				title: 'iOS-Entwicklung für ein medizinisches Selbsttest-System',
+				summary:
+					'Bloom Diagnostics wollte Bluttests in Laborqualität für zu Hause verfügbar machen. 2019 arbeiteten wir direkt mit ihrem Team an der iOS-App in Swift: App-Architektur, Kommunikation mit dem Bloom-Lab-Gerät, der geführte Testablauf und der personalisierte Bloom Report – innerhalb der Anforderungen eines Medizinprodukts.',
+				cta: 'Fallstudie lesen',
+				href: '/case-studies/bloom/',
+			},
+			{
+				client: 'Primed Mind',
+				title: 'Eine stagnierende Mobile-App revitalisiert – und sauber übergeben',
+				summary:
+					'Die App für mentales Wohlbefinden und Hypnose von Primed Mind war auf einer veralteten React-Native-Codebasis eingeschlafen. Von 2020 bis 2022 machten wir sie wieder zuverlässig kompilierbar und modern, lieferten Sign in with Apple und Abo-Funktionen, hielten den Release-Rhythmus auf iOS und Android und übergaben das Projekt an eine neue Entwicklungsagentur.',
+				cta: 'Fallstudie lesen',
+				href: '/case-studies/primedmind/',
+			},
+		],
+	},
 };

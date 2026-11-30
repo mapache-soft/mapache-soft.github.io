@@ -179,4 +179,85 @@ export const terms: Record<Locale, TermsContent> = {
 		contactLink: 'contáctanos',
 		contactAfter: '.',
 	},
+	de: {
+		title: 'AGB — Mapache Softworks GmbH',
+		description: 'Allgemeine Geschäftsbedingungen der Mapache Softworks GmbH für die Website mapache-soft.com.',
+		eyebrow: 'Allgemeine Geschäftsbedingungen',
+		h1: 'Allgemeine Geschäftsbedingungen',
+		updated: 'Zuletzt aktualisiert: 13. Juli 2026',
+		intro: [
+			'Diese Allgemeinen Geschäftsbedingungen ("AGB") regeln Ihr Verhältnis zur Website https://mapache-soft.com (der "Dienst"), die von der Mapache Softworks GmbH ("wir", "uns" oder "unser") betrieben wird.',
+			'Bitte lesen Sie diese Allgemeinen Geschäftsbedingungen sorgfältig durch, bevor Sie den Dienst nutzen. Ihr Zugriff auf den Dienst und dessen Nutzung setzen Ihre Zustimmung zu diesen AGB und deren Einhaltung voraus. Diese AGB gelten für alle Besucher, Nutzer und sonstige Personen, die auf den Dienst zugreifen oder ihn nutzen. Durch den Zugriff auf den Dienst oder dessen Nutzung erklären Sie sich mit diesen AGB einverstanden. Wenn Sie mit einem Teil der Bedingungen nicht einverstanden sind, dürfen Sie den Dienst nicht nutzen.',
+		],
+		sections: [
+			{
+				heading: 'Käufe',
+				paragraphs: [
+					'Wenn Sie ein über den Dienst angebotenes Produkt, eine Lizenz oder eine Dienstleistung erwerben möchten ("Kauf"), werden Sie möglicherweise gebeten, bestimmte für Ihren Kauf relevante Informationen anzugeben, einschließlich, aber nicht beschränkt auf Ihre Zahlungsdaten, Rechnungsadresse sowie Konto- oder Lizenzdetails.',
+					'Sie sichern zu und gewährleisten, dass: (i) Sie das Recht haben, Zahlungsmethoden im Zusammenhang mit einem Kauf zu verwenden; und dass (ii) die von Ihnen übermittelten Informationen wahr, richtig und vollständig sind. Mit der Übermittlung dieser Informationen räumen Sie uns das Recht ein, die Informationen an Dritte weiterzugeben, um den Abschluss von Käufen zu ermöglichen.',
+					'Wir behalten uns das Recht vor, Ihre Bestellung jederzeit aus bestimmten Gründen abzulehnen oder zu stornieren, einschließlich, aber nicht beschränkt auf: Verfügbarkeit von Produkten oder Dienstleistungen, Fehler in der Beschreibung oder im Preis des Produkts oder der Dienstleistung, Fehler in Ihrer Bestellung oder andere Gründe. Wir behalten uns das Recht vor, Ihre Bestellung abzulehnen oder zu stornieren, wenn Betrug oder eine nicht autorisierte oder rechtswidrige Transaktion vermutet wird.',
+				],
+			},
+			{
+				heading: 'Verfügbarkeit, Fehler und Ungenauigkeiten',
+				paragraphs: [
+					'Wir aktualisieren unser Angebot an Produkten und Dienstleistungen im Dienst laufend. Die im Dienst verfügbaren Produkte oder Dienstleistungen können falsch bepreist, ungenau beschrieben oder nicht verfügbar sein, und es kann zu Verzögerungen bei der Aktualisierung von Informationen im Dienst und in unserer Werbung auf anderen Websites kommen. Wir können die Richtigkeit oder Vollständigkeit von Informationen, einschließlich Preisen, Produktbildern, Spezifikationen, Verfügbarkeit und Dienstleistungen, nicht garantieren und garantieren diese auch nicht. Wir behalten uns das Recht vor, Informationen jederzeit ohne vorherige Ankündigung zu ändern oder zu aktualisieren und Fehler, Ungenauigkeiten oder Auslassungen zu korrigieren.',
+				],
+			},
+			{
+				heading: 'Gewinnspiele, Verlosungen und Aktionen',
+				paragraphs: [
+					'Gewinnspiele, Verlosungen oder andere Aktionen (zusammen "Aktionen"), die über den Dienst angeboten werden, können Regeln unterliegen, die von diesen AGB abweichen. Wenn Sie an Aktionen teilnehmen, beachten Sie bitte die geltenden Regeln sowie unsere Datenschutzerklärung. Widersprechen die Regeln einer Aktion diesen AGB, gelten die Regeln der Aktion.',
+				],
+			},
+			{
+				heading: 'Geistiges Eigentum',
+				paragraphs: [
+					'Der Dienst und seine ursprünglichen Inhalte, Merkmale und Funktionen sind und bleiben das ausschließliche Eigentum der Mapache Softworks GmbH und ihrer Lizenzgeber. Der Dienst ist durch Urheberrecht, Markenrecht und andere Gesetze Österreichs und anderer Länder geschützt. Unsere Marken und unser Erscheinungsbild dürfen ohne vorherige schriftliche Zustimmung der Mapache Softworks GmbH nicht in Verbindung mit Produkten oder Dienstleistungen verwendet werden.',
+				],
+			},
+			{
+				heading: 'Links zu anderen Websites',
+				paragraphs: [
+					'Unser Dienst kann Links zu Websites oder Diensten Dritter enthalten, die nicht im Eigentum oder unter der Kontrolle der Mapache Softworks GmbH stehen. Die Mapache Softworks GmbH hat keine Kontrolle über und übernimmt keine Verantwortung für die Inhalte, Datenschutzerklärungen oder Praktiken von Websites oder Diensten Dritter.',
+					'Sie erkennen ferner an und stimmen zu, dass die Mapache Softworks GmbH weder direkt noch indirekt für Schäden oder Verluste verantwortlich oder haftbar ist, die durch oder im Zusammenhang mit der Nutzung von oder dem Vertrauen auf solche Inhalte, Waren oder Dienstleistungen, die auf oder über solche Websites oder Dienste verfügbar sind, verursacht wurden oder angeblich verursacht wurden. Wir empfehlen Ihnen dringend, die Geschäftsbedingungen und Datenschutzerklärungen aller Websites oder Dienste Dritter zu lesen, die Sie besuchen.',
+				],
+			},
+			{
+				heading: 'Kündigung',
+				paragraphs: [
+					'Wir können Ihren Zugang sofort, ohne vorherige Ankündigung oder Haftung, aus beliebigem Grund kündigen oder aussetzen, einschließlich, aber nicht beschränkt auf den Fall, dass Sie gegen die AGB verstoßen. Mit der Kündigung erlischt Ihr Recht zur Nutzung des Dienstes sofort.',
+				],
+			},
+			{
+				heading: 'Haftungsbeschränkung',
+				paragraphs: [
+					'In keinem Fall haften weder die Mapache Softworks GmbH noch ihre Geschäftsführer, Mitarbeiter, Partner, Vertreter, Lieferanten oder verbundenen Unternehmen für indirekte, zufällige, besondere, Folge- oder Strafschäden, einschließlich, aber nicht beschränkt auf entgangenen Gewinn, Datenverlust, Nutzungsausfall, Verlust des Firmenwerts oder andere immaterielle Verluste, die sich aus (i) Ihrem Zugriff auf den Dienst oder dessen Nutzung bzw. der Unmöglichkeit des Zugriffs oder der Nutzung; (ii) Verhalten oder Inhalten Dritter im Dienst; (iii) aus dem Dienst bezogenen Inhalten; und (iv) unbefugtem Zugriff auf, unbefugter Nutzung oder Veränderung Ihrer Übertragungen oder Inhalte ergeben, unabhängig davon, ob dies auf Gewährleistung, Vertrag, unerlaubter Handlung (einschließlich Fahrlässigkeit) oder einer anderen Rechtstheorie beruht, unabhängig davon, ob wir über die Möglichkeit solcher Schäden informiert wurden, und selbst dann, wenn ein hierin vorgesehenes Rechtsmittel seinen wesentlichen Zweck verfehlt.',
+				],
+			},
+			{
+				heading: 'Haftungsausschluss',
+				paragraphs: [
+					'Die Nutzung des Dienstes erfolgt auf Ihr eigenes Risiko. Der Dienst wird "WIE BESEHEN" und "JE NACH VERFÜGBARKEIT" bereitgestellt. Der Dienst wird ohne jegliche ausdrückliche oder stillschweigende Gewährleistung bereitgestellt, einschließlich, aber nicht beschränkt auf stillschweigende Gewährleistungen der Marktgängigkeit, der Eignung für einen bestimmten Zweck, der Nichtverletzung von Rechten oder des Verlaufs der Leistungserbringung.',
+					'Die Mapache Softworks GmbH, ihre Tochtergesellschaften, verbundenen Unternehmen und Lizenzgeber gewährleisten nicht, dass a) der Dienst ununterbrochen, sicher oder zu einem bestimmten Zeitpunkt oder an einem bestimmten Ort verfügbar ist; b) Fehler oder Mängel behoben werden; c) der Dienst frei von Viren oder anderen schädlichen Komponenten ist; oder d) die Ergebnisse der Nutzung des Dienstes Ihren Anforderungen entsprechen.',
+				],
+			},
+			{
+				heading: 'Anwendbares Recht',
+				paragraphs: [
+					'Diese AGB unterliegen dem Recht Österreichs und sind nach diesem auszulegen, unter Ausschluss seiner Kollisionsnormen. Unsere Unterlassung, ein Recht oder eine Bestimmung dieser AGB durchzusetzen, gilt nicht als Verzicht auf diese Rechte. Sollte eine Bestimmung dieser AGB von einem Gericht für ungültig oder nicht durchsetzbar befunden werden, bleiben die übrigen Bestimmungen dieser AGB in Kraft. Diese AGB stellen die gesamte Vereinbarung zwischen uns in Bezug auf unseren Dienst dar und ersetzen alle früheren Vereinbarungen zwischen uns in Bezug auf den Dienst.',
+				],
+			},
+			{
+				heading: 'Änderungen',
+				paragraphs: [
+					'Wir behalten uns das Recht vor, diese AGB nach eigenem Ermessen jederzeit zu ändern oder zu ersetzen. Bei wesentlichen Änderungen bemühen wir uns, mindestens 30 Tage vor Inkrafttreten der neuen Bedingungen zu informieren. Was eine wesentliche Änderung darstellt, bestimmen wir nach eigenem Ermessen. Indem Sie nach Inkrafttreten dieser Änderungen weiterhin auf unseren Dienst zugreifen oder ihn nutzen, erklären Sie sich mit den geänderten Bedingungen einverstanden. Wenn Sie mit den neuen Bedingungen nicht einverstanden sind, stellen Sie bitte die Nutzung des Dienstes ein.',
+				],
+			},
+		],
+		contactHeading: 'Kontakt',
+		contactBefore: 'Wenn Sie Fragen zu diesen AGB haben, ',
+		contactLink: 'kontaktieren Sie uns',
+		contactAfter: ' bitte.',
+	},
 };

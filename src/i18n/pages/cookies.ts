@@ -124,4 +124,53 @@ export const cookies: Record<Locale, CookiesContent> = {
 			},
 		],
 	},
+	de: {
+		title: 'Cookies — Mapache Softworks GmbH',
+		description: 'Cookie-Richtlinie der Mapache Softworks GmbH sowie ihrer Websites und Apps.',
+		eyebrow: 'Cookies und ähnliche Technologien',
+		h1: 'Cookie-Richtlinie',
+		updated: 'Zuletzt aktualisiert: 13. Juli 2026',
+		intro:
+			'Die Mapache Softworks GmbH ("wir", "uns" oder "unser") verwendet Cookies auf unseren Websites und in unseren Apps, unter anderem auf:',
+		sites: [
+			{ href: 'https://mapache-soft.com', label: 'https://mapache-soft.com', note: '(die "Unternehmens-Website")' },
+			{ href: 'https://archiverapp.com', label: 'https://archiverapp.com', note: '(die "Archiver-App")' },
+			{ href: 'https://renamer.com', label: 'https://renamer.com', note: '(die "Renamer-App")' },
+		],
+		consent:
+			'Durch die Nutzung einer unserer Websites oder Apps stimmen Sie der Verwendung von Cookies gemäß dieser Richtlinie zu. Unsere Cookie-Richtlinie erklärt, was Cookies sind, wie wir Cookies verwenden, welche Möglichkeiten Sie in Bezug auf Cookies haben und wo Sie weitere Informationen über Cookies finden.',
+		whatHeading: 'Was sind Cookies',
+		whatP1:
+			'Cookies sind kleine Textelemente, die von einer besuchten Website an Ihren Webbrowser gesendet werden. Eine Cookie-Datei wird in Ihrem Webbrowser gespeichert und ermöglicht es der Website oder einem Dritten, Sie wiederzuerkennen, Ihren nächsten Besuch zu erleichtern und die Website für Sie nützlicher zu machen.',
+		whatP2:
+			'Cookies können "dauerhafte" oder "Sitzungs"-Cookies sein. Dauerhafte Cookies verbleiben auf Ihrem Computer oder Mobilgerät, wenn Sie offline gehen, während Sitzungs-Cookies gelöscht werden, sobald Sie Ihren Webbrowser schließen.',
+		howHeading: 'Wie die Mapache Softworks GmbH Cookies verwendet',
+		howIntro:
+			'Wenn Sie unsere Websites und Apps nutzen und darauf zugreifen, können wir unbedingt erforderliche Cookies in Ihrem Webbrowser platzieren. Wir verwenden unbedingt erforderliche Cookies für die folgenden Zwecke:',
+		howItems: [
+			'Zur Aufrechterhaltung der Sicherheit und Verfügbarkeit unserer Websites und Apps',
+			'Zur Bereitstellung bestimmter Funktionen, die für den Betrieb unserer Dienste erforderlich sind',
+		],
+		howNote:
+			'Diese Cookies sind für den Betrieb unserer Websites und Apps erforderlich und können nicht deaktiviert werden. Sie speichern keine personenbezogenen Daten.',
+		choicesHeading: 'Welche Möglichkeiten haben Sie in Bezug auf Cookies',
+		choicesP1:
+			'Da wir ausschließlich unbedingt erforderliche Cookies verwenden, können Sie diese Cookies nicht ablehnen, wenn Sie unsere Websites und Apps nutzen möchten. Sie können Cookies jedoch über Ihre Browsereinstellungen verwalten. Die meisten Browser bieten Optionen zur Verwaltung von Cookies, einschließlich des Löschens vorhandener Cookies und des Blockierens neuer Cookies. Detaillierte Anweisungen finden Sie im Hilfebereich Ihres jeweiligen Webbrowsers.',
+		choicesP2: 'Allgemeine Informationen zur Verwaltung von Cookies finden Sie auch auf Websites wie:',
+		choicesLinks: [
+			{ href: 'http://www.allaboutcookies.org/', label: 'AllAboutCookies' },
+			{ href: 'http://www.networkadvertising.org/', label: 'Network Advertising Initiative' },
+		],
+		choicesP3:
+			'Bitte beachten Sie: Wenn Sie Cookies löschen oder ablehnen, können Sie möglicherweise nicht alle angebotenen Funktionen nutzen und Ihre Einstellungen nicht speichern; zudem werden einige unserer Seiten eventuell nicht richtig dargestellt.',
+		moreHeading: 'Wo finden Sie weitere Informationen über Cookies',
+		moreIntro: 'Mehr über Cookies erfahren Sie auf den folgenden Websites von Drittanbietern:',
+		moreLinks: [
+			{ href: 'http://www.allaboutcookies.org/', label: 'AllAboutCookies: http://www.allaboutcookies.org/' },
+			{
+				href: 'http://www.networkadvertising.org/',
+				label: 'Network Advertising Initiative: http://www.networkadvertising.org/',
+			},
+		],
+	},
 };

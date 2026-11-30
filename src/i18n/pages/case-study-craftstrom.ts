@@ -285,4 +285,135 @@ export const caseStudyCraftstrom: Record<Locale, CaseStudyCraftstromContent> = {
 			cta: 'Hablemos de tu proyecto',
 		},
 	},
+	de: {
+		title: 'Fallstudie CraftStrom: Neuaufbau einer Smart-Energy-App | Mapache Softworks',
+		description:
+			'Wie Mapache Softworks 2018 die Smart-Energy-App von CraftStrom entwickelte und später den Neuaufbau und die technische Architektur der neu gestalteten App mit React Native und Expo leitete. Fallstudie lesen.',
+		eyebrow: 'Fallstudie',
+		h1: 'CraftStrom: Eine Smart-Energy-App neu aufgebaut – für die lange Sicht',
+		lede: 'Wie wir CraftStrom dabei halfen, aus einer vernachlässigten mobilen App ein modernes, wartbares Produkt zu machen – von der Produktplanung über das Release bis darüber hinaus.',
+		meta: [
+			{ label: 'Kunde', value: 'CraftStrom (Smart-Energy-Hardware und -Software)', href: 'https://craftstrom.com' },
+			{ label: 'Zusammenarbeit', value: 'Mobile Produktentwicklung, seit 2018' },
+			{ label: 'Umfang', value: 'Produktplanung, UX/UI-Designzusammenarbeit, Architektur, Implementierung, Release-Management, technische Beratung' },
+		],
+		logoAlt: 'Logo von CraftStrom',
+		media: {
+			eyebrow: 'Screenshots',
+			h2: 'Die App in den Händen der Kunden.',
+			screenshots: [
+				'Dashboard der CraftStrom-App mit der aktuellen Energiebilanz eines Haushalts: Solarproduktion, Netzbezug und Hausverbrauch.',
+				'Verbrauchsbildschirm der CraftStrom-App mit Stromverbrauchsdiagrammen pro Phase, wählbar nach Tag, Woche, Monat oder Jahr.',
+				'Produktionsbildschirm der CraftStrom-App mit einem Jahresdiagramm der Solarproduktion der Hauspaneele.',
+			],
+		},
+		overview: {
+			eyebrow: 'Überblick',
+			h2: 'In der App begegnen Kunden dem Produkt.',
+			paragraphs: [
+				'CraftStrom baut vernetzte Hardware, mit der Haushalte ihre Solarstromproduktion und Batteriespeicher überwachen können. Die Hardware misst; die mobile App ist der Ort, an dem Kunden das Produkt tatsächlich erleben: Geräte koppeln, ihre Energiedaten verfolgen und die Kontrolle behalten.',
+				'Wir waren von Anfang an Teil dieser App – von der ersten Codezeile im Jahr 2018 an. Als die Anwendung später schwer wartbar wurde, arbeiteten wir mit CraftStrom an einem vollständigen Redesign und bauten sie mit React Native und Expo neu. Unsere Beteiligung dauerte nach dem Neuaufbau noch mehrere Jahre an – durch Releases, Wartung und die Betreuung des Teams, das das Produkt heute trägt.',
+			],
+		},
+		challenge: {
+			eyebrow: 'Die Herausforderung',
+			h2: 'Warum ein Redesign nötig war.',
+			paragraphs: [
+				'Die ursprüngliche Anwendung hatte gute Dienste geleistet, doch mit der Zeit verlangsamte sich die Wartung und die Codebasis veraltete: ein React-Native-Stack aus den Anfangsjahren, manuelle Release-Prozesse und Grundlagen der Benutzeroberfläche, die jede Änderung schwieriger machten als nötig. CraftStrom wollte kein Flickwerk. Sie wollten ein vollständiges Redesign des Produkterlebnisses auf einer technischen Grundlage, auf der ein Team jahrelang aufbauen kann.',
+			],
+		},
+		original: {
+			eyebrow: 'Die ursprüngliche Anwendung',
+			h2: 'Von der ersten Codezeile an gebaut.',
+			paragraphs: [
+				'Wir haben die erste CraftStrom-App 2018 von Grund auf neu erstellt: eine reine React-Native-App, die sich direkt vom Telefon des Kunden mit der WiFi-Hardware von CraftStrom verband, Nutzer durch die Geräteeinrichtung führte und ihre Energiedaten visualisierte. Wir bauten und veröffentlichten sie bis Version 1.4, arbeiteten dabei mit anderen Entwicklern und dem Backend-Engineer zusammen und kümmerten uns um die unscheinbaren, aber wesentlichen Pflichten mobiler Produktverantwortung: Store-Einreichungen, fehlgeschlagene Builds, SDK-Upgrades und die Grenzfälle der Gerätekommunikation, die nur in den Haushalten der Kunden auftauchen.',
+			],
+		},
+		rewrite: {
+			eyebrow: 'Der Neuaufbau',
+			h2: 'Eine geführte Migration.',
+			paragraphs: [
+				'2023 lautete die ehrliche Einschätzung, dass die App ersetzt und nicht repariert werden musste. Nach einer kurzen technischen Machbarkeitsprüfung begannen wir den Neuaufbau im August 2023.',
+				'Statt blind von vorn zu beginnen, führten wir eine geführte Migration durch: eine frische, in TypeScript geschriebene Expo-Anwendung, in die wir bewusst die Teile der alten App übernahmen, die es wert waren, erhalten zu bleiben (die Designsprache und die API-Schicht), während wir Struktur, Navigation und den Release-Prozess von Grund auf neu dachten. Die erste neue Version wurde gebaut und an Nutzer ausgeliefert, und die Entwicklung ging auf dem neuen Fundament weiter.',
+			],
+		},
+		role: {
+			eyebrow: 'Mapaches Rolle',
+			h2: 'Was Mapache beigetragen hat.',
+			intro: 'Dieses Projekt war nie nur das Schreiben von Code. Über beide Generationen der App hinweg umfasste unsere Arbeit:',
+			items: [
+				{ label: 'Produkt und Anforderungen:', text: 'die Produktidee mitgestalten und Anforderungen gemeinsam mit dem Kunden definieren.' },
+				{ label: 'Designzusammenarbeit:', text: 'UX/UI-Entscheidungen und das Redesign des Anwendungserlebnisses.' },
+				{ label: 'Architektur und Technologieauswahl:', text: 'den Stack für beide Generationen auswählen und begründen.' },
+				{ label: 'Implementierung:', text: 'der größte Anteil am Anwendungscode, sowohl in der ursprünglichen App als auch im Neuaufbau.' },
+				{ label: 'Release-Management:', text: 'Build- und Einreichungs-Pipelines, Signierung, Release-Dokumentation und Store-Prozesse.' },
+				{ label: 'Technische Beratung:', text: 'Code Reviews, fachliche Orientierung und Stakeholder-Kommunikation, einschließlich technischer Gespräche mit potenziellen Investoren.' },
+			],
+		},
+		technical: {
+			eyebrow: 'Technischer Ansatz',
+			h2: 'Entscheidungen im Sinne der Wartbarkeit.',
+			intro: 'Der Neuaufbau brachte das Produkt von einer reinen React-Native-Codebasis zu einem Managed-Expo-Workflow – eine Entscheidung aus praktischen Gründen:',
+			items: [
+				{ label: 'Dateibasiertes Routing', text: '(Expo Router) gab der App eine Navigationsstruktur, die auch bei wachsender Zahl von Bildschirmen verständlich bleibt, und ersetzte ein handverdrahtetes Setup aus einer älteren Generation von React-Native-Bibliotheken.' },
+				{ label: 'Eine verwaltete Build-Pipeline', text: '(EAS Build und EAS Submit) verwandelte Releases von einem Ritual auf einem lokalen Rechner in einen dokumentierten, wiederholbaren Prozess, einschließlich TestFlight- und Google-Play-Einreichung, die wir für das Team dokumentierten.' },
+				{ label: 'Validierte Formulare', text: '(Formik und Yup) machten die Gerätekopplungs- und Konto-Abläufe sicherer zu ändern, weil ungültige Zustände abgefangen werden, bevor sie die Hardware erreichen.' },
+				{ label: 'Native Diagramme', text: '(Victory Native) rendern die Energie-Dashboards, die Kunden täglich aufrufen.' },
+				{ label: 'Fehlerüberwachung', text: '(Sentry) gab dem Team Einblick in Fehler auf echten Geräten im Feld.' },
+				{ label: 'Codequalitäts-Werkzeuge', text: '(ESLint, Prettier, Pre-Commit-Hooks) hielten eine Codebasis mit mehreren Mitwirkenden konsistent – ohne Reibung bei den Reviews.' },
+			],
+			outro: 'Unter der App spricht die Gerätekopplung direkt mit den WiFi-Modulen von CraftStrom, und die Barcode-Erkennung beschleunigt die Geräteregistrierung. Das ist die Art hardwarenaher mobiler Arbeit, bei der die Details darüber entscheiden, ob sich die Einrichtung mühelos oder unmöglich anfühlt.',
+		},
+		collaboration: {
+			eyebrow: 'Zusammenarbeit und Prozess',
+			h2: 'Als Produktpartner arbeiten.',
+			paragraphs: [
+				'Wir arbeiteten als Produktentwicklungspartner von CraftStrom, nicht als isolierter Auftragnehmer. Das bedeutete enge tägliche Zusammenarbeit mit dem Backend-Entwickler an der API, die die App nutzt, Designzusammenarbeit mit dem Kunden und die Teilnahme an Stakeholder-Diskussionen, in denen technisches Urteilsvermögen gefragt war.',
+				'Weitere Entwickler haben zu beiden Generationen der App beigetragen. Als die Zeit der Übergabe kam, zogen wir uns nicht einfach zurück: Wir führten die Übergabe und Einarbeitung des übernehmenden Entwicklungsteams durch, zeigten ihm die Architektur und die typischen Stolpersteine bei der Gerätekopplung, teilten die von uns geschriebenen Release-Anleitungen, führten Code Reviews durch und blieben für technische Orientierung erreichbar, während sich das Team einarbeitete. Dieses Team hat die Entwicklung seitdem auf dem von uns gebauten Fundament fortgesetzt und neue Funktionen zur Batterieüberwachung sowie weitere Plattform-Upgrades veröffentlicht. Wir halten das für das richtige Ergebnis für einen Kunden: eine Codebasis, ein Release-Prozess und ein Team, die jeden einzelnen Mitwirkenden überdauern – uns eingeschlossen.',
+			],
+		},
+		maintenance: {
+			eyebrow: 'Release und Wartung',
+			h2: 'Die App nach dem Release betreuen.',
+			paragraphs: [
+				'Den Neuaufbau zu veröffentlichen war ein Meilenstein, keine Ziellinie. Wir blieben danach mehrere Jahre beteiligt, zunächst durch Releases und Wartung, später durch Übergabe und Einarbeitung des neuen Teams: technische Orientierung, Code Reviews und Unterstützung jenseits der täglichen Implementierung. Die App ist heute live und wird aktiv weiterentwickelt.',
+			],
+		},
+		results: {
+			eyebrow: 'Ergebnisse',
+			h2: 'Was die Zusammenarbeit brachte.',
+			items: [
+				'Eine vernachlässigte Anwendung, ersetzt durch eine moderne App, die Kunden tatsächlich nutzen – veröffentlicht und seitdem kontinuierlich weiterentwickelt.',
+				'Ein Release-Prozess, den jedes Teammitglied ausführen kann: dokumentiert, wiederholbar und nicht mehr an den Rechner einer einzelnen Person gebunden.',
+				'Eine Übergabe, wie sie sein soll: ein neues Team, das wir eingearbeitet und betreut haben und das nun auf dem von uns gebauten Fundament liefert – der Beweis, dass der Neuaufbau geleistet hat, was er leisten sollte.',
+				'Eine mehrjährige Produktpartnerschaft über zwei komplette Generationen der App hinweg.',
+			],
+		},
+		technologies: {
+			eyebrow: 'Technologien',
+			h2: 'Der Stack hinter der Arbeit.',
+			items: [
+				'React Native',
+				'TypeScript',
+				'Expo',
+				'Expo Router',
+				'EAS Build & Submit',
+				'Axios',
+				'Formik',
+				'Yup',
+				'Victory Native',
+				'Sentry',
+				'ESLint & Prettier',
+				'WiFi-Gerätekopplung',
+				'Barcode-Scanning',
+			],
+		},
+		closing: {
+			eyebrow: 'Fazit',
+			h2: 'Durchdachte Entwicklung, in der Praxis.',
+			paragraph:
+				'Smart-Energy-Produkte stehen und fallen mit der Software, die Kunden berühren. Unsere Arbeit mit CraftStrom zeigt, was wir unter durchdachter Entwicklung verstehen: Produktdenken und praktische Entwicklungsarbeit im selben Projekt, Entscheidungen im Sinne der Wartbarkeit und ein Produkt, das sich weiterbewegte, nachdem unser Teil getan war. Wenn du ein Produkt entwickelst, das diese Art langfristiger technischer Verantwortung braucht, würden wir gern davon hören.',
+			cta: 'Projekt besprechen',
+		},
+	},
 };

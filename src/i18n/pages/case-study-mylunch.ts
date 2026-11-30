@@ -267,4 +267,126 @@ export const caseStudyMylunch: Record<Locale, CaseStudyMylunchContent> = {
 			cta: 'Hablemos de tu proyecto',
 		},
 	},
+	de: {
+		title: 'Fallstudie Meet & Eat: Entwicklung einer Plattform für Essensbestellungen | Mapache Softworks',
+		description:
+			'Wie Mapache Softworks seit 2014 gemeinsam mit Meet & Eat myLunch.app entwickelt: Rails-Plattform, Kioske, RFID, POS, Kartenzahlung und Druck. Fallstudie lesen.',
+		eyebrow: 'Fallstudie',
+		h1: 'Meet & Eat: Ein komplettes Ökosystem für Essensbestellungen entwickelt – von Software bis Hardware',
+		lede: 'Wie eine über ein Jahrzehnt währende Entwicklungspartnerschaft die Mittagsbestellung am Arbeitsplatz mit den Küchen, Terminals und Zahlungssystemen dahinter verband.',
+		meta: [
+			{ label: 'Kunde', value: 'Meet & Eat GmbH (Verpflegung am Arbeitsplatz)', href: 'https://mylunch.app' },
+			{ label: 'Produkt', value: 'myLunch.app' },
+			{ label: 'Markt', value: 'Österreich' },
+			{ label: 'Zusammenarbeit', value: 'Externe Entwicklungspartnerschaft, seit 2014, fortlaufend' },
+		],
+		logoAlt: 'Logo von Meet & Eat',
+		overview: {
+			eyebrow: 'Überblick',
+			h2: 'Die App, die Mitarbeitende sehen – und der Betrieb dahinter.',
+			paragraphs: [
+				'myLunch.app ermöglicht es Mitarbeitenden, am Arbeitsplatz ihr Mittagessen zu bestellen – vom Smartphone, Tablet oder PC, ganz ohne App-Installation. Hinter diesem einfachen Erlebnis stecken die gesamten Abläufe eines Verpflegungsbetriebs: Produktionsplanung, Zubereitung und Portionierung, Verpackung und Etikettierung, Lieferlogistik, Abrechnung und die Übergabe des richtigen Essens an die richtige Person.',
+				'Mapache Softworks ist seit 2014 externer Entwicklungspartner von Meet & Eat und arbeitet an beiden Seiten dieses Systems: an der Software, die Mitarbeitende und Administratoren berühren, und an der physischen Infrastruktur (Terminals, Kartenleser, Drucker), die sie mit dem Verkaufsbereich vor Ort verbindet. Die Partnerschaft besteht bis heute.',
+			],
+		},
+		challenge: {
+			eyebrow: 'Die Herausforderung',
+			h2: 'Was Mittagessen am Arbeitsplatz so schwierig macht.',
+			paragraphs: [
+				'Essen muss geplant, gekocht, portioniert, verpackt, etikettiert, transportiert und abgeholt werden: pünktlich, am richtigen Ort, zum richtigen Preis, mit dem richtigen Zuschuss. Meet & Eat brauchte eine digitale Plattform, die nicht im Browser aufhört: eine, die bis zur Theke, zum Chipkartenleser und zum Bondrucker reicht.',
+			],
+		},
+		ecosystem: {
+			eyebrow: 'Das Ökosystem',
+			h2: 'Eine Plattform, vom Menü bis zur Monatsrechnung.',
+			paragraphs: [
+				'Die Plattform läuft als zentrale Ruby-on-Rails-Anwendung, die seit weit über einem Jahrzehnt mit dem Unternehmen gewachsen ist. Mitarbeitende bestellen in einer responsiven Webanwendung; dasselbe System steuert den Betrieb hinter ihrer Bestellung: Produktionsplanung, Küchenanweisungen, Verpackungsetiketten, Dokumentation der Lieferrouten und konsolidierte Monatsabrechnung für die Kundenunternehmen.',
+				'An den Verpflegungsstandorten trifft die Plattform über Android-Terminals auf die physische Welt: All-in-one-Kassenterminals für Verkauf, Bestellung, Abholung, Kartenzahlung und Kundendisplay sowie spezialisierte Selbstbedienungsterminals zum Bestellen, Abholen oder zur Chip-Aktivierung.',
+			],
+		},
+		employee: {
+			eyebrow: 'Erlebnis für Mitarbeitende',
+			h2: 'Bestellen und Abholen.',
+			paragraphs: [
+				'Bestellen dauert Sekunden: das Menü mit Allergeninformationen durchsehen, einmalig oder aus einer wiederkehrenden Vorlage bestellen und nach den vom Arbeitgeber konfigurierten Regelungen bezahlen (Zuschüsse inklusive). Bei der Abholung identifizieren sich Mitarbeitende dort, wo RFID-Leser im Einsatz sind, mit ihrer bestehenden Mitarbeiterkarte oder ihrem Chip. Keine App-Installation, keine separaten Konten über den Firmenzugang hinaus.',
+			],
+		},
+		operational: {
+			eyebrow: 'Betriebsplattform',
+			h2: 'Das Backoffice hinter dem Mittagessen.',
+			paragraphs: [
+				'Für das Unternehmen ist dieselbe Plattform das Backoffice: Unternehmen und Mitarbeitende, Menüs und Allergene in mehreren Sprachen, Zuschüsse pro Kunde, Produktions- und Portionierungsanweisungen, gedruckte Verpackungsetiketten, Lieferrouten-Dokumentation, Rechnungsstellung mit Lastschrift, Excel-Exporte für das Reporting und eine vollständige Audit-Historie. Die Verwaltung erfolgt im Browser, direkt neben den Workflows, die sie steuert.',
+			],
+		},
+		hardware: {
+			eyebrow: 'Software trifft Hardware',
+			h2: 'Wo die Plattform auf den Verkaufsbereich trifft.',
+			paragraphs: [
+				'Hier geht die Zusammenarbeit über konventionelle Webentwicklung hinaus. Die Plattform identifiziert Personen über RFID-Chipkartenleser, nimmt im Verkaufsbereich Kartenzahlungen über Stripe-Terminals entgegen und druckt Belege und Verpackungsetiketten auf Thermodruckern. Hier wird Software zu etwas Physischem – auf Geräten, die an echten Standorten installiert und gewartet werden. Das richtig hinzubekommen bedeutet Netzwerktechnik, Installation, Konfiguration – und vor Ort zu sein, wenn ein Terminal kurz vor dem Mittagsservice streikt.',
+			],
+		},
+		role: {
+			eyebrow: 'Mapaches Rolle',
+			h2: 'Ein langfristiger Entwicklungspartner.',
+			intro: 'Als langfristiger externer Entwicklungspartner von Meet & Eat umfasste unsere Arbeit das gesamte Ökosystem – immer als Teil eines Teams, an der Seite des leitenden Entwicklers von Meet & Eat und weiterer Mitwirkender:',
+			items: [
+				{ label: 'Kiosk-Bestellung:', text: 'wir führten den ersten Kiosk-Bestellworkflow der Plattform ein und brachten das Bestellen an Selbstbedienungsterminals.' },
+				{ label: 'RFID-Identifikation:', text: 'wir bauten die ersten Chipkarten-Grundlagen der Anwendung, damit sich Mitarbeitende an Terminals mit ihren Mitarbeiterkarten identifizieren konnten.' },
+				{ label: 'Kassensystem:', text: 'wir entwarfen die Grundlagen des Kassensystems und trugen später zur Kartenzahlung bei, einschließlich der Stripe-Konfiguration, in enger Zusammenarbeit mit einem anderen Entwickler an der Integration.' },
+				{ label: 'Hardware im Feld:', text: 'Kartenleser-Konfiguration für Kundenstandorte sowie Aufbau, Netzwerk, Installation und Fehlerbehebung vor Ort.' },
+				{ label: 'Webplattform und Website:', text: 'jahrelange Weiterentwicklung und Wartung der responsiven Webanwendung und ihrer Administrationsoberflächen sowie die Erstellung der ursprünglichen Marketing-Website.' },
+				{ label: 'Laufende Entwicklung:', text: 'zu den jüngsten praktischen Arbeiten gehören die Konsolidierung der Bereiche Bestellungen und Verkäufe, der Excel-Export gefilterter Verkäufe, eine stärkere Bestell-Autorisierung, die Erfassung, welches Terminal jede Abholung abgewickelt hat, und die systematische Verbesserung und Stabilisierung der Testsuite.' },
+			],
+			outro: 'Wir haben diese Plattform nicht allein gebaut, und wir wollen hier nicht so tun, als wäre es anders: Der leitende Entwickler von Meet & Eat hat den Großteil der Anwendung geschrieben, und andere Entwickler haben wesentliche Beiträge geleistet, darunter die Grundlagen der Zahlungsintegration und die Druckkomponenten. Unsere Rolle ist die langfristige Entwicklungspartnerschaft, die diese Arbeit umgibt und von innen heraus mitgestaltet.',
+		},
+		partnership: {
+			eyebrow: 'Technische Partnerschaft',
+			h2: 'Mehr als praktische Entwicklungsarbeit.',
+			paragraphs: [
+				'Die Zusammenarbeit beschränkte sich nie auf praktische Entwicklungsarbeit. Code Reviews, Mentoring von Junior-Entwicklern und technische Beratung waren durchgängige Fäden der Partnerschaft, einschließlich eines Zeitraums zwischen 2022 und 2026, in dem unsere direkten Code-Beiträge zurückgingen, während Reviews, Mentoring und Unterstützung weitergingen. Im Juni 2026 wuchs die Arbeit wieder zu umfangreicher praktischer Entwicklung an, die bis heute andauert. Die Art des Beitrags änderte sich im Lauf der Zeit; die Partnerschaft nicht.',
+			],
+		},
+		evolution: {
+			eyebrow: 'Weiterentwicklung',
+			h2: 'Eine langlebige Plattform modern halten.',
+			paragraphs: [
+				'Eine so langlebige Plattform überlebt durch Wartung statt durch Rewrites. Die Anwendung ist stetig durch die Rails-Generationen gewandert, von Rails 5 bis zu Rails 8.1 heute und von älteren Ruby-Versionen zu Ruby 4, mit einer disziplinierten Release-Historie, Continuous Integration und automatisierten Tests. Unsere jüngste Arbeit sitzt genau dort: ein geschäftskritisches System modern, sicher zu ändern und gut getestet halten, während weiter neue Funktionen veröffentlicht werden.',
+			],
+		},
+		results: {
+			eyebrow: 'Ergebnisse',
+			h2: 'Was die Partnerschaft brachte.',
+			items: [
+				'Eine digitale Plattform für Essensbestellungen am Arbeitsplatz, gestartet und seit weit über einem Jahrzehnt in kontinuierlichem Betrieb und Weiterentwicklung.',
+				'Zuvor manuelle Prozesse automatisiert, von der Bestellung über den Etikettendruck bis zur Monatsabrechnung.',
+				'Physische Verpflegungsstandorte mit einem zentralen System verbunden: Terminals, Chipkartenleser, Kartenzahlungen und Drucker, die von derselben Plattform aus arbeiten.',
+				'Bestell- und Zahlungsfunktionen eingeführt und erweitert – und das Unternehmen dabei unterstützt, zu mehr Standorten und Kunden zu wachsen.',
+				'Eine Partnerschaft, die sich an das angepasst hat, was das Unternehmen in jeder Phase brauchte: Implementierung, Reviews, Mentoring und Beratung.',
+			],
+		},
+		technologies: {
+			eyebrow: 'Technologien',
+			h2: 'Der Stack hinter der Arbeit.',
+			items: [
+				'Ruby on Rails',
+				'PostgreSQL',
+				'Hotwire (Turbo & Stimulus)',
+				'Sidekiq',
+				'Responsive Webanwendung',
+				'Stripe & Stripe Terminal',
+				'RFID-Identifikation',
+				'ESC/POS-Thermodruck',
+				'Android-POS- und Selbstbedienungsterminals',
+				'Docker',
+				'GitHub Actions',
+			],
+		},
+		closing: {
+			eyebrow: 'Fazit',
+			h2: 'Software, die in der physischen Welt funktioniert.',
+			paragraph:
+				'Software, die einem physischen Geschäft dient, muss in der physischen Welt funktionieren: an der Theke, in der Küche, am Terminal, das um 11:58 jemand bedient. Unsere Arbeit mit Meet & Eat ist die Art von Entwicklung, die uns am meisten liegt: langfristig, praxisnah und daran gemessen, ob das Mittagessen pünktlich ankommt. Wenn dein Unternehmen auf Software läuft, die die reale Welt berührt, würden wir gern davon hören.',
+			cta: 'Projekt besprechen',
+		},
+	},
 };

@@ -76,6 +76,31 @@ export const ui: Record<Locale, UiStrings> = {
 			'Empresa de software independiente: apps de Mac bien pensadas y consultoría de ingeniería con enfoque de producto.',
 		caseStudiesServicesCta: 'Descubre nuestros servicios de consultoría',
 	},
+	de: {
+		skipToContent: 'Zum Inhalt springen',
+		primaryNav: 'Hauptnavigation',
+		footerNav: 'Footer-Navigation',
+		nav: {
+			home: 'Start',
+			apps: 'Apps',
+			services: 'Beratung',
+			caseStudies: 'Fallstudien',
+			about: 'Über uns',
+		},
+		footer: {
+			rights: '© 2026 Mapache Softworks. Alle Rechte vorbehalten.',
+			logoCredit: 'Logo & Farbschema von',
+			privacy: 'Datenschutz',
+			cookies: 'Cookies',
+			terms: 'AGB',
+			impressum: 'Impressum',
+		},
+		language: 'Sprache',
+		ogImageAlt: 'Mapache Softworks — durchdachte Apps und produktorientierte Softwareentwicklung',
+		defaultDescription:
+			'Unabhängiges Softwareunternehmen für durchdachte Mac-Apps und produktorientierte Entwicklungsberatung.',
+		caseStudiesServicesCta: 'Entdecke unsere Beratungsleistungen',
+	},
 };
 
 export function t(locale: Locale): UiStrings {

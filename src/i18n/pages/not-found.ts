@@ -29,4 +29,13 @@ export const notFound: Record<Locale, NotFoundContent> = {
 		home: 'Volver al inicio',
 		contact: 'Escríbenos',
 	},
+	de: {
+		title: 'Seite nicht gefunden — Mapache Softworks',
+		description: 'Die angeforderte Seite konnte leider nicht gefunden werden.',
+		eyebrow: '404',
+		h1: 'Seite nicht gefunden',
+		lede: 'Die gesuchte Seite existiert nicht oder wurde verschoben.',
+		home: 'Zurück zur Startseite',
+		contact: 'Kontakt aufnehmen',
+	},
 };

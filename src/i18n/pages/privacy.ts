@@ -103,4 +103,44 @@ export const privacy: Record<Locale, PrivacyContent> = {
 		changesBody:
 			'Podemos actualizar esta política si cambian el sitio, las apps o los requisitos legales. La versión vigente siempre está en esta página.',
 	},
+	de: {
+		title: 'Datenschutz — Mapache Softworks GmbH',
+		description: 'Datenschutzerklärung der Mapache Softworks GmbH sowie ihrer Apps und Dienste.',
+		eyebrow: 'Datenschutz',
+		h1: 'Datenschutzerklärung',
+		whoHeading: 'Wer ist verantwortlich',
+		whoIntro: 'Verantwortliche Stelle für diese Website und die hier angebotenen Dienste ist:',
+		whatHeading: 'Welche Daten wir erheben und warum',
+		whatIntro:
+			'Wir erheben und verarbeiten personenbezogene Daten nur, wenn dafür ein bestimmter Zweck und eine gültige Rechtsgrundlage besteht.',
+		whatItems: [
+			{
+				label: 'Kontakt-E-Mails:',
+				text: 'Wenn Sie uns eine E-Mail schreiben, verarbeiten wir Ihre Adresse und den Inhalt Ihrer Nachricht, um zu antworten und mit Ihnen zu korrespondieren.',
+			},
+			{
+				label: 'Website-Besuche:',
+				text: 'Diese statische Website verwendet standardmäßig keine Analyse-Cookies oder Tracker. Die Hosting-Infrastruktur kann technische Daten wie IP-Adresse, Browsertyp und abgerufene Seiten aus Sicherheits- und Verfügbarkeitsgründen protokollieren.',
+			},
+			{
+				label: 'App-Nutzung:',
+				text: 'Unsere Apps verarbeiten Dateien standardmäßig lokal auf Ihrem Gerät und senden keine Dateiinhalte oder Dateinamen an unsere Server, es sei denn, eine Funktion erfordert dies ausdrücklich.',
+			},
+		],
+		basisHeading: 'Rechtsgrundlage',
+		basisBody:
+			'Die Verarbeitung erfolgt je nach Situation auf Grundlage Ihrer Einwilligung, der Vertragserfüllung, gesetzlicher Verpflichtungen oder unseres berechtigten Interesses, die Website zu betreiben und mit Besuchern zu kommunizieren.',
+		retainHeading: 'Wie lange wir Daten speichern',
+		retainBody:
+			'Wir speichern personenbezogene Daten nur so lange, wie es für den Zweck, zu dem sie erhoben wurden, erforderlich ist oder wie es gesetzlich vorgeschrieben ist.',
+		rightsHeading: 'Ihre Rechte',
+		rightsBody:
+			'Nach der DSGVO haben Sie das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Widerspruch gegen die Verarbeitung sowie auf Datenübertragbarkeit. Sie können uns jederzeit kontaktieren, um diese Rechte auszuüben.',
+		thirdHeading: 'Dienste von Drittanbietern',
+		thirdBody:
+			'Wir können auf externe Websites verlinken oder Hosting- und Kommunikationsanbieter einsetzen. Diese Anbieter verarbeiten Daten nach ihren eigenen Datenschutzerklärungen.',
+		changesHeading: 'Änderungen dieser Erklärung',
+		changesBody:
+			'Wir können diese Erklärung aktualisieren, wenn sich die Website, die Apps oder rechtliche Anforderungen ändern. Die aktuelle Version ist stets auf dieser Seite verfügbar.',
+	},
 };

@@ -214,4 +214,92 @@ export const services: Record<Locale, ServicesContent> = {
 			cta: 'Leer los casos de estudio',
 		},
 	},
+	de: {
+		title: 'Entwicklung und Beratung — Mapache Softworks',
+		description:
+			'Softwareentwicklung, Architektur- und Technologieberatung sowie Automatisierung von Mapache Softworks, einem unabhängigen Softwareunternehmen in Wien.',
+		eyebrow: 'Entwicklung und Beratung',
+		h1: 'Erfahrung in der Softwareentwicklung – vom ersten Entwurf bis zum fertigen Produkt.',
+		lede: 'Wir verbinden Architektur, technisches Urteilsvermögen und praktische Umsetzung, um Unternehmen zu besseren technischen Entscheidungen zu verhelfen, unnötige Komplexität zu reduzieren und zuverlässige, wartbare Software zu bauen.',
+		cta: 'Projekt besprechen',
+		categories: [
+			{
+				eyebrow: 'Softwareentwicklung',
+				h2: 'Maßgeschneiderte Software, die Bestand hat.',
+				items: [
+					'Individuelle Softwareentwicklung für Web, Mobile und Desktop.',
+					'Backend-Systeme und APIs.',
+					'Integrationen, die deine bestehenden Tools miteinander verbinden.',
+					'Verbesserung, Wartung und Modernisierung bestehender Software.',
+				],
+			},
+			{
+				eyebrow: 'Architektur und technische Beratung',
+				h2: 'Klare technische Richtung.',
+				items: [
+					'Softwarearchitektur und Architekturprüfungen.',
+					'Technische Strategie, Technologieauswahl und technische Roadmaps.',
+					'Entwicklungsberatung und technische Due Diligence.',
+					'Externe technische Leitung auf Teilzeitbasis in Wachstums- oder Umbruchphasen.',
+				],
+			},
+			{
+				eyebrow: 'Automatisierung und Teamentwicklung',
+				h2: 'Weniger Routinearbeit, stärkere Teams.',
+				items: [
+					'Automatisierung von Geschäftsprozessen und KI-gestützte Workflows.',
+					'Interne Tools, die repetitive Arbeit abschaffen.',
+					'Workshops für Entwickler und technische Schulungen.',
+					'Developer Relations: technische Inhalte, Demos, Vorträge sowie Einführung und Nutzung von Produkten für Entwickler.',
+					'Entwicklungspraktiken, Dokumentation und Mentoring.',
+				],
+			},
+		],
+		audiences: {
+			eyebrow: 'Mit wem wir arbeiten',
+			h2: 'Unterstützung in jeder Phase technischer Komplexität.',
+			cards: [
+				{
+					title: 'Gründer und wachsende Technologieunternehmen',
+					body: 'Entwicklungserfahrung ohne großes internes Team: von den ersten Architekturentscheidungen bis zum fertigen, wartbaren Produkt.',
+				},
+				{
+					title: 'Kleine und mittlere Unternehmen',
+					body: 'Pragmatische Hilfe, um bestehende Systeme zu verbessern, ineffiziente Prozesse zu automatisieren und Technologieentscheidungen zu treffen, die gut altern.',
+				},
+				{
+					title: 'Etablierte Unternehmen',
+					body: 'Unterstützung bei komplexen technischen Systemen: Architekturprüfungen, Modernisierung, Integrationen und wartbare Verbesserungen.',
+				},
+			],
+		},
+		agency: {
+			eyebrow: 'Agenturpartnerschaften',
+			h2: 'Ein verlässlicher technischer Partner für Agenturen.',
+			body: 'Digitalagenturen und Beratungen können uns als vertrauenswürdigen Entwicklungspartner für die technische Seite ihrer Kundenprojekte hinzuziehen.',
+			items: [
+				'Software-Implementierung und Entwicklung individueller Anwendungen.',
+				'Architektur-, Backend- und API-Entwicklung.',
+				'Technische Problemlösung für knifflige Anforderungen.',
+				'Zusätzliche Entwicklungskapazität, wenn Projekte wachsen.',
+			],
+			cta: 'Partnerschaft erkunden',
+		},
+		collab: {
+			eyebrow: 'Wie wir zusammenarbeiten',
+			h2: 'Direkte Zusammenarbeit, pragmatische Entscheidungen.',
+			items: [
+				'Erstgespräche, die vage Probleme in konkrete Optionen verwandeln.',
+				'Kurze Beratungsmandate zu Strategie, Architektur oder Produktausrichtung.',
+				'Umsetzungssprints mit klarem Umfang und nützlichem Übergabematerial.',
+				'Remote-Arbeit in ganz Europa und darüber hinaus, mit Wien als Basis.',
+			],
+		},
+		work: {
+			eyebrow: 'Ausgewählte Projekte',
+			h2: 'So sieht das in der Praxis aus.',
+			body: 'Unsere Fallstudien tauchen tief in echte Projekte ein: wie wir die mobile Smart-Energy-App von CraftStrom mit React Native und Expo neu gebaut haben, wie eine über zehnjährige Partnerschaft mit Meet & Eat die Essensbestellung am Arbeitsplatz mit Terminals, RFID, Kartenzahlung und Druck verbindet, wie native Swift-Entwicklung für Bloom Diagnostics ein medizinisches Selbsttestsystem aufs iPhone brachte, und wie wir die App Primed Mind für mentales Wohlbefinden auf iOS und Android revitalisiert haben, bevor wir sie an eine neue Agentur übergaben.',
+			cta: 'Fallstudien lesen',
+		},
+	},
 };

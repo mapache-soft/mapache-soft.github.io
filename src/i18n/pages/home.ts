@@ -135,4 +135,53 @@ export const home: Record<Locale, HomeContent> = {
 			ctaServices: 'Ver servicios',
 		},
 	},
+	de: {
+		title: 'Mapache Softworks — Unabhängige Software. Durchdachte Entwicklung.',
+		description:
+			'Mapache Softworks entwickelt nützliche Softwareprodukte wie Renamer und Archiver und hilft Unternehmen mit Entwicklungs- und Technologieberatung aus Wien, komplexe technische Herausforderungen zu lösen.',
+		eyebrow: 'Unabhängige Software aus Wien',
+		h1: 'Unabhängige Software. Durchdachte Entwicklung.',
+		lede: 'Mapache Softworks entwickelt nützliche Softwareprodukte und hilft Unternehmen, technische Komplexität mit durchdachter Softwareentwicklung und pragmatischer Technologieberatung zu meistern.',
+		ctaServices: 'Projekt besprechen',
+		ctaApps: 'Apps entdecken',
+		products: {
+			eyebrow: 'Softwareprodukte',
+			h2: 'Unsere eigenen Apps – von uns entwickelt und kontinuierlich gepflegt.',
+		},
+		renamer: {
+			title: 'Renamer',
+			body: 'Benenne Tausende Dateien auf einmal um – mit wiederverwendbaren Workflows, Live-Vorschau, smarter Rückgängig-Funktion und lokalem AI Assist, wenn du einen Einstieg brauchst.',
+			tags: ['macOS', 'Windows', 'Batch-Workflows'],
+			visit: 'Zu Renamer',
+			screenshotAlt: 'Renamer-Fenster mit einem Umbenennungs-Workflow und Live-Vorschau der neuen Dateinamen',
+		},
+		archiver: {
+			title: 'Archiver',
+			body: 'Öffne RAR, Zip, 7zip und Dutzende weitere Archivformate unter macOS. Sieh hinein, ohne zu entpacken, und erstelle verschlüsselte Archive, wenn Datenschutz zählt.',
+			tags: ['macOS', 'Archiv-Vorschau', 'AES-256'],
+			visit: 'Zu Archiver',
+			screenshotAlt: 'Archiver-Fenster beim Öffnen eines Archivs unter macOS',
+		},
+		consulting: {
+			eyebrow: 'Entwicklung und Beratung',
+			h2: 'Erfahrung in der Softwareentwicklung, ohne Umwege.',
+			body: 'Von individueller Softwareentwicklung und Architekturberatung bis hin zu Automatisierung sowie Unterstützung und Weiterentwicklung von Entwicklungsteams: Wir helfen Unternehmen, bessere technische Entscheidungen zu treffen, unnötige Komplexität abzubauen und zuverlässige, wartbare Software zu entwickeln.',
+			items: [
+				{
+					label: 'Softwareentwicklung:',
+					text: 'individuelle Web-, Mobile- und Desktop-Anwendungen, Backend-Systeme und APIs, Integrationen und Modernisierung bestehender Software.',
+				},
+				{
+					label: 'Architektur und technische Beratung:',
+					text: 'Architekturprüfungen, technische Strategie, Technologieauswahl, Roadmaps und technische Leitung auf Abruf.',
+				},
+				{
+					label: 'Automatisierung und Teamentwicklung:',
+					text: 'Automatisierung von Geschäftsprozessen, KI-gestützte Workflows, interne Tools, Workshops und technisches Mentoring.',
+				},
+			],
+			ctaMail: 'Kontakt aufnehmen',
+			ctaServices: 'Leistungen im Überblick',
+		},
+	},
 };
